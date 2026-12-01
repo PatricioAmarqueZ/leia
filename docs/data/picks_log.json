@@ -2007,5 +2007,145 @@
   "symbol": "VRDN",
   "entry": 38.82,
   "score": 50
+ },
+ {
+  "date": "2026-11-30",
+  "list": "catalysts",
+  "symbol": "LIND",
+  "entry": 40.56,
+  "score": 73
+ },
+ {
+  "date": "2026-11-30",
+  "list": "catalysts",
+  "symbol": "CBIO",
+  "entry": 18.97,
+  "score": 71
+ },
+ {
+  "date": "2026-11-30",
+  "list": "catalysts",
+  "symbol": "SMMT",
+  "entry": 20.41,
+  "score": 70
+ },
+ {
+  "date": "2026-11-30",
+  "list": "catalysts",
+  "symbol": "CTY",
+  "entry": 25.13,
+  "score": 64
+ },
+ {
+  "date": "2026-11-30",
+  "list": "catalysts",
+  "symbol": "BIP",
+  "entry": 48.5,
+  "score": 63
+ },
+ {
+  "date": "2026-11-30",
+  "list": "catalysts",
+  "symbol": "REPL",
+  "entry": 24.32,
+  "score": 59
+ },
+ {
+  "date": "2026-11-30",
+  "list": "catalysts",
+  "symbol": "GTN",
+  "entry": 6.61,
+  "score": 56
+ },
+ {
+  "date": "2026-11-30",
+  "list": "catalysts",
+  "symbol": "ETRA",
+  "entry": 10.09,
+  "score": 54
+ },
+ {
+  "date": "2026-11-30",
+  "list": "catalysts",
+  "symbol": "IAM",
+  "entry": 17.39,
+  "score": 54
+ },
+ {
+  "date": "2026-11-30",
+  "list": "catalysts",
+  "symbol": "KOD",
+  "entry": 118.26,
+  "score": 52
+ },
+ {
+  "date": "2026-11-30",
+  "list": "catalysts",
+  "symbol": "TGLS",
+  "entry": 56.13,
+  "score": 51
+ },
+ {
+  "date": "2026-11-30",
+  "list": "catalysts",
+  "symbol": "JAN",
+  "entry": 33.83,
+  "score": 50
+ },
+ {
+  "date": "2026-11-30",
+  "list": "core",
+  "symbol": "ONC",
+  "entry": 430.26,
+  "score": 72
+ },
+ {
+  "date": "2026-11-30",
+  "list": "core",
+  "symbol": "U",
+  "entry": 51.32,
+  "score": 72
+ },
+ {
+  "date": "2026-11-30",
+  "list": "core",
+  "symbol": "SN",
+  "entry": 235.7,
+  "score": 71
+ },
+ {
+  "date": "2026-11-30",
+  "list": "core",
+  "symbol": "LTH",
+  "entry": 48.56,
+  "score": 64
+ },
+ {
+  "date": "2026-11-30",
+  "list": "core",
+  "symbol": "DIS",
+  "entry": 128.59,
+  "score": 64
+ },
+ {
+  "date": "2026-11-30",
+  "list": "core",
+  "symbol": "REGN",
+  "entry": 969.6,
+  "score": 62
+ },
+ {
+  "date": "2026-11-30",
+  "list": "core",
+  "symbol": "AJG",
+  "entry": 290.22,
+  "score": 60
+ },
+ {
+  "date": "2026-11-30",
+  "list": "core",
+  "symbol": "GMAB",
+  "entry": 57.89,
+  "score": 59
  }
 ]
