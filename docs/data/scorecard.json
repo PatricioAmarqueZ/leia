@@ -1,18 +1,18 @@
 {
- "picks": 307,
+ "picks": 327,
  "lists": {
   "catalysts": {
    "same_day": {
     "n": 187,
-    "avg": 0.19,
+    "avg": 0.18,
     "win_rate": 26.2,
-    "avg_vs_spy": 0.15
+    "avg_vs_spy": 0.13
    },
    "1d": {
     "n": 173,
-    "avg": -0.03,
-    "win_rate": 46.2,
-    "avg_vs_spy": 0.14
+    "avg": -0.05,
+    "win_rate": 45.7,
+    "avg_vs_spy": 0.12
    },
    "5d": {
     "n": 99,
@@ -231,8 +231,8 @@
    "score": 56,
    "same_day": 0.09,
    "same_day_vs_spy": -1.53,
-   "1d": 1.77,
-   "1d_vs_spy": -0.5
+   "1d": 1.7,
+   "1d_vs_spy": -0.56
   },
   {
    "date": "2026-11-27",
