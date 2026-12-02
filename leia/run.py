@@ -19,7 +19,7 @@ def push_slot(now):
     if now.weekday() >= 5:
         return None
     m = now.hour * 60 + now.minute
-    if 4 * 60 <= m < 9 * 60 + 30:
+    if 6 * 60 + 30 <= m < 9 * 60 + 30:  # 6:30-9:30am ET; nothing in the small hours
         return "morning"
     if 16 * 60 <= m < 20 * 60:
         return "evening"
