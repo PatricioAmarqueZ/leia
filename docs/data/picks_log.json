@@ -2350,5 +2350,145 @@
   "symbol": "CHYM",
   "entry": 34.33,
   "score": 67
+ },
+ {
+  "date": "2026-12-02",
+  "list": "catalysts",
+  "symbol": "CBIO",
+  "entry": 21.45,
+  "score": 63
+ },
+ {
+  "date": "2026-12-02",
+  "list": "catalysts",
+  "symbol": "NRGV",
+  "entry": 3.87,
+  "score": 62
+ },
+ {
+  "date": "2026-12-02",
+  "list": "catalysts",
+  "symbol": "PRAX",
+  "entry": 389.36,
+  "score": 61
+ },
+ {
+  "date": "2026-12-02",
+  "list": "catalysts",
+  "symbol": "FWRD",
+  "entry": 22.45,
+  "score": 60
+ },
+ {
+  "date": "2026-12-02",
+  "list": "catalysts",
+  "symbol": "GTN",
+  "entry": 6.99,
+  "score": 59
+ },
+ {
+  "date": "2026-12-02",
+  "list": "catalysts",
+  "symbol": "SBGI",
+  "entry": 16.91,
+  "score": 58
+ },
+ {
+  "date": "2026-12-02",
+  "list": "catalysts",
+  "symbol": "SN",
+  "entry": 240.42,
+  "score": 55
+ },
+ {
+  "date": "2026-12-02",
+  "list": "catalysts",
+  "symbol": "ELAN",
+  "entry": 26.49,
+  "score": 54
+ },
+ {
+  "date": "2026-12-02",
+  "list": "catalysts",
+  "symbol": "OBIO",
+  "entry": 7.25,
+  "score": 54
+ },
+ {
+  "date": "2026-12-02",
+  "list": "catalysts",
+  "symbol": "ENTX",
+  "entry": 3.62,
+  "score": 53
+ },
+ {
+  "date": "2026-12-02",
+  "list": "catalysts",
+  "symbol": "XNCR",
+  "entry": 41.16,
+  "score": 53
+ },
+ {
+  "date": "2026-12-02",
+  "list": "catalysts",
+  "symbol": "KNTK",
+  "entry": 58.65,
+  "score": 52
+ },
+ {
+  "date": "2026-12-02",
+  "list": "core",
+  "symbol": "ONC",
+  "entry": 426.0,
+  "score": 73
+ },
+ {
+  "date": "2026-12-02",
+  "list": "core",
+  "symbol": "U",
+  "entry": 53.61,
+  "score": 70
+ },
+ {
+  "date": "2026-12-02",
+  "list": "core",
+  "symbol": "SN",
+  "entry": 240.42,
+  "score": 69
+ },
+ {
+  "date": "2026-12-02",
+  "list": "core",
+  "symbol": "CHYM",
+  "entry": 34.33,
+  "score": 67
+ },
+ {
+  "date": "2026-12-02",
+  "list": "core",
+  "symbol": "LTH",
+  "entry": 46.89,
+  "score": 66
+ },
+ {
+  "date": "2026-12-02",
+  "list": "core",
+  "symbol": "DIS",
+  "entry": 130.98,
+  "score": 64
+ },
+ {
+  "date": "2026-12-02",
+  "list": "core",
+  "symbol": "REGN",
+  "entry": 977.83,
+  "score": 62
+ },
+ {
+  "date": "2026-12-02",
+  "list": "core",
+  "symbol": "GMAB",
+  "entry": 57.21,
+  "score": 60
  }
 ]
