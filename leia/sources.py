@@ -80,6 +80,21 @@ def history(symbols, period="6mo"):
     return out
 
 
+def bars(symbols, period="2mo"):
+    """{symbol: DataFrame of daily Open/High/Low/Close}, for checking stops and targets."""
+    out = {}
+    for s in sorted(set(symbols)):
+        try:
+            df = _retry(lambda: yf.Ticker(s).history(period=period, interval="1d", auto_adjust=False))
+            df = df[["Open", "High", "Low", "Close"]].dropna()
+            if len(df):
+                df.index = df.index.tz_localize(None) if df.index.tz is not None else df.index
+                out[s] = df
+        except Exception:  # noqa: BLE001
+            continue
+    return out
+
+
 def _info(sym):
     try:
         return sym, yf.Ticker(sym).info or {}

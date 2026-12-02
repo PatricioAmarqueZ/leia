@@ -116,6 +116,17 @@ td{padding:8px 10px;border-bottom:1px solid var(--line)} td.n{font-family:var(--
 .recap .tile small{display:block;color:var(--ink2);font-size:12.5px;margin-top:6px;line-height:1.4}
 .stale{border:1px solid var(--warn);color:var(--warn);padding:10px 14px;margin-top:12px;font-size:13.5px;display:none}
 .empty{color:var(--ink2);padding:8px 0}
+.bots{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.bot .v{font-family:var(--mono);font-size:26px;margin-top:6px}
+.bot small{display:block;color:var(--ink2);font-size:12.5px;line-height:1.45;margin-top:6px}
+.bot .sw{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:8px}
+.eqchart{position:relative;margin-top:12px}
+.eqchart svg{display:block;width:100%;height:220px}
+.eqchart .tip{top:8px;transform:translateX(-50%)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--ink2);margin-top:8px}
+.legend i{display:inline-block;width:16px;height:0;border-top:2px solid;vertical-align:middle;margin-right:6px}
+.tag{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding:2px 6px;border:1px solid var(--line2);color:var(--ink2)}
+details.trades{margin-top:12px} details.trades summary{cursor:pointer;color:var(--cy);font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
 footer{margin-top:36px;color:var(--ink3);font-size:12.5px;line-height:1.5;border-top:1px solid var(--line);padding-top:14px}
 #err{color:var(--warn);font-family:var(--mono);margin-top:20px}
 </style>
@@ -143,6 +154,18 @@ footer{margin-top:36px;color:var(--ink3);font-size:12.5px;line-height:1.5;border
     <h2>How the last list did</h2>
     <p class="sub" id="recapSub"></p>
     <div class="recap" id="recap"></div>
+  </section>
+
+  <section id="botSec" hidden>
+    <h2>Practice bots</h2>
+    <p class="sub" id="botSub"></p>
+    <div class="bots" id="bots"></div>
+    <div class="panel" style="margin-top:12px">
+      <div class="label">Account value vs simply holding the S&amp;P 500</div>
+      <div class="eqchart" id="eqchart"></div>
+      <div class="legend" id="eqlegend"></div>
+    </div>
+    <div class="two" id="botTables"></div>
   </section>
 
   <h2>Short-term setups</h2>
@@ -314,6 +337,81 @@ function freshness(d){
   else el.style.display = 'none';
 }
 
+const SERIES = [
+  {key: 'fast', label: 'Fast bot', color: '#4de8ff', dash: ''},
+  {key: 'steady', label: 'Steady bot', color: '#c4a1ff', dash: ''},
+  {key: 'spy', label: 'S&P 500', color: '#8aa0b6', dash: '6 5'},
+];
+const money = v => v == null ? '–' : '$' + v.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+
+function eqChart(hist){
+  const box = $('eqchart'), leg = $('eqlegend'); box.textContent = ''; leg.textContent = '';
+  for (const s of SERIES) leg.append(h('span', {}, h('i', {style: `border-top-color:${s.color};border-top-style:${s.dash ? 'dashed' : 'solid'}`}), s.label));
+  if (!hist || hist.length < 2) { box.append(h('p', {class: 'empty'}, 'The chart appears after the bots have run on two trading days.')); return; }
+  const W = 640, H = 220, L = 52, R = 78, T = 12, B = 26;
+  const vals = hist.flatMap(p => SERIES.map(s => p[s.key]).filter(v => v != null));
+  let mn = Math.min(...vals, 1000), mx = Math.max(...vals, 1000); const padv = (mx - mn) * 0.12 || 10; mn -= padv; mx += padv;
+  const X = i => L + i * (W - L - R) / (hist.length - 1), Y = v => T + (mx - v) / (mx - mn) * (H - T - B);
+  const svg = s('svg', {viewBox: `0 0 ${W} ${H}`, preserveAspectRatio: 'none', role: 'img', 'aria-label': 'Practice bot account values over time compared with the S&P 500'});
+  for (const v of [mn + padv, 1000, mx - padv]) {
+    svg.append(s('line', {x1: L, x2: W - R, y1: Y(v), y2: Y(v), stroke: v === 1000 ? '#2a4a6a' : '#17304a', 'stroke-width': 1, 'vector-effect': 'non-scaling-stroke'}));
+    const t = s('text', {x: L - 8, y: Y(v) + 4, 'text-anchor': 'end', fill: '#647d96', 'font-size': 11, 'font-family': 'ui-monospace,Menlo,monospace'}); t.textContent = '$' + Math.round(v); svg.append(t);
+  }
+  for (const [i, lab] of [[0, hist[0].date], [hist.length - 1, hist[hist.length - 1].date]]) {
+    const t = s('text', {x: X(i), y: H - 6, 'text-anchor': i ? 'end' : 'start', fill: '#647d96', 'font-size': 11, 'font-family': 'ui-monospace,Menlo,monospace'}); t.textContent = lab.slice(5); svg.append(t);
+  }
+  const ends = [];
+  for (const sr of SERIES) {
+    const pts = hist.map((p, i) => p[sr.key] == null ? null : [X(i), Y(p[sr.key])]).filter(Boolean);
+    if (pts.length < 2) continue;
+    svg.append(s('path', {d: pts.map((p, i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' '), fill: 'none', stroke: sr.color, 'stroke-width': 2, 'stroke-dasharray': sr.dash, 'stroke-linejoin': 'round', 'vector-effect': 'non-scaling-stroke'}));
+    ends.push({sr, y: pts[pts.length - 1][1], v: hist[hist.length - 1][sr.key]});
+  }
+  ends.sort((a, b) => a.y - b.y); for (let i = 1; i < ends.length; i++) ends[i].y = Math.max(ends[i].y, ends[i - 1].y + 14);
+  for (const e of ends) { const t = s('text', {x: W - R + 6, y: e.y + 4, fill: '#9fb6cc', 'font-size': 11, 'font-family': 'ui-monospace,Menlo,monospace'}); t.textContent = '$' + Math.round(e.v); svg.append(t); }
+  const cross = s('line', {y1: T, y2: H - B, stroke: '#4de8ff', 'stroke-opacity': .4, 'stroke-width': 1, 'vector-effect': 'non-scaling-stroke', visibility: 'hidden'});
+  svg.append(cross);
+  const tip = h('div', {class: 'tip'}); box.append(svg, tip);
+  box.addEventListener('mousemove', ev => {
+    const r = box.getBoundingClientRect(), xv = (ev.clientX - r.left) / r.width * W;
+    const i = Math.max(0, Math.min(hist.length - 1, Math.round((xv - L) / (W - L - R) * (hist.length - 1)))), p = hist[i];
+    cross.setAttribute('x1', X(i)); cross.setAttribute('x2', X(i)); cross.setAttribute('visibility', 'visible');
+    tip.textContent = p.date + ' · ' + SERIES.map(sr => sr.label + ' ' + (p[sr.key] == null ? '–' : '$' + Math.round(p[sr.key]))).join(' · ');
+    tip.style.display = 'block'; tip.style.left = Math.min(Math.max(X(i) / W * 100, 25), 75) + '%';
+  });
+  box.addEventListener('mouseleave', () => { tip.style.display = 'none'; cross.setAttribute('visibility', 'hidden'); });
+}
+
+function bots(pp){
+  const sec = $('botSec');
+  if (!pp || !pp.bots) { sec.hidden = true; return; }
+  sec.hidden = false;
+  $('botSub').textContent = `Pretend money, started ${pp.start_date} with ${money(pp.start_cash)} each. It shows what following Leia's picks under strict rules would have done. ${pp.rules}`;
+  const box = $('bots'); box.textContent = '';
+  const tables = $('botTables'); tables.textContent = '';
+  for (const sr of SERIES.slice(0, 2)) {
+    const b = pp.bots[sr.key]; if (!b) continue;
+    const vs = b.spy_return_pct == null ? '' : ` · S&P ${pct(b.spy_return_pct, 1)}`;
+    box.append(h('div', {class: 'tile bot'},
+      h('div', {class: 'label'}, h('span', {class: 'sw', style: 'background:' + sr.color}), b.label),
+      h('div', {class: 'v'}, money(b.equity), ' ', h('span', {class: cls(b.return_pct), style: 'font-size:14px'}, pct(b.return_pct, 1))),
+      h('small', {}, `${b.trades} closed trade${b.trades === 1 ? '' : 's'}` + (b.win_rate == null ? '' : ` · ${b.win_rate.toFixed(0)}% winners`) + vs),
+      h('small', {}, b.about)));
+    const pos = b.positions.length ? h('table', {},
+      h('thead', {}, h('tr', {}, h('th', {}, 'Holding'), h('th', {class: 'n'}, 'Bought'), h('th', {class: 'n'}, 'Now'), h('th', {class: 'n'}, 'Change'), h('th', {class: 'n'}, 'Sells at'))),
+      h('tbody', {}, b.positions.map(p => h('tr', {}, h('td', {class: 'mono'}, p.symbol), h('td', {class: 'n'}, '$' + p.entry.toFixed(2)), h('td', {class: 'n'}, '$' + p.last.toFixed(2)),
+        h('td', {class: 'n ' + cls(p.pct)}, pct(p.pct, 1)), h('td', {class: 'n', style: 'color:var(--ink3)'}, `$${p.stop.toFixed(2)} / $${p.target.toFixed(2)}`)))))
+      : h('p', {class: 'empty'}, 'All cash right now.');
+    const done = b.recent.length ? h('details', {class: 'trades'}, h('summary', {}, `Last ${b.recent.length} closed trades`), h('table', {},
+      h('thead', {}, h('tr', {}, h('th', {}, 'Stock'), h('th', {}, 'Why sold'), h('th', {class: 'n'}, 'Result'), h('th', {class: 'n'}, 'Profit'))),
+      h('tbody', {}, b.recent.map(t => h('tr', {}, h('td', {class: 'mono'}, t.symbol), h('td', {}, h('span', {class: 'tag'}, t.reason)),
+        h('td', {class: 'n ' + cls(t.pnl_pct)}, pct(t.pnl_pct, 1)), h('td', {class: 'n ' + cls(t.pnl)}, (t.pnl < 0 ? '−' : '+') + money(Math.abs(t.pnl))))))))
+      : null;
+    tables.append(h('div', {}, h('h2', {style: 'margin-top:20px'}, b.label + ' holdings'), h('div', {class: 'panel'}, pos, done)));
+  }
+  eqChart(pp.history);
+}
+
 let FILTER = 'all';
 try { FILTER = localStorage.getItem('leia-filter') || 'all'; } catch (e) {}
 function applyFilter(){
@@ -369,7 +467,7 @@ async function load(){
     strip.append(h('div', {class: 'tile'}, h('div', {class: 'label'}, 'Stocks scanned'), h('div', {class: 'v'}, d.universe_size.toLocaleString())));
     strip.append(h('div', {class: 'tile'}, h('div', {class: 'label'}, 'Market'), h('div', {class: 'v'}, ({PRE: 'Pre-market', REGULAR: 'Open', POST: 'After hours'})[d.market_state] || 'Closed')));
     $('catalysts').replaceChildren(...d.catalysts.map(card)); $('core').replaceChildren(...d.core.map(card));
-    applyFilter(); recap(d.since_last); freshness(d);
+    applyFilter(); recap(d.since_last); freshness(d); bots(d.paper);
     scorecard(sc); earnings(d.earnings); $('disc').textContent = d.disclaimer + ' Data: Yahoo Finance (delayed, unofficial).';
   } catch (e) { $('err').textContent = 'Leia could not load the latest scan: ' + e.message; }
 }

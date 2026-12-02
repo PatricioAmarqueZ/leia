@@ -9,7 +9,7 @@ import os
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from . import notify, persona, scorecard, signals, sources
+from . import notify, paper, persona, scorecard, signals, sources
 
 N_CATALYST, N_CORE = 12, 8
 
@@ -162,6 +162,13 @@ def main():
                            key=lambda e: e["date"])[:25],
         "disclaimer": persona.DISCLAIMER,
     })
+    try:
+        # Date the bot's buys by the price it actually used: pre-market scans see the previous close,
+        # anything later uses today's price, so stops are only checked against bars after the purchase.
+        buy_day = session if state == "PRE" else date
+        digest["paper"] = clean(paper.step(out / "paper_state.json", digest, snaps, hist.get("SPY"), buy_day))
+    except Exception as e:  # noqa: BLE001 - the practice bot must never stop the daily scan
+        print(f"[leia] practice bot skipped: {e!r}")
     (out / "latest.json").write_text(json.dumps(digest, indent=1))
     (out / "history" / f"{date}.json").write_text(json.dumps(digest))
 
@@ -187,7 +194,11 @@ def main():
         print(f"[leia] {slot} alert already sent today; app updated, no push.")
         return
     title = {"morning": "Leia · Morning brief", "evening": "Leia · Closing recap"}.get(slot, "Leia · Test alert")
-    if notify.push(title, persona.push_text(catalysts, core, digest.get("since_last"), slot),
+    body = persona.push_text(catalysts, core, digest.get("since_last"), slot)
+    pl = paper.push_line(digest.get("paper"))
+    if pl:
+        body = pl + "\n" + body
+    if notify.push(title, body,
                    click=os.environ.get("LEIA_DASHBOARD_URL")) and slot != "test":
         state[slot] = date
         state_path.write_text(json.dumps(state))
