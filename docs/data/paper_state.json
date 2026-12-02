@@ -1,0 +1,158 @@
+{
+ "sleeves": {
+  "fast": {
+   "cash": 0.0,
+   "positions": [
+    {
+     "symbol": "SMMT",
+     "name": "Summit Therapeutics Inc.",
+     "qty": 8.509378,
+     "entry": 23.5035,
+     "cost": 200.0,
+     "entry_date": "2026-12-01",
+     "bought_at": "2026-12-02",
+     "stop": 21.8582,
+     "target": 25.8538,
+     "score": 67,
+     "last_price": 23.48
+    },
+    {
+     "symbol": "CBIO",
+     "name": "Crescent Biopharma, Inc.",
+     "qty": 9.314695,
+     "entry": 21.4714,
+     "cost": 200.0,
+     "entry_date": "2026-12-01",
+     "bought_at": "2026-12-02",
+     "stop": 19.9684,
+     "target": 23.6186,
+     "score": 63,
+     "last_price": 21.45
+    },
+    {
+     "symbol": "PRAX",
+     "name": "Praxis Precision Medicines, Inc",
+     "qty": 0.51315,
+     "entry": 389.7494,
+     "cost": 200.0,
+     "entry_date": "2026-12-01",
+     "bought_at": "2026-12-02",
+     "stop": 362.4669,
+     "target": 428.7243,
+     "score": 60,
+     "last_price": 389.36
+    },
+    {
+     "symbol": "GTN",
+     "name": "Gray Media, Inc.",
+     "qty": 28.58372,
+     "entry": 6.997,
+     "cost": 200.0,
+     "entry_date": "2026-12-01",
+     "bought_at": "2026-12-02",
+     "stop": 6.5072,
+     "target": 7.6967,
+     "score": 59,
+     "last_price": 6.99
+    },
+    {
+     "symbol": "SN",
+     "name": "SharkNinja, Inc.",
+     "qty": 0.831047,
+     "entry": 240.6604,
+     "cost": 200.0,
+     "entry_date": "2026-12-01",
+     "bought_at": "2026-12-02",
+     "stop": 223.8142,
+     "target": 264.7265,
+     "score": 58,
+     "last_price": 240.42
+    }
+   ],
+   "closed": [],
+   "last_buy_session": "2026-12-01"
+  },
+  "steady": {
+   "cash": 0.0,
+   "positions": [
+    {
+     "symbol": "ONC",
+     "name": "BeOne Medicines Ltd.",
+     "qty": 0.469015,
+     "entry": 426.426,
+     "cost": 200.0,
+     "entry_date": "2026-12-01",
+     "bought_at": "2026-12-02",
+     "stop": 383.7834,
+     "target": 511.7112,
+     "score": 73,
+     "last_price": 426.0
+    },
+    {
+     "symbol": "SN",
+     "name": "SharkNinja, Inc.",
+     "qty": 0.831047,
+     "entry": 240.6604,
+     "cost": 200.0,
+     "entry_date": "2026-12-01",
+     "bought_at": "2026-12-02",
+     "stop": 216.5944,
+     "target": 288.7925,
+     "score": 69,
+     "last_price": 240.42
+    },
+    {
+     "symbol": "U",
+     "name": "Unity Software Inc.",
+     "qty": 3.72692,
+     "entry": 53.6636,
+     "cost": 200.0,
+     "entry_date": "2026-12-01",
+     "bought_at": "2026-12-02",
+     "stop": 48.2972,
+     "target": 64.3963,
+     "score": 68,
+     "last_price": 53.61
+    },
+    {
+     "symbol": "CHYM",
+     "name": "Chime Financial, Inc.",
+     "qty": 5.819988,
+     "entry": 34.3643,
+     "cost": 200.0,
+     "entry_date": "2026-12-01",
+     "bought_at": "2026-12-02",
+     "stop": 30.9279,
+     "target": 41.2372,
+     "score": 67,
+     "last_price": 34.33
+    },
+    {
+     "symbol": "LTH",
+     "name": "Life Time Group Holdings, Inc.",
+     "qty": 4.261041,
+     "entry": 46.9369,
+     "cost": 200.0,
+     "entry_date": "2026-12-01",
+     "bought_at": "2026-12-02",
+     "stop": 42.2432,
+     "target": 56.3243,
+     "score": 67,
+     "last_price": 46.89
+    }
+   ],
+   "closed": [],
+   "last_buy_session": "2026-12-01"
+  }
+ },
+ "history": [
+  {
+   "date": "2026-12-01",
+   "fast": 999.0,
+   "steady": 999.0,
+   "spy": 1000.0
+  }
+ ],
+ "start_date": "2026-12-01",
+ "spy_start": 732.9199829101562
+}

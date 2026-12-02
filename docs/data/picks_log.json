@@ -2287,5 +2287,68 @@
   "symbol": "GMAB",
   "entry": 57.89,
   "score": 59
+ },
+ {
+  "date": "2026-12-01",
+  "list": "catalysts",
+  "symbol": "SMMT",
+  "entry": 23.48,
+  "score": 67
+ },
+ {
+  "date": "2026-12-01",
+  "list": "catalysts",
+  "symbol": "PRAX",
+  "entry": 389.36,
+  "score": 60
+ },
+ {
+  "date": "2026-12-01",
+  "list": "catalysts",
+  "symbol": "SN",
+  "entry": 240.42,
+  "score": 58
+ },
+ {
+  "date": "2026-12-01",
+  "list": "catalysts",
+  "symbol": "SBGI",
+  "entry": 16.91,
+  "score": 56
+ },
+ {
+  "date": "2026-12-01",
+  "list": "catalysts",
+  "symbol": "AMPL",
+  "entry": 19.41,
+  "score": 55
+ },
+ {
+  "date": "2026-12-01",
+  "list": "catalysts",
+  "symbol": "FWRD",
+  "entry": 22.45,
+  "score": 55
+ },
+ {
+  "date": "2026-12-01",
+  "list": "catalysts",
+  "symbol": "NRGV",
+  "entry": 3.87,
+  "score": 55
+ },
+ {
+  "date": "2026-12-01",
+  "list": "catalysts",
+  "symbol": "SANA",
+  "entry": 2.5,
+  "score": 54
+ },
+ {
+  "date": "2026-12-01",
+  "list": "core",
+  "symbol": "CHYM",
+  "entry": 34.33,
+  "score": 67
  }
 ]
