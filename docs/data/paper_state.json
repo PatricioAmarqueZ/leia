@@ -4,19 +4,6 @@
    "cash": 0.0,
    "positions": [
     {
-     "symbol": "SMMT",
-     "name": "Summit Therapeutics Inc.",
-     "qty": 8.509378,
-     "entry": 23.5035,
-     "cost": 200.0,
-     "entry_date": "2026-12-01",
-     "bought_at": "2026-12-02",
-     "stop": 21.8582,
-     "target": 25.8538,
-     "score": 67,
-     "last_price": 23.48
-    },
-    {
      "symbol": "CBIO",
      "name": "Crescent Biopharma, Inc.",
      "qty": 9.314695,
@@ -27,7 +14,7 @@
      "stop": 19.9684,
      "target": 23.6186,
      "score": 63,
-     "last_price": 21.45
+     "last_price": 23.11
     },
     {
      "symbol": "PRAX",
@@ -40,7 +27,7 @@
      "stop": 362.4669,
      "target": 428.7243,
      "score": 60,
-     "last_price": 389.36
+     "last_price": 400.965
     },
     {
      "symbol": "GTN",
@@ -53,7 +40,7 @@
      "stop": 6.5072,
      "target": 7.6967,
      "score": 59,
-     "last_price": 6.99
+     "last_price": 6.9582
     },
     {
      "symbol": "SN",
@@ -66,11 +53,35 @@
      "stop": 223.8142,
      "target": 264.7265,
      "score": 58,
-     "last_price": 240.42
+     "last_price": 249.155
+    },
+    {
+     "symbol": "ARGX",
+     "name": "argenx SE",
+     "qty": 0.188121,
+     "entry": 1168.2871,
+     "cost": 219.78,
+     "entry_date": "2026-12-02",
+     "bought_at": "2026-12-02",
+     "stop": 1086.507,
+     "target": 1285.1158,
+     "score": 81,
+     "last_price": 1167.12
     }
    ],
-   "closed": [],
-   "last_buy_session": "2026-12-01"
+   "closed": [
+    {
+     "symbol": "SMMT",
+     "entry": 23.5035,
+     "exit": 25.8279,
+     "entry_date": "2026-12-01",
+     "exit_date": "2026-12-02",
+     "reason": "profit target",
+     "pnl": 19.78,
+     "pnl_pct": 9.89
+    }
+   ],
+   "last_buy_session": "2026-12-02"
   },
   "steady": {
    "cash": 0.0,
@@ -86,7 +97,7 @@
      "stop": 383.7834,
      "target": 511.7112,
      "score": 73,
-     "last_price": 426.0
+     "last_price": 437.99
     },
     {
      "symbol": "SN",
@@ -99,7 +110,7 @@
      "stop": 216.5944,
      "target": 288.7925,
      "score": 69,
-     "last_price": 240.42
+     "last_price": 249.155
     },
     {
      "symbol": "U",
@@ -112,7 +123,7 @@
      "stop": 48.2972,
      "target": 64.3963,
      "score": 68,
-     "last_price": 53.61
+     "last_price": 52.325
     },
     {
      "symbol": "CHYM",
@@ -125,7 +136,7 @@
      "stop": 30.9279,
      "target": 41.2372,
      "score": 67,
-     "last_price": 34.33
+     "last_price": 34.96
     },
     {
      "symbol": "LTH",
@@ -138,11 +149,11 @@
      "stop": 42.2432,
      "target": 56.3243,
      "score": 67,
-     "last_price": 46.89
+     "last_price": 48.37
     }
    ],
    "closed": [],
-   "last_buy_session": "2026-12-01"
+   "last_buy_session": "2026-12-02"
   }
  },
  "history": [
@@ -151,6 +162,12 @@
    "fast": 999.0,
    "steady": 999.0,
    "spy": 1008.36
+  },
+  {
+   "date": "2026-12-02",
+   "fast": 1046.53,
+   "steady": 1017.07,
+   "spy": 1006.97
   }
  ],
  "start_date": "2026-12-01",
