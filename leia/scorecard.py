@@ -50,8 +50,10 @@ def grade(log):
         row = dict(e)
         for h, n in HORIZONS.items():
             i, j = on_or_after[0] + n, s_after[0] + n
-            # Skip today's still-moving bar: only grade against completed sessions.
-            if i < len(c) - 1 and j < len(spy) - 1 or (i < len(c) and idx[i].normalize() < pd.Timestamp.now().normalize()):
+            # Both series must have the bar (their data can be a day apart), and only completed
+            # sessions count: skip today's still-moving bar.
+            today = pd.Timestamp.now().normalize()
+            if i < len(c) and j < len(spy) and idx[i].normalize() < today and sidx[j].normalize() < today:
                 r = (float(c.iloc[i]) / e["entry"] - 1) * 100
                 m = (float(spy.iloc[j]) / float(spy.iloc[s_after[0] - 1]) - 1) * 100
                 row[h] = round(r, 2)
