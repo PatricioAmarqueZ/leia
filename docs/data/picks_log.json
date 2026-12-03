@@ -2707,5 +2707,68 @@
   "symbol": "REGN",
   "entry": 998.61,
   "score": 63
+ },
+ {
+  "date": "2026-12-03",
+  "list": "catalysts",
+  "symbol": "BIIB",
+  "entry": 307.176,
+  "score": 75
+ },
+ {
+  "date": "2026-12-03",
+  "list": "catalysts",
+  "symbol": "SAIL",
+  "entry": 27.545,
+  "score": 73
+ },
+ {
+  "date": "2026-12-03",
+  "list": "catalysts",
+  "symbol": "LSCC",
+  "entry": 143.33,
+  "score": 70
+ },
+ {
+  "date": "2026-12-03",
+  "list": "catalysts",
+  "symbol": "ZS",
+  "entry": 303.98,
+  "score": 69
+ },
+ {
+  "date": "2026-12-03",
+  "list": "catalysts",
+  "symbol": "NET",
+  "entry": 377.59,
+  "score": 67
+ },
+ {
+  "date": "2026-12-03",
+  "list": "catalysts",
+  "symbol": "PANW",
+  "entry": 463.305,
+  "score": 67
+ },
+ {
+  "date": "2026-12-03",
+  "list": "catalysts",
+  "symbol": "ADTN",
+  "entry": 5.915,
+  "score": 65
+ },
+ {
+  "date": "2026-12-03",
+  "list": "catalysts",
+  "symbol": "TENB",
+  "entry": 56.63,
+  "score": 63
+ },
+ {
+  "date": "2026-12-03",
+  "list": "core",
+  "symbol": "SNY",
+  "entry": 54.175,
+  "score": 59
  }
 ]
