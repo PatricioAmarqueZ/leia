@@ -1,250 +1,448 @@
 {
- "picks": 396,
+ "picks": 416,
  "lists": {
   "catalysts": {
    "same_day": {
-    "n": 229,
-    "avg": 0.42,
-    "win_rate": 29.3,
-    "avg_vs_spy": 0.31
+    "n": 249,
+    "avg": 0.8,
+    "win_rate": 31.7,
+    "avg_vs_spy": 0.7
    },
    "1d": {
-    "n": 205,
-    "avg": 0.6,
-    "win_rate": 48.8,
-    "avg_vs_spy": 0.57
+    "n": 227,
+    "avg": 0.53,
+    "win_rate": 48.0,
+    "avg_vs_spy": 0.51
    },
    "5d": {
-    "n": 133,
-    "avg": 0.52,
-    "win_rate": 57.1,
-    "avg_vs_spy": 1.61
+    "n": 148,
+    "avg": 0.42,
+    "win_rate": 56.8,
+    "avg_vs_spy": 1.12
    }
   },
   "core": {
    "same_day": {
-    "n": 134,
-    "avg": 0.33,
-    "win_rate": 30.6,
-    "avg_vs_spy": 0.15
+    "n": 143,
+    "avg": 0.34,
+    "win_rate": 32.9,
+    "avg_vs_spy": 0.16
    },
    "1d": {
-    "n": 125,
-    "avg": 0.53,
-    "win_rate": 52.0,
-    "avg_vs_spy": 0.48
+    "n": 134,
+    "avg": 0.64,
+    "win_rate": 53.0,
+    "avg_vs_spy": 0.59
    },
    "5d": {
-    "n": 84,
-    "avg": 2.08,
-    "win_rate": 60.7,
-    "avg_vs_spy": 2.65
+    "n": 92,
+    "avg": 2.36,
+    "win_rate": 63.0,
+    "avg_vs_spy": 2.63
    }
   }
  },
  "recent": [
   {
+   "date": "2026-12-04",
+   "list": "catalysts",
+   "symbol": "OBIO",
+   "entry": 8.9165,
+   "score": 78
+  },
+  {
+   "date": "2026-12-04",
+   "list": "catalysts",
+   "symbol": "S",
+   "entry": 31.895,
+   "score": 76
+  },
+  {
+   "date": "2026-12-04",
+   "list": "catalysts",
+   "symbol": "ASPE",
+   "entry": 15.47,
+   "score": 72
+  },
+  {
+   "date": "2026-12-04",
+   "list": "catalysts",
+   "symbol": "ETON",
+   "entry": 71.74,
+   "score": 61
+  },
+  {
+   "date": "2026-12-04",
+   "list": "catalysts",
+   "symbol": "CTY",
+   "entry": 29.05,
+   "score": 60
+  },
+  {
+   "date": "2026-12-04",
+   "list": "catalysts",
+   "symbol": "ALVO",
+   "entry": 4.075,
+   "score": 57
+  },
+  {
+   "date": "2026-12-04",
+   "list": "catalysts",
+   "symbol": "ATRC",
+   "entry": 65.52,
+   "score": 54
+  },
+  {
+   "date": "2026-12-04",
+   "list": "catalysts",
+   "symbol": "DOCU",
+   "entry": 87.3705,
+   "score": 54
+  },
+  {
+   "date": "2026-12-04",
+   "list": "catalysts",
+   "symbol": "SGHT",
+   "entry": 13.0,
+   "score": 53
+  },
+  {
+   "date": "2026-12-04",
+   "list": "catalysts",
+   "symbol": "BOX",
+   "entry": 50.32,
+   "score": 49
+  },
+  {
+   "date": "2026-12-04",
+   "list": "catalysts",
+   "symbol": "SMMT",
+   "entry": 28.844,
+   "score": 48
+  },
+  {
+   "date": "2026-12-04",
+   "list": "catalysts",
+   "symbol": "FLYW",
+   "entry": 24.245,
+   "score": 46
+  },
+  {
+   "date": "2026-12-04",
+   "list": "core",
+   "symbol": "ARGX",
+   "entry": 1192.48,
+   "score": 67
+  },
+  {
+   "date": "2026-12-04",
+   "list": "core",
+   "symbol": "CHYM",
+   "entry": 35.15,
+   "score": 67
+  },
+  {
+   "date": "2026-12-04",
+   "list": "core",
+   "symbol": "ONC",
+   "entry": 448.41,
+   "score": 67
+  },
+  {
+   "date": "2026-12-04",
+   "list": "core",
+   "symbol": "SN",
+   "entry": 262.35,
+   "score": 66
+  },
+  {
+   "date": "2026-12-04",
+   "list": "core",
+   "symbol": "LTH",
+   "entry": 49.14,
+   "score": 65
+  },
+  {
+   "date": "2026-12-04",
+   "list": "core",
+   "symbol": "SNY",
+   "entry": 53.7901,
+   "score": 65
+  },
+  {
+   "date": "2026-12-04",
+   "list": "core",
+   "symbol": "REGN",
+   "entry": 1015.63,
+   "score": 64
+  },
+  {
+   "date": "2026-12-04",
+   "list": "core",
+   "symbol": "DIS",
+   "entry": 129.87,
+   "score": 64
+  },
+  {
    "date": "2026-12-03",
    "list": "catalysts",
    "symbol": "NTSK",
    "entry": 28.32,
-   "score": 64
+   "score": 64,
+   "same_day": 30.76,
+   "same_day_vs_spy": 30.71
   },
   {
    "date": "2026-12-03",
    "list": "catalysts",
    "symbol": "LYCA",
    "entry": 37.81,
-   "score": 63
+   "score": 63,
+   "same_day": 13.62,
+   "same_day_vs_spy": 13.58
   },
   {
    "date": "2026-12-03",
    "list": "catalysts",
    "symbol": "OBIO",
    "entry": 7.8,
-   "score": 62
+   "score": 62,
+   "same_day": 1.41,
+   "same_day_vs_spy": 1.37
   },
   {
    "date": "2026-12-03",
    "list": "catalysts",
    "symbol": "PRAX",
    "entry": 401.71,
-   "score": 59
+   "score": 59,
+   "same_day": -3.63,
+   "same_day_vs_spy": -3.68
   },
   {
    "date": "2026-12-03",
    "list": "catalysts",
    "symbol": "LAES",
    "entry": 3.01,
-   "score": 55
+   "score": 55,
+   "same_day": 17.28,
+   "same_day_vs_spy": 17.23
   },
   {
    "date": "2026-12-03",
    "list": "catalysts",
    "symbol": "ARQQ",
    "entry": 18.725,
-   "score": 51
+   "score": 51,
+   "same_day": 39.12,
+   "same_day_vs_spy": 39.08
   },
   {
    "date": "2026-12-03",
    "list": "catalysts",
    "symbol": "GEO",
    "entry": 33.39,
-   "score": 51
+   "score": 51,
+   "same_day": 3.86,
+   "same_day_vs_spy": 3.82
   },
   {
    "date": "2026-12-03",
    "list": "catalysts",
    "symbol": "XNCR",
    "entry": 42.88,
-   "score": 51
+   "score": 51,
+   "same_day": -4.52,
+   "same_day_vs_spy": -4.57
   },
   {
    "date": "2026-12-03",
    "list": "catalysts",
    "symbol": "SGHT",
    "entry": 12.23,
-   "score": 49
+   "score": 49,
+   "same_day": 1.14,
+   "same_day_vs_spy": 1.1
   },
   {
    "date": "2026-12-03",
    "list": "catalysts",
    "symbol": "ARGX",
    "entry": 1145.67,
-   "score": 49
+   "score": 49,
+   "same_day": 4.33,
+   "same_day_vs_spy": 4.28
   },
   {
    "date": "2026-12-03",
    "list": "catalysts",
    "symbol": "ROIV",
    "entry": 46.67,
-   "score": 49
+   "score": 49,
+   "same_day": 1.11,
+   "same_day_vs_spy": 1.07
   },
   {
    "date": "2026-12-03",
    "list": "catalysts",
    "symbol": "S",
    "entry": 25.63,
-   "score": 49
+   "score": 49,
+   "same_day": 3.71,
+   "same_day_vs_spy": 3.66
   },
   {
    "date": "2026-12-03",
    "list": "core",
    "symbol": "U",
    "entry": 53.06,
-   "score": 70
+   "score": 70,
+   "same_day": -4.79,
+   "same_day_vs_spy": -4.83
   },
   {
    "date": "2026-12-03",
    "list": "core",
    "symbol": "CHYM",
    "entry": 34.85,
-   "score": 68
+   "score": 68,
+   "same_day": 1.89,
+   "same_day_vs_spy": 1.85
   },
   {
    "date": "2026-12-03",
    "list": "core",
    "symbol": "ARGX",
    "entry": 1145.67,
-   "score": 68
+   "score": 68,
+   "same_day": 4.33,
+   "same_day_vs_spy": 4.28
   },
   {
    "date": "2026-12-03",
    "list": "core",
    "symbol": "ONC",
    "entry": 436.34,
-   "score": 68
+   "score": 68,
+   "same_day": 0.59,
+   "same_day_vs_spy": 0.55
   },
   {
    "date": "2026-12-03",
    "list": "core",
    "symbol": "SN",
    "entry": 256.05,
-   "score": 66
+   "score": 66,
+   "same_day": 0.76,
+   "same_day_vs_spy": 0.71
   },
   {
    "date": "2026-12-03",
    "list": "core",
    "symbol": "LTH",
    "entry": 48.51,
-   "score": 64
+   "score": 64,
+   "same_day": 2.29,
+   "same_day_vs_spy": 2.24
   },
   {
    "date": "2026-12-03",
    "list": "core",
    "symbol": "DIS",
    "entry": 131.35,
-   "score": 64
+   "score": 64,
+   "same_day": -1.07,
+   "same_day_vs_spy": -1.11
   },
   {
    "date": "2026-12-03",
    "list": "core",
    "symbol": "REGN",
    "entry": 998.61,
-   "score": 63
+   "score": 63,
+   "same_day": 0.28,
+   "same_day_vs_spy": 0.23
   },
   {
    "date": "2026-12-03",
    "list": "catalysts",
    "symbol": "BIIB",
    "entry": 307.176,
-   "score": 75
+   "score": 75,
+   "same_day": 0.35,
+   "same_day_vs_spy": 0.31
   },
   {
    "date": "2026-12-03",
    "list": "catalysts",
    "symbol": "SAIL",
    "entry": 27.545,
-   "score": 73
+   "score": 73,
+   "same_day": -0.31,
+   "same_day_vs_spy": -0.35
   },
   {
    "date": "2026-12-03",
    "list": "catalysts",
    "symbol": "LSCC",
    "entry": 143.33,
-   "score": 70
+   "score": 70,
+   "same_day": 0.45,
+   "same_day_vs_spy": 0.4
   },
   {
    "date": "2026-12-03",
    "list": "catalysts",
    "symbol": "ZS",
    "entry": 303.98,
-   "score": 69
+   "score": 69,
+   "same_day": -0.4,
+   "same_day_vs_spy": -0.45
   },
   {
    "date": "2026-12-03",
    "list": "catalysts",
    "symbol": "NET",
    "entry": 377.59,
-   "score": 67
+   "score": 67,
+   "same_day": -1.04,
+   "same_day_vs_spy": -1.09
   },
   {
    "date": "2026-12-03",
    "list": "catalysts",
    "symbol": "PANW",
    "entry": 463.305,
-   "score": 67
+   "score": 67,
+   "same_day": -0.3,
+   "same_day_vs_spy": -0.34
   },
   {
    "date": "2026-12-03",
    "list": "catalysts",
    "symbol": "ADTN",
    "entry": 5.915,
-   "score": 65
+   "score": 65,
+   "same_day": -1.44,
+   "same_day_vs_spy": -1.48
   },
   {
    "date": "2026-12-03",
    "list": "catalysts",
    "symbol": "TENB",
    "entry": 56.63,
-   "score": 63
+   "score": 63,
+   "same_day": -1.17,
+   "same_day_vs_spy": -1.21
   },
   {
    "date": "2026-12-03",
    "list": "core",
    "symbol": "SNY",
    "entry": 54.175,
-   "score": 59
+   "score": 59,
+   "same_day": -0.1,
+   "same_day_vs_spy": -0.14
   },
   {
    "date": "2026-12-02",
@@ -253,7 +451,9 @@
    "entry": 21.45,
    "score": 63,
    "same_day": 23.45,
-   "same_day_vs_spy": 23.48
+   "same_day_vs_spy": 23.48,
+   "1d": 8.48,
+   "1d_vs_spy": 8.47
   },
   {
    "date": "2026-12-02",
@@ -262,7 +462,9 @@
    "entry": 3.87,
    "score": 62,
    "same_day": -2.33,
-   "same_day_vs_spy": -2.3
+   "same_day_vs_spy": -2.3,
+   "1d": -5.94,
+   "1d_vs_spy": -5.96
   },
   {
    "date": "2026-12-02",
@@ -271,7 +473,9 @@
    "entry": 389.36,
    "score": 61,
    "same_day": 3.17,
-   "same_day_vs_spy": 3.2
+   "same_day_vs_spy": 3.2,
+   "1d": -0.58,
+   "1d_vs_spy": -0.59
   },
   {
    "date": "2026-12-02",
@@ -280,7 +484,9 @@
    "entry": 22.45,
    "score": 60,
    "same_day": 2.45,
-   "same_day_vs_spy": 2.48
+   "same_day_vs_spy": 2.48,
+   "1d": 3.92,
+   "1d_vs_spy": 3.9
   },
   {
    "date": "2026-12-02",
@@ -289,7 +495,9 @@
    "entry": 6.99,
    "score": 59,
    "same_day": -2.43,
-   "same_day_vs_spy": -2.41
+   "same_day_vs_spy": -2.41,
+   "1d": -3.15,
+   "1d_vs_spy": -3.16
   },
   {
    "date": "2026-12-02",
@@ -298,7 +506,9 @@
    "entry": 16.91,
    "score": 58,
    "same_day": -2.25,
-   "same_day_vs_spy": -2.22
+   "same_day_vs_spy": -2.22,
+   "1d": -4.49,
+   "1d_vs_spy": -4.51
   },
   {
    "date": "2026-12-02",
@@ -307,7 +517,9 @@
    "entry": 240.42,
    "score": 55,
    "same_day": 6.5,
-   "same_day_vs_spy": 6.53
+   "same_day_vs_spy": 6.53,
+   "1d": 7.31,
+   "1d_vs_spy": 7.29
   },
   {
    "date": "2026-12-02",
@@ -316,7 +528,9 @@
    "entry": 26.49,
    "score": 54,
    "same_day": 1.28,
-   "same_day_vs_spy": 1.31
+   "same_day_vs_spy": 1.31,
+   "1d": 2.94,
+   "1d_vs_spy": 2.93
   },
   {
    "date": "2026-12-02",
@@ -325,7 +539,9 @@
    "entry": 7.25,
    "score": 54,
    "same_day": 7.59,
-   "same_day_vs_spy": 7.61
+   "same_day_vs_spy": 7.61,
+   "1d": 9.1,
+   "1d_vs_spy": 9.09
   },
   {
    "date": "2026-12-02",
@@ -334,7 +550,9 @@
    "entry": 3.62,
    "score": 53,
    "same_day": 8.56,
-   "same_day_vs_spy": 8.59
+   "same_day_vs_spy": 8.59,
+   "1d": 6.08,
+   "1d_vs_spy": 6.06
   },
   {
    "date": "2026-12-02",
@@ -343,187 +561,9 @@
    "entry": 41.16,
    "score": 53,
    "same_day": 4.18,
-   "same_day_vs_spy": 4.2
-  },
-  {
-   "date": "2026-12-02",
-   "list": "catalysts",
-   "symbol": "KNTK",
-   "entry": 58.65,
-   "score": 52,
-   "same_day": 2.11,
-   "same_day_vs_spy": 2.14
-  },
-  {
-   "date": "2026-12-02",
-   "list": "core",
-   "symbol": "ONC",
-   "entry": 426.0,
-   "score": 73,
-   "same_day": 2.43,
-   "same_day_vs_spy": 2.45
-  },
-  {
-   "date": "2026-12-02",
-   "list": "core",
-   "symbol": "U",
-   "entry": 53.61,
-   "score": 70,
-   "same_day": -1.03,
-   "same_day_vs_spy": -1.0
-  },
-  {
-   "date": "2026-12-02",
-   "list": "core",
-   "symbol": "SN",
-   "entry": 240.42,
-   "score": 69,
-   "same_day": 6.5,
-   "same_day_vs_spy": 6.53
-  },
-  {
-   "date": "2026-12-02",
-   "list": "core",
-   "symbol": "CHYM",
-   "entry": 34.33,
-   "score": 67,
-   "same_day": 1.51,
-   "same_day_vs_spy": 1.54
-  },
-  {
-   "date": "2026-12-02",
-   "list": "core",
-   "symbol": "LTH",
-   "entry": 46.89,
-   "score": 66,
-   "same_day": 3.45,
-   "same_day_vs_spy": 3.48
-  },
-  {
-   "date": "2026-12-02",
-   "list": "core",
-   "symbol": "DIS",
-   "entry": 130.98,
-   "score": 64,
-   "same_day": 0.28,
-   "same_day_vs_spy": 0.31
-  },
-  {
-   "date": "2026-12-02",
-   "list": "core",
-   "symbol": "REGN",
-   "entry": 977.83,
-   "score": 62,
-   "same_day": 2.13,
-   "same_day_vs_spy": 2.15
-  },
-  {
-   "date": "2026-12-02",
-   "list": "core",
-   "symbol": "GMAB",
-   "entry": 57.21,
-   "score": 60,
-   "same_day": 2.95,
-   "same_day_vs_spy": 2.98
-  },
-  {
-   "date": "2026-12-02",
-   "list": "catalysts",
-   "symbol": "ARGX",
-   "entry": 1167.12,
-   "score": 81,
-   "same_day": -1.84,
-   "same_day_vs_spy": -1.81
-  },
-  {
-   "date": "2026-12-02",
-   "list": "catalysts",
-   "symbol": "IRWD",
-   "entry": 6.345,
-   "score": 80,
-   "same_day": -3.07,
-   "same_day_vs_spy": -3.05
-  },
-  {
-   "date": "2026-12-02",
-   "list": "catalysts",
-   "symbol": "NWL",
-   "entry": 7.035,
-   "score": 77,
-   "same_day": -1.92,
-   "same_day_vs_spy": -1.89
-  },
-  {
-   "date": "2026-12-02",
-   "list": "catalysts",
-   "symbol": "LFTO",
-   "entry": 26.64,
-   "score": 66,
-   "same_day": -1.61,
-   "same_day_vs_spy": -1.59
-  },
-  {
-   "date": "2026-12-02",
-   "list": "catalysts",
-   "symbol": "IPSC",
-   "entry": 2.205,
-   "score": 65,
-   "same_day": -6.12,
-   "same_day_vs_spy": -6.1
-  },
-  {
-   "date": "2026-12-02",
-   "list": "catalysts",
-   "symbol": "SMMT",
-   "entry": 26.175,
-   "score": 64,
-   "same_day": 5.79,
-   "same_day_vs_spy": 5.81
-  },
-  {
-   "date": "2026-12-02",
-   "list": "catalysts",
-   "symbol": "GTLB",
-   "entry": 52.553,
-   "score": 59,
-   "same_day": 2.2,
-   "same_day_vs_spy": 2.23
-  },
-  {
-   "date": "2026-12-02",
-   "list": "catalysts",
-   "symbol": "BOX",
-   "entry": 49.53,
-   "score": 59,
-   "same_day": 0.02,
-   "same_day_vs_spy": 0.05
-  },
-  {
-   "date": "2026-12-02",
-   "list": "catalysts",
-   "symbol": "SG",
-   "entry": 14.21,
-   "score": 57,
-   "same_day": 1.27,
-   "same_day_vs_spy": 1.29
-  },
-  {
-   "date": "2026-12-02",
-   "list": "catalysts",
-   "symbol": "SANA",
-   "entry": 2.795,
-   "score": 55,
-   "same_day": -1.61,
-   "same_day_vs_spy": -1.58
-  },
-  {
-   "date": "2026-12-02",
-   "list": "core",
-   "symbol": "LNG",
-   "entry": 327.56,
-   "score": 62,
-   "same_day": -0.45,
-   "same_day_vs_spy": -0.42
+   "same_day_vs_spy": 4.2,
+   "1d": -0.53,
+   "1d_vs_spy": -0.55
   }
  ]
 }

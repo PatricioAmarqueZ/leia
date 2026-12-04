@@ -2770,5 +2770,145 @@
   "symbol": "SNY",
   "entry": 54.175,
   "score": 59
+ },
+ {
+  "date": "2026-12-04",
+  "list": "catalysts",
+  "symbol": "OBIO",
+  "entry": 8.9165,
+  "score": 78
+ },
+ {
+  "date": "2026-12-04",
+  "list": "catalysts",
+  "symbol": "S",
+  "entry": 31.895,
+  "score": 76
+ },
+ {
+  "date": "2026-12-04",
+  "list": "catalysts",
+  "symbol": "ASPE",
+  "entry": 15.47,
+  "score": 72
+ },
+ {
+  "date": "2026-12-04",
+  "list": "catalysts",
+  "symbol": "ETON",
+  "entry": 71.74,
+  "score": 61
+ },
+ {
+  "date": "2026-12-04",
+  "list": "catalysts",
+  "symbol": "CTY",
+  "entry": 29.05,
+  "score": 60
+ },
+ {
+  "date": "2026-12-04",
+  "list": "catalysts",
+  "symbol": "ALVO",
+  "entry": 4.075,
+  "score": 57
+ },
+ {
+  "date": "2026-12-04",
+  "list": "catalysts",
+  "symbol": "ATRC",
+  "entry": 65.52,
+  "score": 54
+ },
+ {
+  "date": "2026-12-04",
+  "list": "catalysts",
+  "symbol": "DOCU",
+  "entry": 87.3705,
+  "score": 54
+ },
+ {
+  "date": "2026-12-04",
+  "list": "catalysts",
+  "symbol": "SGHT",
+  "entry": 13.0,
+  "score": 53
+ },
+ {
+  "date": "2026-12-04",
+  "list": "catalysts",
+  "symbol": "BOX",
+  "entry": 50.32,
+  "score": 49
+ },
+ {
+  "date": "2026-12-04",
+  "list": "catalysts",
+  "symbol": "SMMT",
+  "entry": 28.844,
+  "score": 48
+ },
+ {
+  "date": "2026-12-04",
+  "list": "catalysts",
+  "symbol": "FLYW",
+  "entry": 24.245,
+  "score": 46
+ },
+ {
+  "date": "2026-12-04",
+  "list": "core",
+  "symbol": "ARGX",
+  "entry": 1192.48,
+  "score": 67
+ },
+ {
+  "date": "2026-12-04",
+  "list": "core",
+  "symbol": "CHYM",
+  "entry": 35.15,
+  "score": 67
+ },
+ {
+  "date": "2026-12-04",
+  "list": "core",
+  "symbol": "ONC",
+  "entry": 448.41,
+  "score": 67
+ },
+ {
+  "date": "2026-12-04",
+  "list": "core",
+  "symbol": "SN",
+  "entry": 262.35,
+  "score": 66
+ },
+ {
+  "date": "2026-12-04",
+  "list": "core",
+  "symbol": "LTH",
+  "entry": 49.14,
+  "score": 65
+ },
+ {
+  "date": "2026-12-04",
+  "list": "core",
+  "symbol": "SNY",
+  "entry": 53.7901,
+  "score": 65
+ },
+ {
+  "date": "2026-12-04",
+  "list": "core",
+  "symbol": "REGN",
+  "entry": 1015.63,
+  "score": 64
+ },
+ {
+  "date": "2026-12-04",
+  "list": "core",
+  "symbol": "DIS",
+  "entry": 129.87,
+  "score": 64
  }
 ]
