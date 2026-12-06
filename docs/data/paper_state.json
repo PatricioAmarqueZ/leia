@@ -91,7 +91,7 @@
      "pnl_pct": 9.89
     }
    ],
-   "last_buy_session": "2026-12-04"
+   "last_buy_session": "2026-12-05"
   },
   "steady": {
    "cash": 0.0,
@@ -163,7 +163,7 @@
     }
    ],
    "closed": [],
-   "last_buy_session": "2026-12-04"
+   "last_buy_session": "2026-12-05"
   }
  },
  "history": [
@@ -187,6 +187,12 @@
   },
   {
    "date": "2026-12-04",
+   "fast": 1051.61,
+   "steady": 1032.6,
+   "spy": 993.4
+  },
+  {
+   "date": "2026-12-05",
    "fast": 1051.61,
    "steady": 1032.6,
    "spy": 993.4

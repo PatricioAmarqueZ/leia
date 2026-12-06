@@ -1,11 +1,11 @@
 {
  "assistant": "Leia",
- "generated_at": "2026-12-04T21:39:40.728001-05:00",
- "date": "2026-12-04",
- "market_state": "POSTPOST",
- "universe_size": 2807,
+ "generated_at": "2026-12-05T23:52:13.715859-05:00",
+ "date": "2026-12-05",
+ "market_state": "CLOSED",
+ "universe_size": 2796,
  "greeting": "Good evening. Leia here. Markets are closed, so this is your look ahead.",
- "summary": "I've been through 2,807 stocks. 12 short-term setups made the cut, led by OBIO with a score of 78. For steadier holds, ARGX tops the list.",
+ "summary": "I've been through 2,796 stocks. 20 short-term setups made the cut, led by OBIO with a score of 78. 2 of them report earnings shortly, so do mind the gap. For steadier holds, U tops the list.",
  "market": {
   "S&P 500": {
    "price": 728.08,
@@ -29,14 +29,14 @@
    "price": 8.89,
    "move_pct": 12.39,
    "move_label": "today",
-   "rel_volume": 2.87,
+   "rel_volume": 2.79,
    "market_cap": 699687104.0,
    "score": 78,
    "confidence": "High",
    "risk": "Very high",
    "reasons": [
     "Up 12.4% today",
-    "Trading 2.9x its normal volume, so real money is behind the move",
+    "Trading 2.8x its normal volume, so real money is behind the move",
     "At or breaking through its 52-week high",
     "Uptrend intact: above both its 50-day and 200-day averages",
     "Momentum: up 58% over the past month"
@@ -105,7 +105,7 @@
      "publisher": "Zacks"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=OBIO"
   },
   {
@@ -116,32 +116,31 @@
    "price": 31.89,
    "move_pct": 19.98,
    "move_label": "today",
-   "rel_volume": 3.91,
-   "market_cap": 11099286528.0,
+   "rel_volume": 3.74,
+   "market_cap": 11063170048.0,
    "score": 77,
    "confidence": "High",
    "risk": "Very high",
    "reasons": [
     "Up 20.0% today",
-    "Trading 3.9x its normal volume, so real money is behind the move",
+    "Trading 3.7x its normal volume, so real money is behind the move",
     "At or breaking through its 52-week high",
     "Uptrend intact: above both its 50-day and 200-day averages",
     "Momentum: up 49% over the past month"
    ],
    "risks": [
-    "Already 11% above the average analyst target",
     "Typically swings about 5.9% a day"
    ],
    "projection": {
     "target_low": 17.5,
-    "target_mean": 28.5167,
-    "target_high": 36.0,
+    "target_mean": 32.1167,
+    "target_high": 38.0,
     "bear": -45.1,
-    "base": -10.6,
-    "bull": 12.9,
+    "base": 0.7,
+    "bull": 19.2,
     "analysts": 30,
     "rating": "buy",
-    "rating_mean": 2.0588
+    "rating_mean": 2.0294
    },
    "daily_swing": 5.91,
    "ret_5d": 26.0973,
@@ -187,12 +186,12 @@
      "publisher": "Motley Fool"
     },
     {
-     "title": "The Case for Cybersecurity Stock Fortinet Getting a Billings Bump in 2027",
-     "url": "https://www.barrons.com/articles/fortinet-stock-price-cybersecurity-analyst-b2f1058e?siteid=yhoof2&yptr=yahoo",
-     "publisher": "Barrons.com"
+     "title": "A $300 Million Reason to Buy SentinelOne Stock Today",
+     "url": "https://www.barchart.com/story/news/9149374/a-300-million-reason-to-buy-sentinelone-stock-today",
+     "publisher": "Barchart"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=S"
   },
   {
@@ -203,7 +202,7 @@
    "price": 15.02,
    "move_pct": 15.41,
    "move_label": "today",
-   "rel_volume": 0.78,
+   "rel_volume": 0.79,
    "market_cap": 436760576.0,
    "score": 66,
    "confidence": "Medium",
@@ -274,8 +273,94 @@
      "publisher": "Trefis"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ASPE"
+  },
+  {
+   "symbol": "ATRC",
+   "name": "AtriCure, Inc.",
+   "sector": "Healthcare",
+   "industry": "Medical Instruments & Supplies",
+   "price": 66.02,
+   "move_pct": 23.32,
+   "move_label": "day + after-hours",
+   "rel_volume": 2.2,
+   "market_cap": 3361889024.0,
+   "score": 64,
+   "confidence": "Medium",
+   "risk": "Very high",
+   "reasons": [
+    "Up 23.3% day + after-hours",
+    "Trading 2.2x its normal volume, so real money is behind the move",
+    "At or breaking through its 52-week high",
+    "Uptrend intact: above both its 50-day and 200-day averages"
+   ],
+   "risks": [
+    "Already 0% above the average analyst target",
+    "Typically swings about 5.9% a day"
+   ],
+   "projection": {
+    "target_low": 50.0,
+    "target_mean": 65.6667,
+    "target_high": 75.0,
+    "bear": -24.3,
+    "base": -0.5,
+    "bull": 13.6,
+    "analysts": 9,
+    "rating": "buy",
+    "rating_mean": 1.9
+   },
+   "daily_swing": 5.89,
+   "ret_5d": 19.45,
+   "ret_20d": 7.735,
+   "ret_60d": 24.6601,
+   "earnings": null,
+   "spark": [
+    58.97,
+    61.08,
+    61.51,
+    61.42,
+    62.48,
+    61.25,
+    59.88,
+    60.41,
+    65.53,
+    61.28,
+    58.54,
+    57.78,
+    56.26,
+    57.53,
+    55.98,
+    56.84,
+    55.31,
+    55.02,
+    55.45,
+    54.11,
+    55.39,
+    56.74,
+    56.71,
+    55.44,
+    55.27,
+    53.79,
+    55.25,
+    54.19,
+    53.29,
+    66.02
+   ],
+   "news": [
+    {
+     "title": "Is AtriCure (ATRC) Fully Valued Following BoxX NoAF Enrollment And S&P 600 Hopes?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/atricure-atrc-fully-valued-following-101149535.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "AtriCure shares rally as Edwards Lifesciences halts ECLIPTIS rollout",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/atricure-shares-rally-edwards-lifesciences-165944923.html",
+     "publisher": "Investing.com"
+    }
+   ],
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ATRC"
   },
   {
    "symbol": "ETON",
@@ -285,7 +370,7 @@
    "price": 72.16,
    "move_pct": 8.3,
    "move_label": "day + after-hours",
-   "rel_volume": 2.54,
+   "rel_volume": 2.48,
    "market_cap": 2081254400.0,
    "score": 64,
    "confidence": "Medium",
@@ -360,7 +445,7 @@
      "publisher": "Zacks"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ETON"
   },
   {
@@ -447,7 +532,7 @@
      "publisher": "Simply Wall St."
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CTY"
   },
   {
@@ -458,14 +543,14 @@
    "price": 4.21,
    "move_pct": 18.55,
    "move_label": "day + after-hours",
-   "rel_volume": 8.78,
+   "rel_volume": 7.81,
    "market_cap": 1502199680.0,
    "score": 62,
    "confidence": "Medium",
    "risk": "Very high",
    "reasons": [
     "Up 18.6% day + after-hours",
-    "Trading 8.8x its normal volume, so real money is behind the move",
+    "Trading 7.8x its normal volume, so real money is behind the move",
     "6 analysts see 78% upside on average (target $7.50)"
    ],
    "risks": [
@@ -533,94 +618,8 @@
      "publisher": "Simply Wall St."
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ALVO"
-  },
-  {
-   "symbol": "ATRC",
-   "name": "AtriCure, Inc.",
-   "sector": "Healthcare",
-   "industry": "Medical Instruments & Supplies",
-   "price": 66.02,
-   "move_pct": 23.32,
-   "move_label": "day + after-hours",
-   "rel_volume": 2.25,
-   "market_cap": 3361889024.0,
-   "score": 60,
-   "confidence": "Medium",
-   "risk": "Very high",
-   "reasons": [
-    "Up 23.3% day + after-hours",
-    "Trading 2.2x its normal volume, so real money is behind the move",
-    "At or breaking through its 52-week high",
-    "Uptrend intact: above both its 50-day and 200-day averages"
-   ],
-   "risks": [
-    "Already 2% above the average analyst target",
-    "Typically swings about 5.9% a day"
-   ],
-   "projection": {
-    "target_low": 50.0,
-    "target_mean": 64.8889,
-    "target_high": 70.0,
-    "bear": -24.3,
-    "base": -1.7,
-    "bull": 6.0,
-    "analysts": 9,
-    "rating": "none",
-    "rating_mean": null
-   },
-   "daily_swing": 5.89,
-   "ret_5d": 19.45,
-   "ret_20d": 7.735,
-   "ret_60d": 24.6601,
-   "earnings": null,
-   "spark": [
-    58.97,
-    61.08,
-    61.51,
-    61.42,
-    62.48,
-    61.25,
-    59.88,
-    60.41,
-    65.53,
-    61.28,
-    58.54,
-    57.78,
-    56.26,
-    57.53,
-    55.98,
-    56.84,
-    55.31,
-    55.02,
-    55.45,
-    54.11,
-    55.39,
-    56.74,
-    56.71,
-    55.44,
-    55.27,
-    53.79,
-    55.25,
-    54.19,
-    53.29,
-    66.02
-   ],
-   "news": [
-    {
-     "title": "AtriCure shares rally as Edwards Lifesciences halts ECLIPTIS rollout",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/atricure-shares-rally-edwards-lifesciences-165944923.html",
-     "publisher": "Investing.com"
-    },
-    {
-     "title": "AtriCure, Inc. (ATRC) Nearly Doubled in Q3: Is More Upside Ahead for the Stock?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/atricure-inc-atrc-nearly-doubled-173651577.html",
-     "publisher": "Insider Monkey"
-    }
-   ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ATRC"
   },
   {
    "symbol": "DOCU",
@@ -630,28 +629,28 @@
    "price": 88.28,
    "move_pct": 14.5,
    "move_label": "day + after-hours",
-   "rel_volume": 3.64,
+   "rel_volume": 3.49,
    "market_cap": 16499747840.0,
-   "score": 56,
+   "score": 55,
    "confidence": "Medium",
    "risk": "High",
    "reasons": [
     "Up 14.5% day + after-hours",
-    "Trading 3.6x its normal volume, so real money is behind the move",
+    "Trading 3.5x its normal volume, so real money is behind the move",
     "Uptrend intact: above both its 50-day and 200-day averages",
     "Momentum: up 12% over the past month"
    ],
    "risks": [
-    "Already 13% above the average analyst target",
+    "Already 4% above the average analyst target",
     "Typically swings about 4.3% a day"
    ],
    "projection": {
-    "target_low": 61.0,
-    "target_mean": 76.5333,
-    "target_high": 90.0,
-    "bear": -30.9,
-    "base": -13.3,
-    "bull": 1.9,
+    "target_low": 70.0,
+    "target_mean": 84.5333,
+    "target_high": 110.0,
+    "bear": -20.7,
+    "base": -4.2,
+    "bull": 24.6,
     "analysts": 15,
     "rating": "hold",
     "rating_mean": 2.7368
@@ -705,7 +704,7 @@
      "publisher": "24/7 Wall St."
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=DOCU"
   },
   {
@@ -716,14 +715,14 @@
    "price": 12.88,
    "move_pct": 4.12,
    "move_label": "today",
-   "rel_volume": 4.17,
+   "rel_volume": 3.97,
    "market_cap": 715857216.0,
-   "score": 56,
+   "score": 55,
    "confidence": "Medium",
    "risk": "Very high",
    "reasons": [
     "Up 4.1% today",
-    "Trading 4.2x its normal volume, so real money is behind the move",
+    "Trading 4.0x its normal volume, so real money is behind the move",
     "At or breaking through its 52-week high",
     "Uptrend intact: above both its 50-day and 200-day averages",
     "Momentum: up 32% over the past month"
@@ -792,7 +791,7 @@
      "publisher": "Simply Wall St."
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=SGHT"
   },
   {
@@ -803,27 +802,27 @@
    "price": 24.24,
    "move_pct": 5.81,
    "move_label": "day + after-hours",
-   "rel_volume": 2.28,
+   "rel_volume": 2.23,
    "market_cap": 3015847424.0,
    "score": 51,
    "confidence": "Medium",
    "risk": "High",
    "reasons": [
     "Up 5.8% day + after-hours",
-    "Trading 2.3x its normal volume, so real money is behind the move",
+    "Trading 2.2x its normal volume, so real money is behind the move",
     "At or breaking through its 52-week high",
     "Uptrend intact: above both its 50-day and 200-day averages",
     "Momentum: up 14% over the past month"
    ],
    "risks": [
-    "Already 2% above the average analyst target"
+    "Already 1% above the average analyst target"
    ],
    "projection": {
     "target_low": 21.5,
-    "target_mean": 23.6786,
+    "target_mean": 23.8929,
     "target_high": 26.0,
     "bear": -11.3,
-    "base": -2.3,
+    "base": -1.4,
     "bull": 7.3,
     "analysts": 14,
     "rating": "buy",
@@ -878,7 +877,7 @@
      "publisher": "Investor's Business Daily"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=FLYW"
   },
   {
@@ -889,7 +888,7 @@
    "price": 50.13,
    "move_pct": 4.42,
    "move_label": "today",
-   "rel_volume": 1.53,
+   "rel_volume": 1.51,
    "market_cap": 6928643072.0,
    "score": 51,
    "confidence": "Medium",
@@ -964,7 +963,7 @@
      "publisher": "Motley Fool"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=BOX"
   },
   {
@@ -975,7 +974,7 @@
    "price": 61.99,
    "move_pct": 3.84,
    "move_label": "day + after-hours",
-   "rel_volume": 1.71,
+   "rel_volume": 1.69,
    "market_cap": 14385922048.0,
    "score": 50,
    "confidence": "Medium",
@@ -1050,95 +1049,797 @@
      "publisher": "MarketBeat"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=AHR"
+  },
+  {
+   "symbol": "SMMT",
+   "name": "Summit Therapeutics Inc.",
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
+   "price": 29.05,
+   "move_pct": 2.58,
+   "move_label": "today",
+   "rel_volume": 1.3,
+   "market_cap": 23233140736.0,
+   "score": 50,
+   "confidence": "Medium",
+   "risk": "Very high",
+   "reasons": [
+    "Up 2.6% today",
+    "At or breaking through its 52-week high",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "Momentum: up 105% over the past month",
+    "26% of the float is sold short: fuel for a squeeze if it keeps rising"
+   ],
+   "risks": [
+    "Heavily shorted stocks are violent in both directions",
+    "Typically swings about 22.2% a day"
+   ],
+   "projection": {
+    "target_low": 8.2745,
+    "target_mean": 29.1514,
+    "target_high": 42.2347,
+    "bear": -71.5,
+    "base": 0.3,
+    "bull": 45.4,
+    "analysts": 13,
+    "rating": "buy",
+    "rating_mean": 1.75
+   },
+   "daily_swing": 22.21,
+   "ret_5d": 173.2832,
+   "ret_20d": 104.7216,
+   "ret_60d": 70.8823,
+   "earnings": null,
+   "spark": [
+    15.47,
+    14.5,
+    15.33,
+    15.77,
+    16.2,
+    16.03,
+    14.8,
+    15.8,
+    16.17,
+    14.19,
+    16.33,
+    17.84,
+    17.83,
+    16.64,
+    15.07,
+    14.15,
+    11.82,
+    10.67,
+    10.5,
+    10.57,
+    9.95,
+    10.32,
+    10.5,
+    10.59,
+    10.63,
+    20.41,
+    23.48,
+    27.69,
+    28.32,
+    29.05
+   ],
+   "news": [
+    {
+     "title": "Summit Therapeutics (SMMT) Shares Jumped, So What Is Catching Attention Now?",
+     "url": "https://finance.yahoo.com/healthcare/articles/summit-therapeutics-smmt-shares-jumped-151521832.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Could Summit Therapeutics Become a $40 Billion Company by 2031?",
+     "url": "https://www.fool.com/investing/2026/12/03/could-summit-therapeutics-become-a-usd40-billion-company-by-2031/",
+     "publisher": "Motley Fool"
+    }
+   ],
+   "streak": 0,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=SMMT"
+  },
+  {
+   "symbol": "PUBM",
+   "name": "PubMatic, Inc.",
+   "sector": "Technology",
+   "industry": "Software - Application",
+   "price": 21.51,
+   "move_pct": 7.17,
+   "move_label": "today",
+   "rel_volume": 1.29,
+   "market_cap": 985991552.0,
+   "score": 49,
+   "confidence": "Speculative",
+   "risk": "Very high",
+   "reasons": [
+    "Up 7.2% today",
+    "At or breaking through its 52-week high",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "Momentum: up 28% over the past month"
+   ],
+   "risks": [
+    "Small cap ($986M): moves fast both ways and can be thinly traded",
+    "Typically swings about 5.4% a day"
+   ],
+   "projection": {
+    "target_low": 18.0,
+    "target_mean": 22.1818,
+    "target_high": 25.0,
+    "bear": -16.3,
+    "base": 3.1,
+    "bull": 16.2,
+    "analysts": 11,
+    "rating": "none",
+    "rating_mean": null
+   },
+   "daily_swing": 5.38,
+   "ret_5d": 6.8554,
+   "ret_20d": 28.1883,
+   "ret_60d": 32.5324,
+   "earnings": null,
+   "spark": [
+    17.24,
+    16.59,
+    17.05,
+    16.98,
+    17.01,
+    15.89,
+    15.57,
+    16.15,
+    16.36,
+    16.78,
+    17.81,
+    19.03,
+    16.95,
+    18.31,
+    19.02,
+    20.61,
+    20.71,
+    20.48,
+    20.67,
+    19.8,
+    18.46,
+    20.14,
+    19.46,
+    19.51,
+    20.13,
+    20.59,
+    20.61,
+    20.7,
+    20.07,
+    21.51
+   ],
+   "news": [
+    {
+     "title": "Trade Desk Jumps 16% on Hopes of YouTube Access",
+     "url": "https://finance.yahoo.com/media-advertising/articles/trade-desk-jumps-16-hopes-150239312.html",
+     "publisher": "GuruFocus.com"
+    },
+    {
+     "title": "Market Chatter: YouTube Considers Allowing Yahoo, Trade Desk Sell Its Ads",
+     "url": "https://finance.yahoo.com/media-advertising/articles/market-chatter-youtube-considers-allowing-141824241.html",
+     "publisher": "MT Newswires"
+    }
+   ],
+   "streak": 0,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=PUBM"
+  },
+  {
+   "symbol": "SAIL",
+   "name": "SailPoint, Inc.",
+   "sector": "Technology",
+   "industry": "Software - Infrastructure",
+   "price": 26.27,
+   "move_pct": -4.33,
+   "move_label": "today",
+   "rel_volume": 1.54,
+   "market_cap": 14997848064.0,
+   "score": 49,
+   "confidence": "Speculative",
+   "risk": "Very high",
+   "reasons": [
+    "Trading 1.5x its normal volume, so real money is behind the move",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "Momentum: up 43% over the past month",
+    "Reports earnings before the open (2026-12-08); beat estimates in 6 of the last 6 quarters",
+    "27% of the float is sold short: fuel for a squeeze if it keeps rising"
+   ],
+   "risks": [
+    "Earnings are a coin-flip event: the stock can gap hard in either direction",
+    "Already 11% above the average analyst target",
+    "Heavily shorted stocks are violent in both directions",
+    "Typically swings about 5.2% a day"
+   ],
+   "projection": {
+    "target_low": 17.0,
+    "target_mean": 23.28,
+    "target_high": 30.0,
+    "bear": -35.3,
+    "base": -11.4,
+    "bull": 14.2,
+    "analysts": 25,
+    "rating": "buy",
+    "rating_mean": 1.8148
+   },
+   "daily_swing": 5.2,
+   "ret_5d": 11.6922,
+   "ret_20d": 42.8494,
+   "ret_60d": 48.9229,
+   "earnings": {
+    "date": "2026-12-08T13:30:00+00:00",
+    "timing": "before the open",
+    "eps_est": 0.08,
+    "company": "SailPoint, Inc.",
+    "market_cap": 14997848860.2526,
+    "beats": [
+     6,
+     6
+    ]
+   },
+   "spark": [
+    21.79,
+    21.75,
+    22.39,
+    22.28,
+    22.0,
+    21.06,
+    19.19,
+    18.99,
+    19.72,
+    18.39,
+    19.21,
+    20.36,
+    19.96,
+    20.79,
+    20.58,
+    20.79,
+    21.07,
+    20.18,
+    22.25,
+    22.04,
+    21.32,
+    22.01,
+    21.98,
+    22.87,
+    23.52,
+    23.91,
+    23.42,
+    23.34,
+    27.46,
+    26.27
+   ],
+   "news": [
+    {
+     "title": "3 Cybersecurity Stocks With AI Attack Exposure Investors Should Watch",
+     "url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-ai-attack-180949451.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "SailPoint (SAIL) AWS AI Push Leaves Valuation Looking Full",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sailpoint-sail-aws-ai-push-071219629.html",
+     "publisher": "Simply Wall St."
+    }
+   ],
+   "streak": 0,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=SAIL"
+  },
+  {
+   "symbol": "RDWR",
+   "name": "Radware Ltd.",
+   "sector": "Technology",
+   "industry": "Software - Infrastructure",
+   "price": 42.65,
+   "move_pct": 4.79,
+   "move_label": "today",
+   "rel_volume": 1.67,
+   "market_cap": 1794818176.0,
+   "score": 48,
+   "confidence": "Speculative",
+   "risk": "High",
+   "reasons": [
+    "Up 4.8% today",
+    "Trading 1.7x its normal volume, so real money is behind the move",
+    "At or breaking through its 52-week high",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "Momentum: up 41% over the past month"
+   ],
+   "risks": [
+    "Little or no analyst coverage, so there is no consensus to lean on",
+    "Small cap ($1.8B): moves fast both ways and can be thinly traded"
+   ],
+   "projection": null,
+   "daily_swing": 3.37,
+   "ret_5d": 14.5274,
+   "ret_20d": 41.3188,
+   "ret_60d": 52.3214,
+   "earnings": null,
+   "spark": [
+    31.07,
+    32.3,
+    35.5,
+    37.16,
+    36.64,
+    34.58,
+    32.64,
+    33.6,
+    33.0,
+    30.18,
+    29.84,
+    32.06,
+    32.16,
+    32.37,
+    31.82,
+    31.38,
+    31.0,
+    31.0,
+    33.1,
+    33.74,
+    32.22,
+    34.04,
+    35.33,
+    36.22,
+    37.24,
+    37.85,
+    37.75,
+    37.75,
+    40.7,
+    42.65
+   ],
+   "news": [
+    {
+     "title": "Radware (RDWR) Stock Looks Above Fair Value Based On Cash Flow",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/radware-rdwr-stock-looks-above-091417561.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Radware Stock Faces Rising Bot Threats on E Commerce Sites",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/radware-stock-faces-rising-bot-171312640.html",
+     "publisher": "Simply Wall St."
+    }
+   ],
+   "streak": 0,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=RDWR"
+  },
+  {
+   "symbol": "ATEX",
+   "name": "Anterix Inc.",
+   "sector": "Communication Services",
+   "industry": "Telecom Services",
+   "price": 115.06,
+   "move_pct": 6.26,
+   "move_label": "day + after-hours",
+   "rel_volume": 1.21,
+   "market_cap": 2263430400.0,
+   "score": 48,
+   "confidence": "Speculative",
+   "risk": "Very high",
+   "reasons": [
+    "Up 6.3% day + after-hours",
+    "At or breaking through its 52-week high",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "Momentum: up 68% over the past month"
+   ],
+   "risks": [
+    "Typically swings about 6.7% a day"
+   ],
+   "projection": {
+    "target_low": 103.0,
+    "target_mean": 118.0,
+    "target_high": 130.0,
+    "bear": -10.5,
+    "base": 2.6,
+    "bull": 13.0,
+    "analysts": 3,
+    "rating": "none",
+    "rating_mean": null
+   },
+   "daily_swing": 6.7,
+   "ret_5d": 37.5164,
+   "ret_20d": 67.9218,
+   "ret_60d": 38.9781,
+   "earnings": null,
+   "spark": [
+    74.9,
+    79.64,
+    85.62,
+    87.95,
+    91.81,
+    90.67,
+    82.21,
+    82.21,
+    77.76,
+    68.52,
+    74.36,
+    80.78,
+    75.47,
+    76.53,
+    82.69,
+    80.14,
+    76.74,
+    78.86,
+    79.88,
+    76.27,
+    67.37,
+    73.45,
+    75.11,
+    75.67,
+    83.67,
+    95.98,
+    105.03,
+    111.04,
+    109.57,
+    115.06
+   ],
+   "news": [
+    {
+     "title": "Does iPhone 18 Support Change The Bull Case For Anterix (ATEX)?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/does-iphone-18-support-change-181242790.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Anterix and NextNav Stocks Soar as SpaceX Goes Spectrum Shopping",
+     "url": "https://247wallst.com/investing/2026/11/28/anterix-and-nextnav-stocks-soar-as-spacex-goes-spectrum-shopping/",
+     "publisher": "24/7 Wall St."
+    }
+   ],
+   "streak": 0,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ATEX"
+  },
+  {
+   "symbol": "GRDN",
+   "name": "Guardian Pharmacy Services, Inc",
+   "sector": "Healthcare",
+   "industry": "Medical Care Facilities",
+   "price": 55.1,
+   "move_pct": 4.81,
+   "move_label": "day + after-hours",
+   "rel_volume": 1.12,
+   "market_cap": 3490800896.0,
+   "score": 48,
+   "confidence": "Speculative",
+   "risk": "High",
+   "reasons": [
+    "Up 4.8% day + after-hours",
+    "At or breaking through its 52-week high",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "Momentum: up 38% over the past month"
+   ],
+   "risks": [
+    "Already 6% above the average analyst target"
+   ],
+   "projection": {
+    "target_low": 49.0,
+    "target_mean": 51.7143,
+    "target_high": 55.0,
+    "bear": -11.1,
+    "base": -6.1,
+    "bull": -0.2,
+    "analysts": 7,
+    "rating": "strong buy",
+    "rating_mean": 1.1429
+   },
+   "daily_swing": 3.76,
+   "ret_5d": 4.3165,
+   "ret_20d": 38.1991,
+   "ret_60d": 25.713,
+   "earnings": null,
+   "spark": [
+    39.44,
+    39.19,
+    39.56,
+    40.33,
+    40.45,
+    40.69,
+    40.0,
+    40.87,
+    42.09,
+    39.87,
+    42.39,
+    47.02,
+    49.85,
+    49.98,
+    49.38,
+    49.52,
+    49.43,
+    50.33,
+    48.84,
+    46.67,
+    46.94,
+    47.53,
+    50.62,
+    52.11,
+    52.82,
+    51.89,
+    50.35,
+    51.33,
+    52.94,
+    55.1
+   ],
+   "news": [
+    {
+     "title": "Looking for Stocks with Great 52-Week Returns? Skip AI and Try This Pharmacy Winner Instead.",
+     "url": "https://www.barchart.com/story/news/9145756/looking-for-stocks-with-great-52-week-returns-skip-ai-and-try-this-pharmacy-winner-instead",
+     "publisher": "Barchart"
+    },
+    {
+     "title": "Bet on Winning DuPont Analysis & Pick 5 Top Stocks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bet-winning-dupont-analysis-pick-140100899.html",
+     "publisher": "Zacks"
+    }
+   ],
+   "streak": 0,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=GRDN"
+  },
+  {
+   "symbol": "ATEN",
+   "name": "A10 Networks, Inc.",
+   "sector": "Technology",
+   "industry": "Software - Infrastructure",
+   "price": 35.21,
+   "move_pct": 2.5,
+   "move_label": "today",
+   "rel_volume": 2.84,
+   "market_cap": 2714887424.0,
+   "score": 47,
+   "confidence": "Speculative",
+   "risk": "High",
+   "reasons": [
+    "Up 2.5% today",
+    "Trading 2.8x its normal volume, so real money is behind the move",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "Momentum: up 56% over the past month",
+    "19% of the float is sold short: fuel for a squeeze if it keeps rising"
+   ],
+   "risks": [
+    "Heavily shorted stocks are violent in both directions",
+    "Typically swings about 4.2% a day"
+   ],
+   "projection": {
+    "target_low": 24.0,
+    "target_mean": 35.3333,
+    "target_high": 45.0,
+    "bear": -31.8,
+    "base": 0.4,
+    "bull": 27.8,
+    "analysts": 6,
+    "rating": "buy",
+    "rating_mean": 1.8333
+   },
+   "daily_swing": 4.2,
+   "ret_5d": 8.74,
+   "ret_20d": 56.1233,
+   "ret_60d": 44.6653,
+   "earnings": null,
+   "spark": [
+    25.4,
+    25.74,
+    26.84,
+    26.39,
+    25.79,
+    24.43,
+    23.47,
+    24.25,
+    23.76,
+    22.55,
+    24.71,
+    27.0,
+    27.73,
+    28.68,
+    29.24,
+    28.6,
+    29.08,
+    29.28,
+    32.36,
+    32.54,
+    30.36,
+    32.04,
+    30.94,
+    31.1,
+    32.38,
+    33.35,
+    34.06,
+    34.31,
+    34.35,
+    35.21
+   ],
+   "news": [
+    {
+     "title": "Top 3 Cybersecurity Stocks With Revenue Growth Over 11%",
+     "url": "https://finance.yahoo.com/technology/ai/articles/top-3-cybersecurity-stocks-revenue-011128193.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Here's Why Investors Should Add Paychex Stock to Your Portfolio",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-investors-add-paychex-154400654.html",
+     "publisher": "Zacks"
+    }
+   ],
+   "streak": 0,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ATEN"
+  },
+  {
+   "symbol": "NAVN",
+   "name": "Navan, Inc.",
+   "sector": "Technology",
+   "industry": "Software - Application",
+   "price": 29.73,
+   "move_pct": -2.43,
+   "move_label": "day + after-hours",
+   "rel_volume": 0.65,
+   "market_cap": 7742003712.0,
+   "score": 47,
+   "confidence": "Speculative",
+   "risk": "High",
+   "reasons": [
+    "Within 3.7% of its 52-week high",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "Momentum: up 17% over the past month",
+    "Reports earnings after the close (2026-12-08); beat estimates in 4 of the last 4 quarters",
+    "28% of the float is sold short: fuel for a squeeze if it keeps rising"
+   ],
+   "risks": [
+    "Earnings are a coin-flip event: the stock can gap hard in either direction",
+    "Heavily shorted stocks are violent in both directions"
+   ],
+   "projection": {
+    "target_low": 26.0,
+    "target_mean": 31.8667,
+    "target_high": 38.0,
+    "bear": -12.5,
+    "base": 7.2,
+    "bull": 27.8,
+    "analysts": 15,
+    "rating": "strong buy",
+    "rating_mean": 1.2667
+   },
+   "daily_swing": 3.26,
+   "ret_5d": 5.4255,
+   "ret_20d": 16.9552,
+   "ret_60d": 46.7423,
+   "earnings": {
+    "date": "2026-12-08T21:00:00+00:00",
+    "timing": "after the close",
+    "eps_est": 0.12,
+    "company": "Navan, Inc.",
+    "market_cap": 7742003837.6835,
+    "beats": [
+     4,
+     4
+    ]
+   },
+   "spark": [
+    26.96,
+    27.2,
+    27.08,
+    27.0,
+    26.63,
+    26.1,
+    25.38,
+    24.8,
+    27.06,
+    25.42,
+    25.48,
+    26.08,
+    24.68,
+    26.4,
+    26.19,
+    25.42,
+    25.98,
+    25.06,
+    24.98,
+    24.33,
+    24.18,
+    26.03,
+    26.42,
+    27.11,
+    28.2,
+    28.93,
+    29.37,
+    29.66,
+    30.18,
+    29.73
+   ],
+   "news": [
+    {
+     "title": "PagerDuty (PD) Beats Q3 Earnings and Revenue Estimates",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/pagerduty-pd-beats-q3-earnings-214003066.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Morgan Stanley just called out 5 software names to watch now",
+     "url": "https://www.thestreet.com/investing/stocks/morgan-stanley-5-software-names-to-watch-now-toast-navan-shopify",
+     "publisher": "TheStreet"
+    }
+   ],
+   "streak": 0,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=NAVN"
   }
  ],
  "core": [
   {
-   "symbol": "ARGX",
-   "name": "argenx SE",
-   "sector": "Healthcare",
-   "industry": "Biotechnology",
-   "price": 1187.72,
-   "move_pct": -0.63,
-   "move_label": "today",
-   "rel_volume": 1.3,
-   "market_cap": 74691043328.0,
-   "score": 67,
-   "confidence": "Medium",
+   "symbol": "U",
+   "name": "Unity Software Inc.",
+   "sector": "Technology",
+   "industry": "Software - Application",
+   "price": 50.02,
+   "move_pct": -2.52,
+   "move_label": "day + after-hours",
+   "rel_volume": 0.71,
+   "market_cap": 22200311808.0,
+   "score": 74,
+   "confidence": "High",
    "risk": "High",
    "reasons": [
-    "Earnings growing 51% year over year",
-    "Revenue growing 52% year over year",
+    "26 analysts rate it 'strong buy' with 25% average upside (target $62.54)",
+    "Revenue growing 32% year over year",
     "In a steady uptrend, above its 50-day and 200-day averages",
-    "Up 21% over the past three months"
+    "Up 19% over the past three months",
+    "Reasonably priced at 19x next year's earnings"
    ],
-   "risks": [
-    "Trading at or above the average analyst target, so the easy upside may be priced in"
-   ],
+   "risks": [],
    "projection": {
-    "target_low": 920.0,
-    "target_mean": 1241.1304,
-    "target_high": 1490.0,
-    "bear": -22.5,
-    "base": 4.5,
-    "bull": 25.5,
-    "analysts": 23,
-    "rating": "buy",
-    "rating_mean": 1.52
+    "target_low": 49.0,
+    "target_mean": 62.5404,
+    "target_high": 74.0,
+    "bear": -2.0,
+    "base": 25.0,
+    "bull": 47.9,
+    "analysts": 26,
+    "rating": "strong buy",
+    "rating_mean": 1.4444
    },
-   "daily_swing": 3.97,
-   "ret_5d": 19.4241,
-   "ret_20d": 32.7403,
-   "ret_60d": 20.6983,
+   "daily_swing": 3.49,
+   "ret_5d": -0.5567,
+   "ret_20d": 2.5,
+   "ret_60d": 18.8971,
    "earnings": null,
    "spark": [
-    873.71,
-    869.33,
-    882.48,
-    891.76,
-    897.85,
-    892.87,
-    874.97,
-    901.12,
-    931.38,
-    894.77,
-    927.21,
-    962.27,
-    971.55,
-    977.58,
-    981.33,
-    960.04,
-    950.95,
-    947.52,
-    941.25,
-    942.04,
-    925.7,
-    943.52,
-    986.35,
-    981.05,
-    994.54,
-    997.85,
-    986.78,
-    1145.67,
-    1195.23,
-    1187.72
+    40.79,
+    40.33,
+    40.1,
+    39.5,
+    39.27,
+    37.7,
+    38.87,
+    40.48,
+    42.46,
+    48.8,
+    51.49,
+    51.43,
+    50.34,
+    49.65,
+    50.18,
+    52.81,
+    51.88,
+    50.36,
+    48.96,
+    46.7,
+    44.75,
+    47.48,
+    48.37,
+    48.24,
+    50.3,
+    51.32,
+    53.61,
+    53.06,
+    50.52,
+    50.02
    ],
    "news": [
     {
-     "title": "Argenx Stocks Soar 15.9% as Empasiprubart Beats IVIg in Phase 3",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/argenx-stocks-soar-15-9-135748090.html",
-     "publisher": "GuruFocus.com"
+     "title": "AppLovin vs. Snap: Which Stock Is a Better Buy for 2027?",
+     "url": "https://www.fool.com/coverage/better-buy/2026/12/04/applovin-vs-snap-which-stock-is-a-better-buy-for-2027/",
+     "publisher": "Motley Fool"
     },
     {
-     "title": "Why argenx (ENXTBR:ARGX) Is Up 16.7% And What's Next After Phase 3 Trial Win",
-     "url": "https://finance.yahoo.com/healthcare/articles/why-argenx-enxtbr-argx-16-171446373.html",
-     "publisher": "Simply Wall St."
+     "title": "Rivian and Ford upgraded, Coca-Cola downgraded: Wall Street's top analyst calls",
+     "url": "https://finance.yahoo.com/news/qualcomm-downgraded-rivian-upgraded-wall-133405953.html",
+     "publisher": "The Fly"
     }
    ],
-   "streak": 2,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ARGX"
+   "streak": 0,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=U"
   },
   {
    "symbol": "CHYM",
@@ -1220,7 +1921,7 @@
      "publisher": "Zacks"
     }
    ],
-   "streak": 3,
+   "streak": 4,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CHYM"
   },
   {
@@ -1296,18 +1997,102 @@
    ],
    "news": [
     {
+     "title": "BeOne Medicines (ONC) Could Be 4% Undervalued Following Qu\u00e9bec TEVIMBRA Reimbursement",
+     "url": "https://finance.yahoo.com/healthcare/articles/beone-medicines-onc-could-4-022122002.html",
+     "publisher": "Simply Wall St."
+    },
+    {
      "title": "5 Standout Efficiency Stocks to Buy Now: TFIN, ONC, IPI, WWW, GEVO",
      "url": "https://finance.yahoo.com/markets/stocks/articles/5-standout-efficiency-stocks-buy-121600034.html",
      "publisher": "Zacks"
-    },
-    {
-     "title": "New Strong Buy Stocks for November 24th",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/strong-buy-stocks-november-24th-094000905.html",
-     "publisher": "Zacks"
     }
    ],
-   "streak": 8,
+   "streak": 9,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ONC"
+  },
+  {
+   "symbol": "OMC",
+   "name": "Omnicom Group Inc.",
+   "sector": "Communication Services",
+   "industry": "Advertising Agencies",
+   "price": 93.47,
+   "move_pct": 1.3,
+   "move_label": "today",
+   "rel_volume": 0.86,
+   "market_cap": 25503051776.0,
+   "score": 67,
+   "confidence": "Medium",
+   "risk": "Moderate",
+   "reasons": [
+    "12 analysts rate it 'buy' with 10% average upside (target $102.33)",
+    "Earnings growing 36% year over year",
+    "Revenue growing 59% year over year",
+    "In a steady uptrend, above its 50-day and 200-day averages",
+    "Up 19% over the past three months"
+   ],
+   "risks": [],
+   "projection": {
+    "target_low": 77.0,
+    "target_mean": 102.3333,
+    "target_high": 130.0,
+    "bear": -17.6,
+    "base": 9.5,
+    "bull": 39.1,
+    "analysts": 12,
+    "rating": "buy",
+    "rating_mean": 2.0769
+   },
+   "daily_swing": 1.58,
+   "ret_5d": 1.3445,
+   "ret_20d": 7.3258,
+   "ret_60d": 18.856,
+   "earnings": null,
+   "spark": [
+    82.68,
+    79.83,
+    78.73,
+    77.77,
+    80.97,
+    81.26,
+    83.99,
+    83.17,
+    87.51,
+    87.09,
+    86.37,
+    88.5,
+    88.84,
+    88.88,
+    86.84,
+    87.98,
+    88.0,
+    87.6,
+    88.17,
+    85.57,
+    85.18,
+    87.32,
+    89.23,
+    90.7,
+    92.23,
+    90.5,
+    91.58,
+    93.04,
+    92.27,
+    93.47
+   ],
+   "news": [
+    {
+     "title": "COWZ Made Free Cash Flow Famous. Its Small-Cap Sibling CALF Trades at a Lower Price-to-Earnings Ratio",
+     "url": "https://247wallst.com/investing/etf/2026/12/04/cowz-made-free-cash-flow-famous-its-small-cap-sibling-calf-trades-at-a-lower-price-to-earnings-ratio/",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "Do Omnicom's Dividends Make Up For A Lagging Stock?",
+     "url": "https://www.trefis.com/stock/omc/articles/631030/do-omnicom-s-dividends-make-up-for-a-lagging-stock/2026-12-03",
+     "publisher": "Trefis"
+    }
+   ],
+   "streak": 0,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=OMC"
   },
   {
    "symbol": "SN",
@@ -1395,88 +2180,89 @@
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=SN"
   },
   {
-   "symbol": "SNY",
-   "name": "Sanofi",
+   "symbol": "ARGX",
+   "name": "argenx SE",
    "sector": "Healthcare",
-   "industry": "Drug Manufacturers - General",
-   "price": 53.77,
-   "move_pct": -0.65,
+   "industry": "Biotechnology",
+   "price": 1187.72,
+   "move_pct": -0.63,
    "move_label": "today",
-   "rel_volume": 1.27,
-   "market_cap": 129113202688.0,
-   "score": 65,
+   "rel_volume": 1.29,
+   "market_cap": 74691043328.0,
+   "score": 66,
    "confidence": "Medium",
-   "risk": "Moderate",
+   "risk": "High",
    "reasons": [
-    "9 analysts rate it 'buy' with 15% average upside (target $62.01)",
-    "Revenue growing 16% year over year",
+    "Earnings growing 51% year over year",
+    "Revenue growing 52% year over year",
     "In a steady uptrend, above its 50-day and 200-day averages",
-    "Up 26% over the past three months",
-    "Reasonably priced at 10x next year's earnings"
+    "Up 21% over the past three months"
    ],
-   "risks": [],
+   "risks": [
+    "Trading at or above the average analyst target, so the easy upside may be priced in"
+   ],
    "projection": {
-    "target_low": 48.0,
-    "target_mean": 62.0056,
-    "target_high": 69.0,
-    "bear": -10.7,
-    "base": 15.3,
-    "bull": 28.3,
-    "analysts": 9,
+    "target_low": 920.0,
+    "target_mean": 1241.1304,
+    "target_high": 1490.0,
+    "bear": -22.5,
+    "base": 4.5,
+    "bull": 25.5,
+    "analysts": 23,
     "rating": "buy",
-    "rating_mean": 1.6
+    "rating_mean": 1.56
    },
-   "daily_swing": 2.86,
-   "ret_5d": 0.8061,
-   "ret_20d": 14.6237,
-   "ret_60d": 25.8661,
+   "daily_swing": 3.97,
+   "ret_5d": 19.4241,
+   "ret_20d": 32.7403,
+   "ret_60d": 20.6983,
    "earnings": null,
    "spark": [
-    41.6,
-    41.79,
-    41.89,
-    42.24,
-    43.13,
-    44.34,
-    45.55,
-    45.33,
-    47.47,
-    46.91,
-    47.04,
-    48.12,
-    48.23,
-    48.43,
-    48.46,
-    48.37,
-    48.39,
-    47.53,
-    47.12,
-    46.06,
-    46.52,
-    46.77,
-    51.9,
-    54.39,
-    53.34,
-    53.71,
-    54.2,
-    54.65,
-    54.12,
-    53.77
+    873.71,
+    869.33,
+    882.48,
+    891.76,
+    897.85,
+    892.87,
+    874.97,
+    901.12,
+    931.38,
+    894.77,
+    927.21,
+    962.27,
+    971.55,
+    977.58,
+    981.33,
+    960.04,
+    950.95,
+    947.52,
+    941.25,
+    942.04,
+    925.7,
+    943.52,
+    986.35,
+    981.05,
+    994.54,
+    997.85,
+    986.78,
+    1145.67,
+    1195.23,
+    1187.72
    ],
    "news": [
     {
-     "title": "Health Care Roundup: Market Talk",
-     "url": "https://www.wsj.com/business/health-care-roundup-market-talk-b2a277ac?siteid=yhoof2&yptr=yahoo",
-     "publisher": "The Wall Street Journal"
+     "title": "Argenx Stocks Soar 15.9% as Empasiprubart Beats IVIg in Phase 3",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/argenx-stocks-soar-15-9-135748090.html",
+     "publisher": "GuruFocus.com"
     },
     {
-     "title": "What Could Send Regeneron Stock Higher In The Next Six Months?",
-     "url": "https://www.trefis.com/stock/regn/articles/631354/what-could-send-regeneron-stock-higher-in-the-next-six-months/2026-12-04",
-     "publisher": "Trefis"
+     "title": "Why argenx (ENXTBR:ARGX) Is Up 16.7% And What's Next After Phase 3 Trial Win",
+     "url": "https://finance.yahoo.com/healthcare/articles/why-argenx-enxtbr-argx-16-171446373.html",
+     "publisher": "Simply Wall St."
     }
    ],
-   "streak": 1,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=SNY"
+   "streak": 3,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ARGX"
   },
   {
    "symbol": "REGN",
@@ -1486,7 +2272,7 @@
    "price": 1018.84,
    "move_pct": 1.74,
    "move_label": "today",
-   "rel_volume": 1.15,
+   "rel_volume": 1.14,
    "market_cap": 105396813824.0,
    "score": 64,
    "confidence": "Medium",
@@ -1510,7 +2296,7 @@
     "bull": 15.3,
     "analysts": 27,
     "rating": "buy",
-    "rating_mean": 1.7857
+    "rating_mean": 1.8214
    },
    "daily_swing": 1.91,
    "ret_5d": 2.6912,
@@ -1551,17 +2337,17 @@
    ],
    "news": [
     {
+     "title": "5 Most Popular GLP-1 and Weight Loss Drug Stocks Among Hedge Funds Heading Into 2027",
+     "url": "https://finance.yahoo.com/healthcare/articles/5-most-popular-glp-1-125718684.html",
+     "publisher": "Insider Monkey"
+    },
+    {
      "title": "Sector Update: Healthcare Stocks Gain Late Afternoon",
      "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-gain-afternoon-204530613.html",
      "publisher": "MT Newswires"
-    },
-    {
-     "title": "Alvotech stock jumps after FDA approves JYELEI as interchangeable biosimilar",
-     "url": "https://finance.yahoo.com/healthcare/articles/alvotech-stock-jumps-fda-approves-140507890.html",
-     "publisher": "Investing.com"
     }
    ],
-   "streak": 9,
+   "streak": 10,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=REGN"
   },
   {
@@ -1572,7 +2358,7 @@
    "price": 49.56,
    "move_pct": -0.85,
    "move_label": "day + after-hours",
-   "rel_volume": 0.7,
+   "rel_volume": 0.71,
    "market_cap": 11131350016.0,
    "score": 64,
    "confidence": "Medium",
@@ -1721,18 +2507,270 @@
    ],
    "news": [
     {
-     "title": "Doug McMillon Started at Walmart Unloading Trucks for $6.50 an Hour in 1984 and Retired as CEO With More Than $500 Million in Stock. Disney Just Gave Him the Board Seat Bob Iger Is Leaving",
-     "url": "https://247wallst.com/investing/2026/12/04/doug-mcmillon-started-at-walmart-unloading-trucks-for-6-50-an-hour-in-1984-and-retired-as-ceo-with-more-than-500-million-in-stock-disney-just-gave-him-the-board-seat-bob-iger-is-leaving/",
+     "title": "Disney Suspended Its Dividend in 2020. Now It\u2019s Raising the Payout by 33%",
+     "url": "https://247wallst.com/investing/2026/12/05/disney-suspended-its-dividend-in-2020-now-its-raising-the-payout-by-33/",
      "publisher": "24/7 Wall St."
     },
     {
-     "title": "Disney Recruits the Man Who Ran Walmart for 12 Years",
-     "url": "https://247wallst.com/investing/2026/12/04/disney-recruits-the-man-who-ran-walmart-for-12-years/",
-     "publisher": "24/7 Wall St."
+     "title": "Disney Has Ripped 23% in a Year. Josh Brown Expects Avengers to Be \u201cGigantic.\u201d Is It Too Late to Buy?",
+     "url": "https://www.tikr.com/blog/disney-has-ripped-23-in-a-year-josh-brown-expects-avengers-to-be-gigantic-is-it-too-late-to-buy?ref=yahoofinance&tlnk=yf-261205-fg3gv9gj",
+     "publisher": "TIKR"
     }
    ],
-   "streak": 7,
+   "streak": 8,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=DIS"
+  },
+  {
+   "symbol": "SNY",
+   "name": "Sanofi",
+   "sector": "Healthcare",
+   "industry": "Drug Manufacturers - General",
+   "price": 53.77,
+   "move_pct": -0.65,
+   "move_label": "today",
+   "rel_volume": 1.27,
+   "market_cap": 129113202688.0,
+   "score": 63,
+   "confidence": "Medium",
+   "risk": "Moderate",
+   "reasons": [
+    "9 analysts rate it 'buy' with 15% average upside (target $62.01)",
+    "Revenue growing 16% year over year",
+    "In a steady uptrend, above its 50-day and 200-day averages",
+    "Up 26% over the past three months",
+    "Reasonably priced at 10x next year's earnings"
+   ],
+   "risks": [],
+   "projection": {
+    "target_low": 48.0,
+    "target_mean": 62.0056,
+    "target_high": 69.0,
+    "bear": -10.7,
+    "base": 15.3,
+    "bull": 28.3,
+    "analysts": 9,
+    "rating": "buy",
+    "rating_mean": 1.8
+   },
+   "daily_swing": 2.86,
+   "ret_5d": 0.8061,
+   "ret_20d": 14.6237,
+   "ret_60d": 25.8661,
+   "earnings": null,
+   "spark": [
+    41.6,
+    41.79,
+    41.89,
+    42.24,
+    43.13,
+    44.34,
+    45.55,
+    45.33,
+    47.47,
+    46.91,
+    47.04,
+    48.12,
+    48.23,
+    48.43,
+    48.46,
+    48.37,
+    48.39,
+    47.53,
+    47.12,
+    46.06,
+    46.52,
+    46.77,
+    51.9,
+    54.39,
+    53.34,
+    53.71,
+    54.2,
+    54.65,
+    54.12,
+    53.77
+   ],
+   "news": [
+    {
+     "title": "Health Care Roundup: Market Talk",
+     "url": "https://www.wsj.com/business/health-care-roundup-market-talk-b2a277ac?siteid=yhoof2&yptr=yahoo",
+     "publisher": "The Wall Street Journal"
+    },
+    {
+     "title": "What Could Send Regeneron Stock Higher In The Next Six Months?",
+     "url": "https://www.trefis.com/stock/regn/articles/631354/what-could-send-regeneron-stock-higher-in-the-next-six-months/2026-12-04",
+     "publisher": "Trefis"
+    }
+   ],
+   "streak": 2,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=SNY"
+  },
+  {
+   "symbol": "BBIO",
+   "name": "BridgeBio Pharma, Inc.",
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
+   "price": 90.75,
+   "move_pct": -0.62,
+   "move_label": "day + after-hours",
+   "rel_volume": 0.62,
+   "market_cap": 17678172160.0,
+   "score": 62,
+   "confidence": "Medium",
+   "risk": "Moderate",
+   "reasons": [
+    "20 analysts rate it 'strong buy' with 21% average upside (target $109.60)",
+    "Revenue growing 193% year over year",
+    "In a steady uptrend, above its 50-day and 200-day averages",
+    "Up 25% over the past three months"
+   ],
+   "risks": [],
+   "projection": {
+    "target_low": 80.0,
+    "target_mean": 109.6,
+    "target_high": 156.0,
+    "bear": -11.8,
+    "base": 20.8,
+    "bull": 71.9,
+    "analysts": 20,
+    "rating": "strong buy",
+    "rating_mean": 1.5
+   },
+   "daily_swing": 2.93,
+   "ret_5d": -0.4061,
+   "ret_20d": 22.1893,
+   "ret_60d": 25.1724,
+   "earnings": null,
+   "spark": [
+    68.56,
+    68.15,
+    69.37,
+    70.82,
+    70.73,
+    74.95,
+    75.0,
+    74.03,
+    77.89,
+    74.27,
+    74.29,
+    77.93,
+    78.67,
+    79.54,
+    78.17,
+    78.3,
+    77.36,
+    76.8,
+    78.01,
+    78.18,
+    76.03,
+    79.12,
+    85.87,
+    89.79,
+    91.12,
+    89.11,
+    85.93,
+    87.95,
+    90.56,
+    90.75
+   ],
+   "news": [
+    {
+     "title": "Two Biotechs Flash Strength As Cybersecurity Stock Tests Pivot",
+     "url": "https://www.investors.com/research/biotech-eton-stock-sentinelone-cybersecurity-markets-investing/?src=A00220&yptr=yahoo",
+     "publisher": "Investor's Business Daily"
+    },
+    {
+     "title": "FDA Decision Watch: Savara\u2019s Wait Continues, Vertex Faces Regulatory Delay, Five Drugmakers Secured Approvals Last Week",
+     "url": "https://stocktwits.com/news-articles/markets/equity/fda-decision-watch-savara--vertex-faces-regulatory-delay-five-drugmakers-secured-approvals/cNR4OeER9Fl",
+     "publisher": "Stocktwits"
+    }
+   ],
+   "streak": 0,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=BBIO"
+  },
+  {
+   "symbol": "GMAB",
+   "name": "Genmab A/S",
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
+   "price": 56.87,
+   "move_pct": -5.79,
+   "move_label": "day + after-hours",
+   "rel_volume": 2.83,
+   "market_cap": 35136184320.0,
+   "score": 61,
+   "confidence": "Medium",
+   "risk": "Moderate",
+   "reasons": [
+    "11 analysts rate it 'strong buy' with 16% average upside (target $66.15)",
+    "Revenue growing 16% year over year",
+    "In a steady uptrend, above its 50-day and 200-day averages",
+    "Up 76% over the past three months"
+   ],
+   "risks": [
+    "Earnings shrinking (-15% year over year)"
+   ],
+   "projection": {
+    "target_low": 56.0,
+    "target_mean": 66.1454,
+    "target_high": 80.0,
+    "bear": -1.5,
+    "base": 16.3,
+    "bull": 40.7,
+    "analysts": 11,
+    "rating": "strong buy",
+    "rating_mean": 1.4167
+   },
+   "daily_swing": 2.88,
+   "ret_5d": -1.5238,
+   "ret_20d": 7.8309,
+   "ret_60d": 76.4505,
+   "earnings": null,
+   "spark": [
+    43.79,
+    44.69,
+    44.67,
+    57.29,
+    56.49,
+    57.06,
+    54.92,
+    55.52,
+    55.12,
+    52.74,
+    53.63,
+    55.8,
+    54.07,
+    53.87,
+    51.74,
+    51.37,
+    51.57,
+    51.96,
+    50.97,
+    51.35,
+    50.6,
+    53.17,
+    56.57,
+    56.8,
+    57.75,
+    57.89,
+    57.21,
+    58.9,
+    59.94,
+    56.87
+   ],
+   "news": [
+    {
+     "title": "How Investors Are Reacting To AbbVie (ABBV) U.S. Cancer Filing Delay",
+     "url": "https://finance.yahoo.com/healthcare/articles/investors-reacting-abbvie-abbv-u-180832932.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "IBD 50 Stock Genmab Slammed On A Surprise Delay For Its AbbVie-Tied Cancer Drug",
+     "url": "https://www.investors.com/news/technology/genmab-stock-epkinly-delay-abbvie/?src=A00220&yptr=yahoo",
+     "publisher": "Investor's Business Daily"
+    }
+   ],
+   "streak": 0,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=GMAB"
   }
  ],
  "since_last": {
@@ -1855,9 +2893,145 @@
    "symbol": "TOL",
    "date": "2026-12-07T21:00:00+00:00",
    "timing": "after the close",
-   "eps_est": 4.87,
+   "eps_est": 4.85,
    "company": "Toll Brothers, Inc.",
    "market_cap": 13412917095.0317
+  },
+  {
+   "symbol": "GME",
+   "date": "2026-12-08T10:00:00+00:00",
+   "timing": "during the day",
+   "eps_est": 0.2,
+   "company": "GameStop Corp.",
+   "market_cap": 12713425332.9037
+  },
+  {
+   "symbol": "CNM",
+   "date": "2026-12-08T13:30:00+00:00",
+   "timing": "before the open",
+   "eps_est": 0.71,
+   "company": "Core & Main, Inc.",
+   "market_cap": 7271425762.9769
+  },
+  {
+   "symbol": "SAIL",
+   "date": "2026-12-08T13:30:00+00:00",
+   "timing": "before the open",
+   "eps_est": 0.08,
+   "company": "SailPoint, Inc.",
+   "market_cap": 14997848860.2526
+  },
+  {
+   "symbol": "SUNB",
+   "date": "2026-12-08T13:30:00+00:00",
+   "timing": "before the open",
+   "eps_est": 1.27,
+   "company": "Sunbelt Rentals Holdings, Inc.",
+   "market_cap": 33662186913.8016
+  },
+  {
+   "symbol": "OLLI",
+   "date": "2026-12-08T13:30:00+00:00",
+   "timing": "before the open",
+   "eps_est": 0.73,
+   "company": "Ollie's Bargain Outlet Holdings, Inc.",
+   "market_cap": 5574321279.9819
+  },
+  {
+   "symbol": "ASO",
+   "date": "2026-12-08T13:30:00+00:00",
+   "timing": "before the open",
+   "eps_est": 1.06,
+   "company": "Academy Sports and Outdoors, Inc.",
+   "market_cap": 4091301668.3791
+  },
+  {
+   "symbol": "KFY",
+   "date": "2026-12-08T13:30:00+00:00",
+   "timing": "before the open",
+   "eps_est": 1.36,
+   "company": "Korn Ferry",
+   "market_cap": 3974612212.0998
+  },
+  {
+   "symbol": "THO",
+   "date": "2026-12-08T13:30:00+00:00",
+   "timing": "before the open",
+   "eps_est": 0.11,
+   "company": "THOR Industries, Inc.",
+   "market_cap": 3849191198.3826
+  },
+  {
+   "symbol": "BRC",
+   "date": "2026-12-08T13:30:00+00:00",
+   "timing": "before the open",
+   "eps_est": 1.41,
+   "company": "Brady Corporation",
+   "market_cap": 3592479720.8375
+  },
+  {
+   "symbol": "WLY",
+   "date": "2026-12-08T13:30:00+00:00",
+   "timing": "before the open",
+   "eps_est": 1.24,
+   "company": "John Wiley & Sons, Inc.",
+   "market_cap": 2390254131.0662
+  },
+  {
+   "symbol": "UNFI",
+   "date": "2026-12-08T13:30:00+00:00",
+   "timing": "before the open",
+   "eps_est": 0.68,
+   "company": "United Natural Foods, Inc.",
+   "market_cap": 3049499086.8129
+  },
+  {
+   "symbol": "SNPS",
+   "date": "2026-12-08T21:00:00+00:00",
+   "timing": "after the close",
+   "eps_est": 4.13,
+   "company": "Synopsys, Inc.",
+   "market_cap": 77890717106.0145
+  },
+  {
+   "symbol": "BRZE",
+   "date": "2026-12-08T21:00:00+00:00",
+   "timing": "after the close",
+   "eps_est": 0.14,
+   "company": "Braze, Inc.",
+   "market_cap": 5303722500.8103
+  },
+  {
+   "symbol": "AVAV",
+   "date": "2026-12-08T21:00:00+00:00",
+   "timing": "after the close",
+   "eps_est": 0.42,
+   "company": "AeroVironment, Inc.",
+   "market_cap": 5288402126.046
+  },
+  {
+   "symbol": "LULU",
+   "date": "2026-12-08T21:00:00+00:00",
+   "timing": "after the close",
+   "eps_est": 2.21,
+   "company": "lululemon athletica inc.",
+   "market_cap": 11879112841.3817
+  },
+  {
+   "symbol": "NAVN",
+   "date": "2026-12-08T21:00:00+00:00",
+   "timing": "after the close",
+   "eps_est": 0.12,
+   "company": "Navan, Inc.",
+   "market_cap": 7742003837.6835
+  },
+  {
+   "symbol": "CASY",
+   "date": "2026-12-08T21:00:00+00:00",
+   "timing": "after the close",
+   "eps_est": 5.73,
+   "company": "Casey's General Stores, Inc.",
+   "market_cap": 26704460582.7183
   }
  ],
  "disclaimer": "Leia ranks setups from public data; she does not predict prices and this is not financial advice. Short-term trading is risky and most picks with big upside carry matching downside.",
@@ -2024,6 +3198,12 @@
    },
    {
     "date": "2026-12-04",
+    "fast": 1051.61,
+    "steady": 1032.6,
+    "spy": 993.4
+   },
+   {
+    "date": "2026-12-05",
     "fast": 1051.61,
     "steady": 1032.6,
     "spy": 993.4
