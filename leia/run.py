@@ -11,7 +11,7 @@ from pathlib import Path
 
 from . import notify, paper, persona, scorecard, signals, sources
 
-N_CATALYST, N_CORE = 12, 8
+N_CATALYST, N_CORE = 20, 12
 
 
 def push_slot(now):
@@ -110,11 +110,11 @@ def main():
     earn = sources.earnings_calendar(days=3)
     print(f"[leia] {len(snaps)} stocks, market state {state}, {len(earn)} upcoming earnings")
 
-    cat_syms = sorted(snaps, key=lambda s: signals.prelim_catalyst(snaps[s]), reverse=True)[:45]
+    cat_syms = sorted(snaps, key=lambda s: signals.prelim_catalyst(snaps[s]), reverse=True)[:80]
     earn_syms = sorted((s for s in earn if s in snaps and (snaps[s]["market_cap"] or 0) >= 1e9),
-                       key=lambda s: snaps[s]["market_cap"], reverse=True)[:15]
+                       key=lambda s: snaps[s]["market_cap"], reverse=True)[:20]
     core_ranked = [(signals.prelim_core(v), s) for s, v in snaps.items()]
-    core_syms = [s for _, s in sorted((x for x in core_ranked if x[0] is not None), reverse=True)[:45]]
+    core_syms = [s for _, s in sorted((x for x in core_ranked if x[0] is not None), reverse=True)[:80]]
     cat_pool = list(dict.fromkeys(cat_syms + earn_syms))
     pool = set(cat_pool) | set(core_syms)
 
