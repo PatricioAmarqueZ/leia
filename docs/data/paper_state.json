@@ -1,34 +1,8 @@
 {
  "sleeves": {
   "fast": {
-   "cash": 0.0,
+   "cash": 628.3909469876365,
    "positions": [
-    {
-     "symbol": "PRAX",
-     "name": "Praxis Precision Medicines, Inc",
-     "qty": 0.51315,
-     "entry": 389.7494,
-     "cost": 200.0,
-     "entry_date": "2026-12-01",
-     "bought_at": "2026-12-02",
-     "stop": 362.4669,
-     "target": 428.7243,
-     "score": 60,
-     "last_price": 392.89
-    },
-    {
-     "symbol": "GTN",
-     "name": "Gray Media, Inc.",
-     "qty": 28.58372,
-     "entry": 6.997,
-     "cost": 200.0,
-     "entry_date": "2026-12-01",
-     "bought_at": "2026-12-02",
-     "stop": 6.5072,
-     "target": 7.6967,
-     "score": 59,
-     "last_price": 6.88
-    },
     {
      "symbol": "ARGX",
      "name": "argenx SE",
@@ -40,7 +14,7 @@
      "stop": 1086.507,
      "target": 1285.1158,
      "score": 81,
-     "last_price": 1194.96
+     "last_price": 1186.07
     },
     {
      "symbol": "BIIB",
@@ -53,20 +27,7 @@
      "stop": 285.9594,
      "target": 338.2315,
      "score": 75,
-     "last_price": 294.99
-    },
-    {
-     "symbol": "CRTO",
-     "name": "Criteo S.A.",
-     "qty": 9.890324,
-     "entry": 22.3824,
-     "cost": 221.37,
-     "entry_date": "2026-12-07",
-     "bought_at": "2026-12-08",
-     "stop": 20.8156,
-     "target": 24.6206,
-     "score": 59,
-     "last_price": 22.36
+     "last_price": 300.06
     }
    ],
    "closed": [
@@ -99,6 +60,36 @@
      "reason": "profit target",
      "pnl": 21.37,
      "pnl_pct": 10.68
+    },
+    {
+     "symbol": "PRAX",
+     "entry": 389.7494,
+     "exit": 362.1044,
+     "entry_date": "2026-12-01",
+     "exit_date": "2026-12-08",
+     "reason": "stop-loss",
+     "pnl": -14.19,
+     "pnl_pct": -7.09
+    },
+    {
+     "symbol": "GTN",
+     "entry": 6.997,
+     "exit": 6.973,
+     "entry_date": "2026-12-01",
+     "exit_date": "2026-12-08",
+     "reason": "time limit",
+     "pnl": -0.69,
+     "pnl_pct": -0.34
+    },
+    {
+     "symbol": "CRTO",
+     "entry": 22.3824,
+     "exit": 24.596,
+     "entry_date": "2026-12-07",
+     "exit_date": "2026-12-08",
+     "reason": "profit target",
+     "pnl": 21.89,
+     "pnl_pct": 9.89
     }
    ],
    "last_buy_session": "2026-12-08"
@@ -117,7 +108,7 @@
      "stop": 383.7834,
      "target": 511.7112,
      "score": 73,
-     "last_price": 452.62
+     "last_price": 448.76
     },
     {
      "symbol": "SN",
@@ -130,7 +121,7 @@
      "stop": 216.5944,
      "target": 288.7925,
      "score": 69,
-     "last_price": 264.23
+     "last_price": 254.95
     },
     {
      "symbol": "U",
@@ -143,7 +134,7 @@
      "stop": 48.2972,
      "target": 64.3963,
      "score": 68,
-     "last_price": 50.45
+     "last_price": 52.31
     },
     {
      "symbol": "CHYM",
@@ -156,7 +147,7 @@
      "stop": 30.9279,
      "target": 41.2372,
      "score": 67,
-     "last_price": 36.13
+     "last_price": 36.16
     },
     {
      "symbol": "LTH",
@@ -169,7 +160,7 @@
      "stop": 42.2432,
      "target": 56.3243,
      "score": 67,
-     "last_price": 49.44
+     "last_price": 47.27
     }
    ],
    "closed": [],
@@ -215,9 +206,9 @@
   },
   {
    "date": "2026-12-08",
-   "fast": 1055.06,
-   "steady": 1040.84,
-   "spy": 983.93
+   "fast": 1065.99,
+   "steady": 1029.18,
+   "spy": 988.32
   }
  ],
  "start_date": "2026-12-01",
