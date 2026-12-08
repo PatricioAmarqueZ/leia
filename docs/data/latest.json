@@ -1,11 +1,11 @@
 {
  "assistant": "Leia",
- "generated_at": "2026-12-07T19:35:19.921403-05:00",
- "date": "2026-12-07",
- "market_state": "POST",
- "universe_size": 2791,
- "greeting": "Good evening. Leia here. Markets are closed, so this is your look ahead.",
- "summary": "I've been through 2,791 stocks. 20 short-term setups made the cut, led by CRTO with a score of 59. 1 of them report earnings shortly, so do mind the gap. For steadier holds, U tops the list.",
+ "generated_at": "2026-12-08T01:53:39.953901-05:00",
+ "date": "2026-12-08",
+ "market_state": "PREPRE",
+ "universe_size": 2789,
+ "greeting": "Good morning. Leia here. Markets are closed, so this is your look ahead.",
+ "summary": "I've been through 2,789 stocks. 20 short-term setups made the cut, led by CRTO with a score of 59. 1 of them report earnings shortly, so do mind the gap. For steadier holds, U tops the list.",
  "market": {
   "S&P 500": {
    "price": 721.14,
@@ -105,95 +105,8 @@
      "publisher": "TIKR"
     }
    ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CRTO"
-  },
-  {
-   "symbol": "ATEN",
-   "name": "A10 Networks, Inc.",
-   "sector": "Technology",
-   "industry": "Software - Infrastructure",
-   "price": 36.66,
-   "move_pct": 5.15,
-   "move_label": "day + after-hours",
-   "rel_volume": 2.83,
-   "market_cap": 2826690816.0,
-   "score": 57,
-   "confidence": "Medium",
-   "risk": "High",
-   "reasons": [
-    "Up 5.2% day + after-hours",
-    "Trading 2.8x its normal volume, so real money is behind the move",
-    "Within 4.8% of its 52-week high",
-    "Uptrend intact: above both its 50-day and 200-day averages",
-    "Momentum: up 48% over the past month"
-   ],
-   "risks": [
-    "Already 4% above the average analyst target",
-    "Heavily shorted stocks are violent in both directions"
-   ],
-   "projection": {
-    "target_low": 24.0,
-    "target_mean": 35.3333,
-    "target_high": 45.0,
-    "bear": -34.5,
-    "base": -3.6,
-    "bull": 22.7,
-    "analysts": 6,
-    "rating": "buy",
-    "rating_mean": 1.8333
-   },
-   "daily_swing": 3.87,
-   "ret_5d": 9.925,
-   "ret_20d": 48.372,
-   "ret_60d": 48.4919,
-   "earnings": null,
-   "spark": [
-    25.74,
-    26.84,
-    26.39,
-    25.79,
-    24.43,
-    23.47,
-    24.25,
-    23.76,
-    22.55,
-    24.71,
-    27.0,
-    27.73,
-    28.68,
-    29.24,
-    28.6,
-    29.08,
-    29.28,
-    32.36,
-    32.54,
-    30.36,
-    32.04,
-    30.94,
-    31.1,
-    32.38,
-    33.35,
-    34.06,
-    34.31,
-    34.35,
-    35.21,
-    36.66
-   ],
-   "news": [
-    {
-     "title": "How Did Fortinet Stock Leave Tenable Behind?",
-     "url": "https://www.trefis.com/stock/tenb/articles/631823/how-did-fortinet-stock-leave-tenable-behind/2026-12-07",
-     "publisher": "Trefis"
-    },
-    {
-     "title": "Top 3 Cybersecurity Stocks With Revenue Growth Over 11%",
-     "url": "https://finance.yahoo.com/technology/ai/articles/top-3-cybersecurity-stocks-revenue-011128193.html",
-     "publisher": "Simply Wall St."
-    }
-   ],
    "streak": 1,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ATEN"
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CRTO"
   },
   {
    "symbol": "MMSI",
@@ -205,7 +118,7 @@
    "move_label": "day + after-hours",
    "rel_volume": 2.97,
    "market_cap": 5457660928.0,
-   "score": 54,
+   "score": 58,
    "confidence": "Medium",
    "risk": "Moderate",
    "reasons": [
@@ -213,19 +126,19 @@
     "Trading 3.0x its normal volume, so real money is behind the move",
     "Within 4.0% of its 52-week high",
     "Uptrend intact: above both its 50-day and 200-day averages",
-    "12 analysts see 18% upside on average (target $107.00)"
+    "12 analysts see 18% upside on average (target $107.25)"
    ],
    "risks": [],
    "projection": {
     "target_low": 90.0,
-    "target_mean": 107.0,
-    "target_high": 123.0,
+    "target_mean": 107.25,
+    "target_high": 124.0,
     "bear": -1.2,
-    "base": 17.5,
-    "bull": 35.0,
+    "base": 17.7,
+    "bull": 36.1,
     "analysts": 12,
-    "rating": "none",
-    "rating_mean": null
+    "rating": "buy",
+    "rating_mean": 1.9167
    },
    "daily_swing": 2.62,
    "ret_5d": 6.6628,
@@ -276,8 +189,94 @@
      "publisher": "MT Newswires"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=MMSI"
+  },
+  {
+   "symbol": "ATEN",
+   "name": "A10 Networks, Inc.",
+   "sector": "Technology",
+   "industry": "Software - Infrastructure",
+   "price": 36.66,
+   "move_pct": 5.15,
+   "move_label": "day + after-hours",
+   "rel_volume": 2.83,
+   "market_cap": 2826690816.0,
+   "score": 57,
+   "confidence": "Medium",
+   "risk": "High",
+   "reasons": [
+    "Up 5.2% day + after-hours",
+    "Trading 2.8x its normal volume, so real money is behind the move",
+    "Within 4.8% of its 52-week high",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "Momentum: up 48% over the past month"
+   ],
+   "risks": [
+    "Heavily shorted stocks are violent in both directions"
+   ],
+   "projection": {
+    "target_low": 24.0,
+    "target_mean": 36.7143,
+    "target_high": 45.0,
+    "bear": -34.5,
+    "base": 0.1,
+    "bull": 22.7,
+    "analysts": 7,
+    "rating": "buy",
+    "rating_mean": 1.7143
+   },
+   "daily_swing": 3.87,
+   "ret_5d": 9.925,
+   "ret_20d": 48.372,
+   "ret_60d": 48.4919,
+   "earnings": null,
+   "spark": [
+    25.74,
+    26.84,
+    26.39,
+    25.79,
+    24.43,
+    23.47,
+    24.25,
+    23.76,
+    22.55,
+    24.71,
+    27.0,
+    27.73,
+    28.68,
+    29.24,
+    28.6,
+    29.08,
+    29.28,
+    32.36,
+    32.54,
+    30.36,
+    32.04,
+    30.94,
+    31.1,
+    32.38,
+    33.35,
+    34.06,
+    34.31,
+    34.35,
+    35.21,
+    36.66
+   ],
+   "news": [
+    {
+     "title": "How Did Fortinet Stock Leave Tenable Behind?",
+     "url": "https://www.trefis.com/stock/tenb/articles/631823/how-did-fortinet-stock-leave-tenable-behind/2026-12-07",
+     "publisher": "Trefis"
+    },
+    {
+     "title": "Top 3 Cybersecurity Stocks With Revenue Growth Over 11%",
+     "url": "https://finance.yahoo.com/technology/ai/articles/top-3-cybersecurity-stocks-revenue-011128193.html",
+     "publisher": "Simply Wall St."
+    }
+   ],
+   "streak": 2,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ATEN"
   },
   {
    "symbol": "MOD",
@@ -363,7 +362,7 @@
      "publisher": "The Wall Street Journal"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=MOD"
   },
   {
@@ -450,7 +449,7 @@
      "publisher": "Zacks"
     }
    ],
-   "streak": 2,
+   "streak": 3,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=OBIO"
   },
   {
@@ -534,7 +533,7 @@
      "publisher": "Simply Wall St."
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=MGNI"
   },
   {
@@ -543,7 +542,7 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "price": 3.72,
-   "move_pct": 8.54,
+   "move_pct": 8.64,
    "move_label": "day + after-hours",
    "rel_volume": 5.25,
    "market_cap": 840945472.0,
@@ -551,7 +550,7 @@
    "confidence": "Medium",
    "risk": "Very high",
    "reasons": [
-    "Up 8.5% day + after-hours",
+    "Up 8.6% day + after-hours",
     "Trading 5.3x its normal volume, so real money is behind the move",
     "Uptrend intact: above both its 50-day and 200-day averages",
     "Momentum: up 182% over the past month"
@@ -612,7 +611,7 @@
      "publisher": "Barchart"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=LAES"
   },
   {
@@ -621,7 +620,7 @@
    "sector": "Healthcare",
    "industry": "Biotechnology",
    "price": 4.2,
-   "move_pct": 23.18,
+   "move_pct": 22.83,
    "move_label": "day + after-hours",
    "rel_volume": 1.08,
    "market_cap": 645130816.0,
@@ -629,7 +628,7 @@
    "confidence": "Speculative",
    "risk": "Very high",
    "reasons": [
-    "Up 23.2% day + after-hours",
+    "Up 22.8% day + after-hours",
     "Uptrend intact: above both its 50-day and 200-day averages",
     "Momentum: up 27% over the past month"
    ],
@@ -684,7 +683,7 @@
      "publisher": "Stocktwits"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=INDP"
   },
   {
@@ -768,7 +767,7 @@
      "publisher": "Zacks"
     }
    ],
-   "streak": 5,
+   "streak": 6,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CHYM"
   },
   {
@@ -791,19 +790,19 @@
     "Momentum: up 31% over the past month"
    ],
    "risks": [
-    "Already 21% above the average analyst target",
+    "Already 18% above the average analyst target",
     "Typically swings about 4.5% a day"
    ],
    "projection": {
     "target_low": 33.0,
-    "target_mean": 51.1806,
+    "target_mean": 52.6512,
     "target_high": 80.0,
     "bear": -48.8,
-    "base": -20.7,
+    "base": -18.4,
     "bull": 24.0,
     "analysts": 34,
     "rating": "buy",
-    "rating_mean": 2.3429
+    "rating_mean": 2.2857
    },
    "daily_swing": 4.51,
    "ret_5d": 13.7767,
@@ -849,12 +848,12 @@
      "publisher": "Yahoo Finance"
     },
     {
-     "title": "Bank of America\u2019s $80 Target Says Roblox\u2019s Selloff Went Too Far",
-     "url": "https://www.tikr.com/blog/bank-of-americas-80-target-says-robloxs-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261207-r6h4wmv2",
-     "publisher": "TIKR"
+     "title": "RBLX Stock Heads For First Annual Decline Since 2022 \u2013 But Morgan Stanley Sees Platform Changes Driving 2027 Bookings Recovery",
+     "url": "https://stocktwits.com/news-articles/markets/equity/rblx-stock-first-annual-decline-since-2022-morgan-stanley-platform-changes-bookings-recovery/cN50e5zR9uE",
+     "publisher": "Stocktwits"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=RBLX"
   },
   {
@@ -863,7 +862,7 @@
    "sector": "Technology",
    "industry": "Software - Infrastructure",
    "price": 32.22,
-   "move_pct": 0.29,
+   "move_pct": 0.19,
    "move_label": "day + after-hours",
    "rel_volume": 2.9,
    "market_cap": 11177653248.0,
@@ -940,7 +939,7 @@
      "publisher": "The Wall Street Journal"
     }
    ],
-   "streak": 2,
+   "streak": 3,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=S"
   },
   {
@@ -964,18 +963,18 @@
     "Momentum: up 25% over the past month"
    ],
    "risks": [
-    "Already 15% above the average analyst target"
+    "Already 14% above the average analyst target"
    ],
    "projection": {
     "target_low": 68.0,
-    "target_mean": 89.4615,
+    "target_mean": 91.3846,
     "target_high": 140.0,
     "bear": -35.7,
-    "base": -15.4,
+    "base": -13.6,
     "bull": 32.4,
     "analysts": 13,
-    "rating": "none",
-    "rating_mean": null
+    "rating": "hold",
+    "rating_mean": 2.6
    },
    "daily_swing": 3.07,
    "ret_5d": 21.0743,
@@ -1026,7 +1025,7 @@
      "publisher": "TIKR"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=BAH"
   },
   {
@@ -1035,7 +1034,7 @@
    "sector": "Communication Services",
    "industry": "Entertainment",
    "price": 191.37,
-   "move_pct": 2.8,
+   "move_pct": 2.79,
    "move_label": "day + after-hours",
    "rel_volume": 1.09,
    "market_cap": 45105246208.0,
@@ -1054,10 +1053,10 @@
    ],
    "projection": {
     "target_low": 145.0,
-    "target_mean": 203.9583,
+    "target_mean": 204.3333,
     "target_high": 221.0,
     "bear": -24.2,
-    "base": 6.6,
+    "base": 6.8,
     "bull": 15.5,
     "analysts": 24,
     "rating": "buy",
@@ -1112,8 +1111,95 @@
      "publisher": "Trefis"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=LYV"
+  },
+  {
+   "symbol": "REPL",
+   "name": "Replimune Group, Inc.",
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
+   "price": 26.9,
+   "move_pct": 1.05,
+   "move_label": "today",
+   "rel_volume": 0.93,
+   "market_cap": 2550130688.0,
+   "score": 43,
+   "confidence": "Speculative",
+   "risk": "High",
+   "reasons": [
+    "At or breaking through its 52-week high",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "Momentum: up 24% over the past month",
+    "35% of the float is sold short: fuel for a squeeze if it keeps rising"
+   ],
+   "risks": [
+    "Already 5% above the average analyst target",
+    "Heavily shorted stocks are violent in both directions",
+    "Typically swings about 4.5% a day"
+   ],
+   "projection": {
+    "target_low": 19.0,
+    "target_mean": 25.5,
+    "target_high": 31.0,
+    "bear": -29.4,
+    "base": -5.2,
+    "bull": 15.2,
+    "analysts": 6,
+    "rating": "buy",
+    "rating_mean": 1.75
+   },
+   "daily_swing": 4.46,
+   "ret_5d": 10.6086,
+   "ret_20d": 24.4218,
+   "ret_60d": 108.2043,
+   "earnings": null,
+   "spark": [
+    12.47,
+    13.05,
+    16.06,
+    17.39,
+    17.61,
+    19.49,
+    20.65,
+    20.69,
+    20.02,
+    21.62,
+    22.26,
+    23.28,
+    21.78,
+    21.98,
+    21.89,
+    21.41,
+    19.69,
+    19.81,
+    19.23,
+    19.07,
+    20.96,
+    22.24,
+    21.67,
+    22.49,
+    24.32,
+    25.35,
+    25.58,
+    25.69,
+    26.62,
+    26.9
+   ],
+   "news": [
+    {
+     "title": "Does Melanoma Drug Approval Change The Bull Case For Replimune Group Stock (REPL)?",
+     "url": "https://finance.yahoo.com/healthcare/articles/does-melanoma-drug-approval-change-130911041.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Is Replimune Group (REPL) Stock Too Rich After Its 150% Run?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/replimune-group-repl-stock-too-051510685.html",
+     "publisher": "Simply Wall St."
+    }
+   ],
+   "streak": 0,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=REPL"
   },
   {
    "symbol": "DMRA",
@@ -1198,7 +1284,7 @@
      "publisher": "Simply Wall St."
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=DMRA"
   },
   {
@@ -1207,7 +1293,7 @@
    "sector": "Technology",
    "industry": "Computer Hardware",
    "price": 9.88,
-   "move_pct": 6.54,
+   "move_pct": 6.51,
    "move_label": "day + after-hours",
    "rel_volume": 1.2,
    "market_cap": 2057966976.0,
@@ -1221,18 +1307,18 @@
     "Momentum: up 13% over the past month"
    ],
    "risks": [
-    "Already 52% above the average analyst target"
+    "Already 43% above the average analyst target"
    ],
    "projection": {
-    "target_low": 3.7,
-    "target_mean": 4.7333,
-    "target_high": 6.0,
-    "bear": -62.6,
-    "base": -52.1,
-    "bull": -39.3,
+    "target_low": 4.5,
+    "target_mean": 5.6333,
+    "target_high": 6.4,
+    "bear": -54.5,
+    "base": -43.0,
+    "bull": -35.2,
     "analysts": 3,
-    "rating": "none",
-    "rating_mean": null
+    "rating": "sell",
+    "rating_mean": 4.6667
    },
    "daily_swing": 2.51,
    "ret_5d": 11.0112,
@@ -1283,93 +1369,8 @@
      "publisher": "Simply Wall St."
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CRCT"
-  },
-  {
-   "symbol": "BLSH",
-   "name": "Bullish",
-   "sector": "Technology",
-   "industry": "Software - Infrastructure",
-   "price": 19.98,
-   "move_pct": 14.17,
-   "move_label": "today",
-   "rel_volume": 1.93,
-   "market_cap": 3029934080.0,
-   "score": 42,
-   "confidence": "Speculative",
-   "risk": "Very high",
-   "reasons": [
-    "Up 14.2% today",
-    "Trading 1.9x its normal volume, so real money is behind the move",
-    "13 analysts see 77% upside on average (target $35.38)"
-   ],
-   "risks": [
-    "Still below its 200-day average, so the longer trend is down",
-    "Typically swings about 6.9% a day"
-   ],
-   "projection": {
-    "target_low": 21.0,
-    "target_mean": 35.3846,
-    "target_high": 52.0,
-    "bear": 5.1,
-    "base": 77.1,
-    "bull": 160.3,
-    "analysts": 13,
-    "rating": "buy",
-    "rating_mean": 2.1429
-   },
-   "daily_swing": 6.94,
-   "ret_5d": 6.56,
-   "ret_20d": -6.2412,
-   "ret_60d": -43.1093,
-   "earnings": null,
-   "spark": [
-    27.6,
-    28.94,
-    28.73,
-    28.47,
-    23.9,
-    22.54,
-    22.96,
-    23.13,
-    20.71,
-    21.31,
-    22.8,
-    22.19,
-    23.53,
-    23.17,
-    22.49,
-    19.75,
-    19.27,
-    20.36,
-    19.96,
-    19.07,
-    21.03,
-    19.34,
-    19.65,
-    19.92,
-    18.75,
-    19.77,
-    19.9,
-    17.38,
-    17.5,
-    19.98
-   ],
-   "news": [
-    {
-     "title": "Robinhood Faces Renewed Crypto Pressure: What's Next for HOOD?",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/robinhood-faces-renewed-crypto-pressure-111100345.html",
-     "publisher": "Zacks"
-    },
-    {
-     "title": "3 Crypto Stocks Retail Investors Are Watching as Stablecoins and Tokenization Go Mainstream",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/3-crypto-stocks-retail-investors-001810142.html",
-     "publisher": "Simply Wall St."
-    }
-   ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=BLSH"
   },
   {
    "symbol": "NAVN",
@@ -1388,6 +1389,7 @@
     "Uptrend intact: above both its 50-day and 200-day averages",
     "Momentum: up 15% over the past month",
     "Reports earnings after the close (2026-12-08); beat estimates in 4 of the last 4 quarters",
+    "15 analysts see 10% upside on average (target $32.20)",
     "28% of the float is sold short: fuel for a squeeze if it keeps rising"
    ],
    "risks": [
@@ -1396,10 +1398,10 @@
    ],
    "projection": {
     "target_low": 26.0,
-    "target_mean": 31.8667,
+    "target_mean": 32.2,
     "target_high": 38.0,
     "bear": -11.0,
-    "base": 9.1,
+    "base": 10.2,
     "bull": 30.1,
     "analysts": 15,
     "rating": "strong buy",
@@ -1464,7 +1466,7 @@
      "publisher": "Zacks"
     }
    ],
-   "streak": 1,
+   "streak": 2,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=NAVN"
   },
   {
@@ -1551,7 +1553,7 @@
      "publisher": "Simply Wall St."
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=SBGI"
   },
   {
@@ -1560,7 +1562,7 @@
    "sector": "Technology",
    "industry": "Computer Hardware",
    "price": 2.45,
-   "move_pct": 31.11,
+   "move_pct": 31.52,
    "move_label": "day + after-hours",
    "rel_volume": 2.77,
    "market_cap": 642610496.0,
@@ -1568,12 +1570,12 @@
    "confidence": "Speculative",
    "risk": "Very high",
    "reasons": [
-    "Up 31.1% day + after-hours",
+    "Up 31.5% day + after-hours",
     "Trading 2.8x its normal volume, so real money is behind the move",
     "Momentum: up 145% over the past month"
    ],
    "risks": [
-    "Already up 31%: buying now means chasing, and sharp reversals are common",
+    "Already up 32%: buying now means chasing, and sharp reversals are common",
     "Still below its 200-day average, so the longer trend is down",
     "Little or no analyst coverage, so there is no consensus to lean on",
     "Small cap ($643M): moves fast both ways and can be thinly traded"
@@ -1628,7 +1630,7 @@
      "publisher": "Zacks"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=XTND"
   },
   {
@@ -1711,7 +1713,7 @@
      "publisher": "Simply Wall St."
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ELAN"
   }
  ],
@@ -1730,7 +1732,7 @@
    "confidence": "High",
    "risk": "High",
    "reasons": [
-    "26 analysts rate it 'strong buy' with 24% average upside (target $62.54)",
+    "27 analysts rate it 'strong buy' with 25% average upside (target $62.89)",
     "Revenue growing 32% year over year",
     "In a steady uptrend, above its 50-day and 200-day averages",
     "Up 15% over the past three months",
@@ -1739,14 +1741,14 @@
    "risks": [],
    "projection": {
     "target_low": 49.0,
-    "target_mean": 62.5404,
+    "target_mean": 62.8907,
     "target_high": 74.0,
     "bear": -2.9,
-    "base": 24.0,
+    "base": 24.7,
     "bull": 46.7,
-    "analysts": 26,
+    "analysts": 27,
     "rating": "strong buy",
-    "rating_mean": 1.4444
+    "rating_mean": 1.4286
    },
    "daily_swing": 3.26,
    "ret_5d": -1.6952,
@@ -1797,7 +1799,7 @@
      "publisher": "TIKR"
     }
    ],
-   "streak": 1,
+   "streak": 2,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=U"
   },
   {
@@ -1967,7 +1969,7 @@
      "publisher": "Trefis"
     }
    ],
-   "streak": 1,
+   "streak": 2,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=OMC"
   },
   {
@@ -1994,10 +1996,10 @@
    ],
    "projection": {
     "target_low": 214.0,
-    "target_mean": 249.5821,
+    "target_mean": 252.0821,
     "target_high": 300.0,
     "bear": -19.0,
-    "base": -5.5,
+    "base": -4.6,
     "bull": 13.5,
     "analysts": 14,
     "rating": "strong buy",
@@ -2137,7 +2139,7 @@
      "publisher": "Simply Wall St."
     }
    ],
-   "streak": 4,
+   "streak": 5,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ARGX"
   },
   {
@@ -2220,7 +2222,7 @@
      "publisher": "Zacks"
     }
    ],
-   "streak": 5,
+   "streak": 6,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CHYM"
   },
   {
@@ -2315,7 +2317,7 @@
    "sector": "Consumer Cyclical",
    "industry": "Leisure",
    "price": 49.44,
-   "move_pct": -3.9,
+   "move_pct": -4.04,
    "move_label": "day + after-hours",
    "rel_volume": 0.88,
    "market_cap": 11104397312.0,
@@ -2466,17 +2468,17 @@
    ],
    "news": [
     {
+     "title": "George Lucas Sold Star Wars to Disney and Took Almost Half the Price in Stock. Disney Just Raised Its Dividend 33%, and Those Shares Now Pay About $74 Million a Year",
+     "url": "https://247wallst.com/investing/2026/12/07/george-lucas-sold-star-wars-to-disney-and-took-almost-half-the-price-in-stock-disney-just-raised-its-dividend-33-and-those-shares-now-pay-about-74-million-a-year/",
+     "publisher": "24/7 Wall St."
+    },
+    {
      "title": "Stock Market Today: Dow Falls, Megacaps Shine; Anthropic Skids Amid This Dario Amodei Warning (Live Coverage)",
      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/?src=A00220&yptr=yahoo",
      "publisher": "Investor's Business Daily"
-    },
-    {
-     "title": "Walt Disney (DIS) Is Up 2.19% in One Week: What You Should Know",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-2-19-160011858.html",
-     "publisher": "Zacks"
     }
    ],
-   "streak": 9,
+   "streak": 10,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=DIS"
   },
   {
@@ -2559,7 +2561,7 @@
      "publisher": "InvestorPlace"
     }
    ],
-   "streak": 1,
+   "streak": 2,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=BBIO"
   },
   {
@@ -2643,7 +2645,7 @@
      "publisher": "The Wall Street Journal"
     }
    ],
-   "streak": 3,
+   "streak": 4,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=SNY"
   },
   {
@@ -2728,7 +2730,7 @@
      "publisher": "GuruFocus.com"
     }
    ],
-   "streak": 1,
+   "streak": 2,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=GMAB"
   }
  ],
@@ -2905,22 +2907,6 @@
    "market_cap": 12965675827.9037
   },
   {
-   "symbol": "OLLI",
-   "date": "2026-12-08T13:30:00+00:00",
-   "timing": "before the open",
-   "eps_est": 0.73,
-   "company": "Ollie's Bargain Outlet Holdings, Inc.",
-   "market_cap": 5496504277.0773
-  },
-  {
-   "symbol": "SAIL",
-   "date": "2026-12-08T13:30:00+00:00",
-   "timing": "before the open",
-   "eps_est": 0.08,
-   "company": "SailPoint, Inc.",
-   "market_cap": 13456387015.5816
-  },
-  {
    "symbol": "SUNB",
    "date": "2026-12-08T13:30:00+00:00",
    "timing": "before the open",
@@ -2937,6 +2923,14 @@
    "market_cap": 6975296294.9462
   },
   {
+   "symbol": "SAIL",
+   "date": "2026-12-08T13:30:00+00:00",
+   "timing": "before the open",
+   "eps_est": 0.08,
+   "company": "SailPoint, Inc.",
+   "market_cap": 13456387015.5816
+  },
+  {
    "symbol": "KFY",
    "date": "2026-12-08T13:30:00+00:00",
    "timing": "before the open",
@@ -2945,12 +2939,20 @@
    "market_cap": 3940785990.8804
   },
   {
-   "symbol": "BRC",
+   "symbol": "OLLI",
    "date": "2026-12-08T13:30:00+00:00",
    "timing": "before the open",
-   "eps_est": 1.41,
-   "company": "Brady Corporation",
-   "market_cap": 3613115489.4975
+   "eps_est": 0.73,
+   "company": "Ollie's Bargain Outlet Holdings, Inc.",
+   "market_cap": 5496504277.0773
+  },
+  {
+   "symbol": "WLY",
+   "date": "2026-12-08T13:30:00+00:00",
+   "timing": "before the open",
+   "eps_est": 1.24,
+   "company": "John Wiley & Sons, Inc.",
+   "market_cap": 2384678867.8312
   },
   {
    "symbol": "UNFI",
@@ -2959,6 +2961,14 @@
    "eps_est": 0.68,
    "company": "United Natural Foods, Inc.",
    "market_cap": 2921586033.7338
+  },
+  {
+   "symbol": "BRC",
+   "date": "2026-12-08T13:30:00+00:00",
+   "timing": "before the open",
+   "eps_est": 1.41,
+   "company": "Brady Corporation",
+   "market_cap": 3613115489.4975
   },
   {
    "symbol": "THO",
@@ -2977,44 +2987,12 @@
    "market_cap": 3819738533.5605
   },
   {
-   "symbol": "WLY",
-   "date": "2026-12-08T13:30:00+00:00",
-   "timing": "before the open",
-   "eps_est": 1.24,
-   "company": "John Wiley & Sons, Inc.",
-   "market_cap": 2384678867.8312
-  },
-  {
-   "symbol": "NAVN",
-   "date": "2026-12-08T21:00:00+00:00",
-   "timing": "after the close",
-   "eps_est": 0.12,
-   "company": "Navan, Inc.",
-   "market_cap": 7606590262.1171
-  },
-  {
-   "symbol": "SNPS",
-   "date": "2026-12-08T21:00:00+00:00",
-   "timing": "after the close",
-   "eps_est": 4.13,
-   "company": "Synopsys, Inc.",
-   "market_cap": 76635493565.7427
-  },
-  {
    "symbol": "LULU",
    "date": "2026-12-08T21:00:00+00:00",
    "timing": "after the close",
    "eps_est": 2.21,
    "company": "lululemon athletica inc.",
    "market_cap": 11222379712.8454
-  },
-  {
-   "symbol": "CASY",
-   "date": "2026-12-08T21:00:00+00:00",
-   "timing": "after the close",
-   "eps_est": 5.73,
-   "company": "Casey's General Stores, Inc.",
-   "market_cap": 26557727546.6761
   },
   {
    "symbol": "BRZE",
@@ -3033,20 +3011,44 @@
    "market_cap": 5061233526.069
   },
   {
+   "symbol": "SNPS",
+   "date": "2026-12-08T21:00:00+00:00",
+   "timing": "after the close",
+   "eps_est": 4.13,
+   "company": "Synopsys, Inc.",
+   "market_cap": 76635493565.7427
+  },
+  {
+   "symbol": "NAVN",
+   "date": "2026-12-08T21:00:00+00:00",
+   "timing": "after the close",
+   "eps_est": 0.12,
+   "company": "Navan, Inc.",
+   "market_cap": 7606590262.1171
+  },
+  {
+   "symbol": "CASY",
+   "date": "2026-12-08T21:00:00+00:00",
+   "timing": "after the close",
+   "eps_est": 5.73,
+   "company": "Casey's General Stores, Inc.",
+   "market_cap": 26557727546.6761
+  },
+  {
+   "symbol": "CPB",
+   "date": "2026-12-09T13:30:00+00:00",
+   "timing": "before the open",
+   "eps_est": 0.42,
+   "company": "The Campbell's Company",
+   "market_cap": 7106195191.0514
+  },
+  {
    "symbol": "CHWY",
    "date": "2026-12-09T13:30:00+00:00",
    "timing": "before the open",
    "eps_est": 0.3,
    "company": "Chewy, Inc.",
    "market_cap": 8199315726.2769
-  },
-  {
-   "symbol": "CPB",
-   "date": "2026-12-09T13:30:00+00:00",
-   "timing": "before the open",
-   "eps_est": 0.41,
-   "company": "The Campbell's Company",
-   "market_cap": 7106195191.0514
   },
   {
    "symbol": "AVGO",
@@ -3057,14 +3059,6 @@
    "market_cap": 1480875462547.4849
   },
   {
-   "symbol": "ADBE",
-   "date": "2026-12-09T21:00:00+00:00",
-   "timing": "after the close",
-   "eps_est": 6.33,
-   "company": "Adobe Inc.",
-   "market_cap": 83642973425.293
-  },
-  {
    "symbol": "MTN",
    "date": "2026-12-09T21:00:00+00:00",
    "timing": "after the close",
@@ -3073,12 +3067,12 @@
    "market_cap": 4767221575.5705
   },
   {
-   "symbol": "BIRK",
-   "date": "2026-12-10T13:30:00+00:00",
-   "timing": "before the open",
-   "eps_est": 0.47,
-   "company": "Birkenstock Holding plc",
-   "market_cap": 5393021797.4437
+   "symbol": "ADBE",
+   "date": "2026-12-09T21:00:00+00:00",
+   "timing": "after the close",
+   "eps_est": 6.33,
+   "company": "Adobe Inc.",
+   "market_cap": 83642973425.293
   },
   {
    "symbol": "UEC",
@@ -3087,6 +3081,14 @@
    "eps_est": null,
    "company": "Uranium Energy Corp.",
    "market_cap": 2928905294.5298
+  },
+  {
+   "symbol": "BIRK",
+   "date": "2026-12-10T13:30:00+00:00",
+   "timing": "before the open",
+   "eps_est": 0.47,
+   "company": "Birkenstock Holding plc",
+   "market_cap": 5393021797.4437
   },
   {
    "symbol": "CIEN",
@@ -3283,6 +3285,12 @@
    },
    {
     "date": "2026-12-07",
+    "fast": 1055.06,
+    "steady": 1040.84,
+    "spy": 983.93
+   },
+   {
+    "date": "2026-12-08",
     "fast": 1055.06,
     "steady": 1040.84,
     "spy": 983.93

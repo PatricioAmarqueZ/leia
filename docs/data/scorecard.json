@@ -1,5 +1,5 @@
 {
- "picks": 481,
+ "picks": 513,
  "lists": {
   "catalysts": {
    "same_day": {
@@ -26,17 +26,17 @@
     "n": 175,
     "avg": 0.33,
     "win_rate": 35.4,
-    "avg_vs_spy": 0.39
+    "avg_vs_spy": 0.38
    },
    "1d": {
     "n": 151,
-    "avg": 0.68,
+    "avg": 0.67,
     "win_rate": 56.3,
-    "avg_vs_spy": 0.85
+    "avg_vs_spy": 0.84
    },
    "5d": {
     "n": 116,
-    "avg": 2.75,
+    "avg": 2.74,
     "win_rate": 67.2,
     "avg_vs_spy": 2.81
    }
