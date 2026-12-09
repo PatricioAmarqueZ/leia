@@ -1,7 +1,7 @@
 {
  "sleeves": {
   "fast": {
-   "cash": 628.3909469876365,
+   "cash": 0.0,
    "positions": [
     {
      "symbol": "ARGX",
@@ -28,6 +28,45 @@
      "target": 338.2315,
      "score": 75,
      "last_price": 300.06
+    },
+    {
+     "symbol": "CRTO",
+     "name": "Criteo S.A.",
+     "qty": 8.611292,
+     "entry": 24.3243,
+     "cost": 209.46,
+     "entry_date": "2026-12-09",
+     "bought_at": "2026-12-09",
+     "stop": 22.6216,
+     "target": 26.7567,
+     "score": 63,
+     "last_price": 24.3
+    },
+    {
+     "symbol": "ATEN",
+     "name": "A10 Networks, Inc.",
+     "qty": 5.202745,
+     "entry": 40.2602,
+     "cost": 209.46,
+     "entry_date": "2026-12-09",
+     "bought_at": "2026-12-09",
+     "stop": 37.442,
+     "target": 44.2862,
+     "score": 63,
+     "last_price": 40.22
+    },
+    {
+     "symbol": "MANU",
+     "name": "Manchester",
+     "qty": 8.62549,
+     "entry": 24.2843,
+     "cost": 209.46,
+     "entry_date": "2026-12-09",
+     "bought_at": "2026-12-09",
+     "stop": 22.5844,
+     "target": 26.7127,
+     "score": 61,
+     "last_price": 24.26
     }
    ],
    "closed": [
@@ -92,7 +131,7 @@
      "pnl_pct": 9.89
     }
    ],
-   "last_buy_session": "2026-12-08"
+   "last_buy_session": "2026-12-09"
   },
   "steady": {
    "cash": 0.0,
@@ -164,7 +203,7 @@
     }
    ],
    "closed": [],
-   "last_buy_session": "2026-12-08"
+   "last_buy_session": "2026-12-09"
   }
  },
  "history": [
@@ -207,6 +246,12 @@
   {
    "date": "2026-12-08",
    "fast": 1065.99,
+   "steady": 1029.18,
+   "spy": 988.32
+  },
+  {
+   "date": "2026-12-09",
+   "fast": 1065.36,
    "steady": 1029.18,
    "spy": 988.32
   }

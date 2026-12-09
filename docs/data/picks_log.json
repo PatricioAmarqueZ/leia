@@ -3715,5 +3715,229 @@
   "symbol": "LNG",
   "entry": 325.79,
   "score": 62
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "CRTO",
+  "entry": 24.3,
+  "score": 63
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "ATEN",
+  "entry": 40.22,
+  "score": 63
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "MANU",
+  "entry": 24.26,
+  "score": 61
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "UNFI",
+  "entry": 55.39,
+  "score": 61
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "QNST",
+  "entry": 22.1,
+  "score": 56
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "NTSK",
+  "entry": 37.21,
+  "score": 56
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "SAIL",
+  "entry": 26.19,
+  "score": 56
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "ASPI",
+  "entry": 2.85,
+  "score": 55
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "YEXT",
+  "entry": 8.8,
+  "score": 54
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "EXTR",
+  "entry": 30.59,
+  "score": 53
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "TENB",
+  "entry": 57.54,
+  "score": 53
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "NAVN",
+  "entry": 28.75,
+  "score": 52
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "S",
+  "entry": 33.68,
+  "score": 51
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "GTLB",
+  "entry": 57.64,
+  "score": 51
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "OOMA",
+  "entry": 22.71,
+  "score": 51
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "QLYS",
+  "entry": 251.35,
+  "score": 49
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "PRCH",
+  "entry": 22.81,
+  "score": 49
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "SENS",
+  "entry": 12.08,
+  "score": 48
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "CHTR",
+  "entry": 178.39,
+  "score": 48
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "WLY",
+  "entry": 53.32,
+  "score": 47
+ },
+ {
+  "date": "2026-12-09",
+  "list": "core",
+  "symbol": "U",
+  "entry": 52.31,
+  "score": 71
+ },
+ {
+  "date": "2026-12-09",
+  "list": "core",
+  "symbol": "ARGX",
+  "entry": 1186.07,
+  "score": 67
+ },
+ {
+  "date": "2026-12-09",
+  "list": "core",
+  "symbol": "ONC",
+  "entry": 448.76,
+  "score": 67
+ },
+ {
+  "date": "2026-12-09",
+  "list": "core",
+  "symbol": "SN",
+  "entry": 254.95,
+  "score": 66
+ },
+ {
+  "date": "2026-12-09",
+  "list": "core",
+  "symbol": "REGN",
+  "entry": 1060.48,
+  "score": 65
+ },
+ {
+  "date": "2026-12-09",
+  "list": "core",
+  "symbol": "CPAY",
+  "entry": 462.34,
+  "score": 65
+ },
+ {
+  "date": "2026-12-09",
+  "list": "core",
+  "symbol": "OMC",
+  "entry": 94.92,
+  "score": 65
+ },
+ {
+  "date": "2026-12-09",
+  "list": "core",
+  "symbol": "CHYM",
+  "entry": 36.16,
+  "score": 64
+ },
+ {
+  "date": "2026-12-09",
+  "list": "core",
+  "symbol": "DIS",
+  "entry": 133.07,
+  "score": 63
+ },
+ {
+  "date": "2026-12-09",
+  "list": "core",
+  "symbol": "SNY",
+  "entry": 53.72,
+  "score": 63
+ },
+ {
+  "date": "2026-12-09",
+  "list": "core",
+  "symbol": "LNG",
+  "entry": 325.79,
+  "score": 62
+ },
+ {
+  "date": "2026-12-09",
+  "list": "core",
+  "symbol": "GMAB",
+  "entry": 56.67,
+  "score": 61
  }
 ]
