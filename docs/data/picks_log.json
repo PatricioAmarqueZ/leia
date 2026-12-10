@@ -3939,5 +3939,145 @@
   "symbol": "GMAB",
   "entry": 56.67,
   "score": 61
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "MOD",
+  "entry": 251.0,
+  "score": 69
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "MBX",
+  "entry": 80.38,
+  "score": 68
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "DNTH",
+  "entry": 98.09,
+  "score": 65
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "ADTN",
+  "entry": 6.08,
+  "score": 57
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "VOR",
+  "entry": 23.93,
+  "score": 56
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "VKTX",
+  "entry": 34.95,
+  "score": 51
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "XTND",
+  "entry": 2.85,
+  "score": 50
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "PL",
+  "entry": 11.82,
+  "score": 50
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "CHWY",
+  "entry": 26.38,
+  "score": 48
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "AVAV",
+  "entry": 140.05,
+  "score": 48
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "VAC",
+  "entry": 120.66,
+  "score": 47
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "RLAY",
+  "entry": 19.23,
+  "score": 47
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "BTDR",
+  "entry": 3.71,
+  "score": 47
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "FIZZ",
+  "entry": 40.41,
+  "score": 47
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "UPBD",
+  "entry": 30.66,
+  "score": 46
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "XHG",
+  "entry": 7.92,
+  "score": 45
+ },
+ {
+  "date": "2026-12-09",
+  "list": "catalysts",
+  "symbol": "TGLS",
+  "entry": 58.92,
+  "score": 45
+ },
+ {
+  "date": "2026-12-09",
+  "list": "core",
+  "symbol": "HAS",
+  "entry": 120.2,
+  "score": 72
+ },
+ {
+  "date": "2026-12-09",
+  "list": "core",
+  "symbol": "BMRN",
+  "entry": 67.82,
+  "score": 70
+ },
+ {
+  "date": "2026-12-09",
+  "list": "core",
+  "symbol": "JLL",
+  "entry": 378.87,
+  "score": 65
  }
 ]

@@ -14,7 +14,7 @@
      "stop": 1086.507,
      "target": 1285.1158,
      "score": 81,
-     "last_price": 1186.07
+     "last_price": 1191.43
     },
     {
      "symbol": "BIIB",
@@ -27,7 +27,7 @@
      "stop": 285.9594,
      "target": 338.2315,
      "score": 75,
-     "last_price": 300.06
+     "last_price": 302.15
     },
     {
      "symbol": "CRTO",
@@ -40,7 +40,7 @@
      "stop": 22.6216,
      "target": 26.7567,
      "score": 63,
-     "last_price": 24.3
+     "last_price": 25.02
     },
     {
      "symbol": "ATEN",
@@ -53,7 +53,7 @@
      "stop": 37.442,
      "target": 44.2862,
      "score": 63,
-     "last_price": 40.22
+     "last_price": 37.61
     },
     {
      "symbol": "MANU",
@@ -66,7 +66,7 @@
      "stop": 22.5844,
      "target": 26.7127,
      "score": 61,
-     "last_price": 24.26
+     "last_price": 24.35
     }
    ],
    "closed": [
@@ -147,7 +147,7 @@
      "stop": 383.7834,
      "target": 511.7112,
      "score": 73,
-     "last_price": 448.76
+     "last_price": 449.35
     },
     {
      "symbol": "SN",
@@ -160,7 +160,7 @@
      "stop": 216.5944,
      "target": 288.7925,
      "score": 69,
-     "last_price": 254.95
+     "last_price": 248.93
     },
     {
      "symbol": "U",
@@ -173,7 +173,7 @@
      "stop": 48.2972,
      "target": 64.3963,
      "score": 68,
-     "last_price": 52.31
+     "last_price": 54.15
     },
     {
      "symbol": "CHYM",
@@ -186,7 +186,7 @@
      "stop": 30.9279,
      "target": 41.2372,
      "score": 67,
-     "last_price": 36.16
+     "last_price": 36.74
     },
     {
      "symbol": "LTH",
@@ -199,7 +199,7 @@
      "stop": 42.2432,
      "target": 56.3243,
      "score": 67,
-     "last_price": 47.27
+     "last_price": 45.6
     }
    ],
    "closed": [],
@@ -251,8 +251,8 @@
   },
   {
    "date": "2026-12-09",
-   "fast": 1065.36,
-   "steady": 1029.18,
+   "fast": 1061.26,
+   "steady": 1027.57,
    "spy": 988.32
   }
  ],
