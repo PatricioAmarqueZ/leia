@@ -1,21 +1,8 @@
 {
  "sleeves": {
   "fast": {
-   "cash": 0.0,
+   "cash": 223.90888012102113,
    "positions": [
-    {
-     "symbol": "ARGX",
-     "name": "argenx SE",
-     "qty": 0.188121,
-     "entry": 1168.2871,
-     "cost": 219.78,
-     "entry_date": "2026-12-02",
-     "bought_at": "2026-12-02",
-     "stop": 1086.507,
-     "target": 1285.1158,
-     "score": 81,
-     "last_price": 1191.43
-    },
     {
      "symbol": "BIIB",
      "name": "Biogen Inc.",
@@ -129,6 +116,16 @@
      "reason": "profit target",
      "pnl": 21.89,
      "pnl_pct": 9.89
+    },
+    {
+     "symbol": "ARGX",
+     "entry": 1168.2871,
+     "exit": 1190.2386,
+     "entry_date": "2026-12-02",
+     "exit_date": "2026-12-09",
+     "reason": "time limit",
+     "pnl": 4.13,
+     "pnl_pct": 1.88
     }
    ],
    "last_buy_session": "2026-12-09"
@@ -251,9 +248,9 @@
   },
   {
    "date": "2026-12-09",
-   "fast": 1061.26,
+   "fast": 1061.04,
    "steady": 1027.57,
-   "spy": 988.32
+   "spy": 988.85
   }
  ],
  "start_date": "2026-12-01",
