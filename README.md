@@ -28,3 +28,17 @@ The dashboard's data is plain JSON at stable URLs under your Pages site:
 - `leia/scorecard.py` pick log and grading
 - `leia/notify.py` phone push
 - `docs/` dashboard and JSON output
+
+## Leia's agent team (`leia/agents/`)
+
+| Agent | Job |
+|---|---|
+| Scout | Scans the last ~10 days of headlines (Google News + Yahoo) for launches, FDA decisions, deals, upgrades and red flags |
+| Chartist | Reads each pick's chart: trend, breakouts, overbought (RSI), support/resistance |
+| Insider Watch | Flags open-market buys by executives (SEC Form 4 data via Yahoo) |
+| Risk Manager | Market weather from the S&P 500 trend and VIX; caps new buys and stocks per sector |
+| Trader | Combines everything into a team score and a buy list for the Team practice bot |
+| Coach | Grades whose calls worked a week later and adjusts each agent's weight (after 20+ graded picks each side) |
+| Boss | Runs them all, checks each finished with fresh data, writes the daily team report |
+
+All rule-based and free. Nothing trades real money.

@@ -60,6 +60,20 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--cy);outline-offset:
 .tile{border:1px solid var(--line);background:var(--panel);padding:12px 14px}
 .tile .v{font-family:var(--mono);font-size:20px;margin-top:6px}
 .up{color:var(--up)} .down{color:var(--down)}
+.agents{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.agent{border:1px solid var(--line);background:var(--panel);padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.agent .nm{font-family:var(--mono);font-size:13px;display:flex;align-items:center;gap:8px}
+.agent .dot{width:8px;height:8px;border-radius:50%;background:var(--up);box-shadow:0 0 6px var(--up)}
+.agent .dot.bad{background:var(--down);box-shadow:0 0 6px var(--down)}
+.agent small{color:var(--ink2);font-size:12.5px;line-height:1.4} .agent .meta{color:var(--ink3);font-family:var(--mono);font-size:11px}
+.report{margin:0;padding:0;list-style:none} .report li{padding:7px 0;border-bottom:1px solid var(--line);line-height:1.45;color:var(--ink)}
+.report li:last-child{border-bottom:0} .report b{font-family:var(--mono);font-weight:600;color:var(--cy)}
+.mood{font-family:var(--mono);text-transform:uppercase;letter-spacing:.12em}
+.mood.calm{color:var(--up)} .mood.choppy{color:var(--warn)} .mood.stormy{color:var(--down)}
+.teamview{margin-top:12px;border:1px solid var(--line2);padding:10px 12px;background:rgba(77,232,255,.03)}
+.teamview .row{font-size:12.5px;line-height:1.45;margin-top:6px;color:var(--ink2)} .teamview .row b{color:var(--ink);font-weight:600}
+.teamview a{color:var(--cy)}
+.v-strong{color:var(--up)} .v-look{color:var(--cy)} .v-weak{color:var(--ink3)} .v-skip{color:var(--down)}
 
 h2{font-family:var(--mono);font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--cy);margin:36px 0 4px;
   display:flex;align-items:center;gap:12px}
@@ -154,6 +168,22 @@ footer{margin-top:36px;color:var(--ink3);font-size:12.5px;line-height:1.5;border
     <h2>How the last list did</h2>
     <p class="sub" id="recapSub"></p>
     <div class="recap" id="recap"></div>
+  </section>
+
+  <section id="teamSec" hidden>
+    <h2>Leia's team</h2>
+    <p class="sub">Six agents look at every pick from a different angle and report to Leia. Rule-based and free; none of them trades real money.</p>
+    <div class="agents" id="agents"></div>
+    <div class="two">
+      <div>
+        <h2 style="margin-top:20px">Today's team report</h2>
+        <div class="panel"><ul class="report" id="report"></ul></div>
+      </div>
+      <div>
+        <h2 style="margin-top:20px">Team's top picks</h2>
+        <div class="panel" id="teamTop"></div>
+      </div>
+    </div>
   </section>
 
   <section id="botSec" hidden>
@@ -280,6 +310,7 @@ function card(p, i){
     p.earnings ? h('span', {class: 'chip hot'}, 'Earnings ' + p.earnings.date.slice(5, 10)) : null,
     p.streak ? h('span', {class: 'chip', title: 'Days in a row on Leia\'s lists'}, (p.streak + 1) + ' days on list') : null);
   c.append(chips);
+  const tv = teamView(p); if (tv) c.append(tv);
   const sp = spark(p.spark); if (sp) c.append(sp);
   if (p.reasons.length) c.append(h('div', {class: 'label'}, 'Why'), h('ul', {class: 'why'}, p.reasons.map(r => h('li', {}, r))));
   if (p.risks.length) c.append(h('div', {class: 'sec'}, h('div', {class: 'label'}, 'Watch out'), h('ul', {class: 'risk'}, p.risks.map(r => h('li', {}, r)))));
@@ -296,6 +327,42 @@ function card(p, i){
   return c;
 }
 
+const VCLS = {'Strong': 'v-strong', 'Worth a look': 'v-look', 'Weak': 'v-weak', 'Skip': 'v-skip'};
+function teamView(p){
+  const t = p.team; if (!t || p.team_score == null) return null;
+  const el = h('div', {class: 'teamview'},
+    h('div', {class: 'label'}, 'Team view · score ', h('span', {style: 'color:var(--ink)'}, String(p.team_score)), ' · ', h('span', {class: VCLS[p.team_verdict] || ''}, p.team_verdict)));
+  const ch = t.chart;
+  if (ch) el.append(h('div', {class: 'row'}, h('b', {}, 'Chart (' + ch.view + '): '), ch.notes.join('; ') +
+    (ch.support ? ` · floor $${ch.support.toFixed(2)}` : '') + (ch.resistance ? ` · ceiling $${ch.resistance.toFixed(2)}` : '')));
+  const sc = t.scout;
+  if (sc && sc.catalysts && sc.catalysts.length) for (const c of sc.catalysts.slice(0, 2))
+    el.append(h('div', {class: 'row'}, h('b', {style: c.weight < 0 ? 'color:var(--down)' : ''}, (c.weight < 0 ? 'Red flag' : 'Scout') + ' · ' + c.kind + ': '),
+      h('a', {href: safeUrl(c.url), target: '_blank', rel: 'noopener noreferrer'}, c.title), c.publisher ? ' · ' + c.publisher : ''));
+  else if (sc) el.append(h('div', {class: 'row'}, h('b', {}, 'Scout: '), 'no catalyst in recent headlines'));
+  if (t.insider && t.insider.note) el.append(h('div', {class: 'row'}, h('b', {}, 'Insiders: '), t.insider.note));
+  return el;
+}
+function team(tm){
+  const sec = $('teamSec');
+  if (!tm || !tm.agents) { sec.hidden = true; return; }
+  sec.hidden = false;
+  $('agents').replaceChildren(...tm.agents.map(a => h('div', {class: 'agent'},
+    h('div', {class: 'nm'}, h('span', {class: 'dot' + (a.ok ? '' : ' bad'), 'aria-label': a.ok ? 'working' : 'failed'}), a.label),
+    h('small', {}, a.job),
+    h('div', {class: 'meta'}, a.ok ? `Reported in ${a.seconds}s` + (a.covered != null ? ` · ${a.covered} stocks` : '') : 'Failed: ' + (a.error || 'unknown')),
+    a.key === 'risk' && tm.weather ? h('div', {class: 'meta'}, 'Market: ', h('span', {class: 'mood ' + tm.weather.mood}, tm.weather.mood)) : null,
+    a.key === 'coach' && tm.coach && tm.coach.weights ? h('div', {class: 'meta'}, 'Weights: ' + Object.entries(tm.coach.weights).map(([k, v]) => k + ' ' + v.toFixed(2)).join(' · ')) : null)));
+  $('report').replaceChildren(...tm.report.map(line => { const m = line.match(/^([^:]+):(.*)$/); return h('li', {}, m && m[1].length < 16 ? [h('b', {}, m[1] + ':'), m[2]] : line); }));
+  const top = tm.plan && tm.plan.top || [], box = $('teamTop'); box.textContent = '';
+  if (!top.length) { box.append(h('p', {class: 'empty'}, 'No team picks today.')); return; }
+  box.append(h('table', {},
+    h('thead', {}, h('tr', {}, h('th', {}, 'Stock'), h('th', {}, 'Verdict'), h('th', {class: 'n'}, 'Leia'), h('th', {class: 'n'}, 'Team'))),
+    h('tbody', {}, top.map(t => h('tr', {}, h('td', {}, h('span', {class: 'mono'}, t.symbol), ' ', h('span', {style: 'color:var(--ink3)'}, t.from_list)),
+      h('td', {class: VCLS[t.verdict] || ''}, t.verdict), h('td', {class: 'n'}, t.leia_score), h('td', {class: 'n'}, t.team_score))))));
+  const buys = (tm.plan.buy_list || []).map(b => b.symbol);
+  box.append(h('p', {class: 'sub', style: 'margin:10px 0 0'}, buys.length ? 'Team bot buy list today: ' + buys.join(', ') + '.' : 'Team bot is not buying today.'));
+}
 function scorecard(sc){
   const el = $('scorecard'); el.textContent = '';
   const names = {catalysts: 'Short-term setups', core: 'Steady holds'}, hz = {same_day: 'Same day', '1d': '1 day', '5d': '1 week', '20d': '1 month'};
@@ -340,6 +407,7 @@ function freshness(d){
 const SERIES = [
   {key: 'fast', label: 'Fast bot', color: '#4de8ff', dash: ''},
   {key: 'steady', label: 'Steady bot', color: '#c4a1ff', dash: ''},
+  {key: 'team', label: 'Team bot', color: '#ffd36b', dash: ''},
   {key: 'spy', label: 'S&P 500', color: '#8aa0b6', dash: '6 5'},
 ];
 const money = v => v == null ? '–' : '$' + v.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
@@ -389,9 +457,9 @@ function bots(pp){
   $('botSub').textContent = `Pretend money, started ${pp.start_date} with ${money(pp.start_cash)} each. It shows what following Leia's picks under strict rules would have done. ${pp.rules}`;
   const box = $('bots'); box.textContent = '';
   const tables = $('botTables'); tables.textContent = '';
-  for (const sr of SERIES.slice(0, 2)) {
+  for (const sr of SERIES.filter(x => x.key !== 'spy')) {
     const b = pp.bots[sr.key]; if (!b) continue;
-    const vs = b.spy_return_pct == null ? '' : ` · S&P ${pct(b.spy_return_pct, 1)}`;
+    const vs = b.spy_return_pct == null ? '' : ` · S&P ${pct(b.spy_return_pct, 1)}` + (b.start_date && b.start_date !== pp.start_date ? ` since ${b.start_date.slice(5)}` : '');
     box.append(h('div', {class: 'tile bot'},
       h('div', {class: 'label'}, h('span', {class: 'sw', style: 'background:' + sr.color}), b.label),
       h('div', {class: 'v'}, money(b.equity), ' ', h('span', {class: cls(b.return_pct), style: 'font-size:14px'}, pct(b.return_pct, 1))),
@@ -467,7 +535,7 @@ async function load(){
     strip.append(h('div', {class: 'tile'}, h('div', {class: 'label'}, 'Stocks scanned'), h('div', {class: 'v'}, d.universe_size.toLocaleString())));
     strip.append(h('div', {class: 'tile'}, h('div', {class: 'label'}, 'Market'), h('div', {class: 'v'}, ({PRE: 'Pre-market', REGULAR: 'Open', POST: 'After hours'})[d.market_state] || 'Closed')));
     $('catalysts').replaceChildren(...d.catalysts.map(card)); $('core').replaceChildren(...d.core.map(card));
-    applyFilter(); recap(d.since_last); freshness(d); bots(d.paper);
+    applyFilter(); recap(d.since_last); freshness(d); team(d.team); bots(d.paper);
     scorecard(sc); earnings(d.earnings); $('disc').textContent = d.disclaimer + ' Data: Yahoo Finance (delayed, unofficial).';
   } catch (e) { $('err').textContent = 'Leia could not load the latest scan: ' + e.message; }
 }

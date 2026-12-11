@@ -24,7 +24,11 @@ def log_picks(path, date, lists):
     for name, picks in lists.items():
         for p in picks:
             if p.get("price") and (date, name, p["symbol"]) not in seen:
-                log.append({"date": date, "list": name, "symbol": p["symbol"], "entry": p["price"], "score": p["score"]})
+                e = {"date": date, "list": name, "symbol": p["symbol"], "entry": p["price"], "score": p["score"]}
+                if p.get("team"):
+                    e["team"] = {k: (v or {}).get("score", 0) for k, v in p["team"].items()}
+                    e["team_score"] = p.get("team_score")
+                log.append(e)
     Path(path).write_text(json.dumps(log, indent=1))
     return log
 
@@ -32,7 +36,7 @@ def log_picks(path, date, lists):
 def grade(log):
     """Fill in realised returns for each logged pick and summarise by list and horizon."""
     if not log:
-        return {"picks": 0, "lists": {}, "recent": []}
+        return {"picks": 0, "lists": {}, "recent": [], "rows": []}
     hist = sources.history({e["symbol"] for e in log} | {"SPY"}, period="6mo")
     spy = hist.get("SPY")
     rows = []
@@ -69,4 +73,5 @@ def grade(log):
                 lists[name][h] = {"n": len(vals), "avg": round(sum(vals) / len(vals), 2),
                                   "win_rate": round(100 * sum(v > 0 for v in vals) / len(vals), 1),
                                   "avg_vs_spy": round(sum(ex) / len(ex), 2)}
-    return {"picks": len(log), "lists": lists, "recent": sorted(rows, key=lambda r: r["date"], reverse=True)[:60]}
+    return {"picks": len(log), "lists": lists, "recent": sorted(rows, key=lambda r: r["date"], reverse=True)[:60],
+            "rows": rows}

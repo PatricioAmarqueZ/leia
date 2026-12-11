@@ -29,11 +29,14 @@ SLEEVES = {
              "about": "Buys Leia's top 5 short-term setups. Sells at -7%, +10%, or after 5 trading days."},
     "steady": {"label": "Steady bot", "list": "core", "slots": 5, "stop": 0.10, "target": 0.20, "hold": 20,
                "about": "Buys Leia's top 5 steady holds. Sells at -10%, +20%, or after 20 trading days."},
+    "team": {"label": "Team bot", "list": "team_buys", "slots": 5, "stop": 0.08, "target": 0.15, "hold": 10,
+             "about": "Buys what the agent team agrees on, within the Risk Manager's limits. "
+                      "Sells at -8%, +15%, or after 10 trading days."},
 }
 
 
 def _new_sleeve():
-    return {"cash": START_CASH, "positions": [], "closed": [], "last_buy_session": None}
+    return {"cash": START_CASH, "positions": [], "closed": [], "last_buy_session": None, "fresh": True}
 
 
 def load(path):
@@ -106,7 +109,7 @@ def _buy(sl, rules, picks, prices, today, session):
             "symbol": p["symbol"], "name": p.get("name"), "qty": round(qty, 6), "entry": round(price, 4),
             "cost": round(budget, 2), "entry_date": session, "bought_at": today,
             "stop": round(price * (1 - rules["stop"]), 4), "target": round(price * (1 + rules["target"]), 4),
-            "score": p.get("score"), "last_price": prices[p["symbol"]],
+            "score": p.get("score"), "sector": p.get("sector"), "last_price": prices[p["symbol"]],
         })
     sl["last_buy_session"] = session
 
@@ -134,6 +137,12 @@ def step(path, digest, snaps, spy_closes, session):
     st.setdefault("start_date", session)
     if spy_now and not st.get("spy_start"):
         st["spy_start"] = spy_now
+    st["spy_now"] = spy_now or st.get("spy_now")
+    for sl in st["sleeves"].values():
+        fresh = sl.pop("fresh", False)
+        sl.setdefault("start_date", session if fresh else st["start_date"])
+        if not sl.get("spy_start"):
+            sl["spy_start"] = spy_now if fresh else (st.get("spy_start") or spy_now)
     point = {"date": session, **{k: round(_equity(st["sleeves"][k]), 2) for k in SLEEVES},
              "spy": round(START_CASH * spy_now / st["spy_start"], 2) if spy_now and st.get("spy_start") else None}
     st["history"] = [h for h in st["history"] if h["date"] != session] + [point]
@@ -145,7 +154,7 @@ def summary(st):
     out = {"start_date": st.get("start_date"), "start_cash": START_CASH, "bots": {}, "history": st["history"][-120:],
            "rules": ("Buys at the price when Leia's scan ran plus 0.1% slippage; "
                      "stops and targets are checked against each day's real high and low.")}
-    spy = st["history"][-1].get("spy") if st["history"] else None
+    spy_now = st.get("spy_now")
     for key, rules in SLEEVES.items():
         sl = st["sleeves"][key]
         eq = _equity(sl)
@@ -154,7 +163,8 @@ def summary(st):
         out["bots"][key] = {
             "label": rules["label"], "about": rules["about"], "equity": round(eq, 2), "cash": round(sl["cash"], 2),
             "return_pct": round((eq / START_CASH - 1) * 100, 2),
-            "spy_return_pct": round((spy / START_CASH - 1) * 100, 2) if spy else None,
+            "spy_return_pct": round((spy_now / sl["spy_start"] - 1) * 100, 2) if spy_now and sl.get("spy_start") else None,
+            "start_date": sl.get("start_date"),
             "trades": len(closed), "win_rate": round(100 * wins / len(closed), 1) if closed else None,
             "positions": [{"symbol": p["symbol"], "entry": p["entry"], "last": round(p.get("last_price") or p["entry"], 4),
                            "pct": round(((p.get("last_price") or p["entry"]) / p["entry"] - 1) * 100, 2),

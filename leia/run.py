@@ -10,6 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from . import notify, paper, persona, scorecard, signals, sources
+from .agents import boss
 
 N_CATALYST, N_CORE = 20, 12
 
@@ -150,6 +151,12 @@ def main():
     for p in catalysts + core:
         p["streak"] = st.get(p["symbol"], 0)
         p["fidelity_url"] = f"https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol={p['symbol']}"
+    # The agent team: Boss runs Scout, Chartist, Insider Watch, Risk Manager, Coach and Trader.
+    # Grade the existing log first (today's picks can't be graded yet) so the Coach can set weights.
+    graded_sc = scorecard.grade(scorecard._load(out / "picks_log.json"))
+    team_held = paper.load(out / "paper_state.json")["sleeves"]["team"]["positions"]
+    team = boss.run(catalysts, core, hist, graded_sc.get("rows") or [], team_held, session)
+    print("[leia] team: " + " ".join(team["report"][:2]))
     n_earn = sum(1 for p in catalysts if p["earnings"])
     digest = clean({
         "assistant": "Leia", "generated_at": now.isoformat(), "date": date, "market_state": state,
@@ -158,6 +165,8 @@ def main():
         "summary": persona.summary(catalysts, core, n_earn, len(snaps)),
         "market": {"S&P 500": idx("SPY"), "Nasdaq 100": idx("QQQ"), "VIX": idx("^VIX")},
         "catalysts": catalysts, "core": core, "since_last": recap,
+        "team": {k: team[k] for k in ("agents", "problems", "weather", "coach", "plan", "report")},
+        "team_buys": team["plan"]["buy_list"],
         "earnings": sorted(({"symbol": s, **e} for s, e in earn.items() if s in snaps and (e.get("market_cap") or 0) >= 2e9),
                            key=lambda e: e["date"])[:25],
         "disclaimer": persona.DISCLAIMER,
@@ -165,7 +174,7 @@ def main():
     try:
         # Date the bot's buys by the price it actually used: pre-market scans see the previous close,
         # anything later uses today's price, so stops are only checked against bars after the purchase.
-        buy_day = session if state == "PRE" else date
+        buy_day = session if state in ("PRE", "PREPRE") else date
         digest["paper"] = clean(paper.step(out / "paper_state.json", digest, snaps, hist.get("SPY"), buy_day))
     except Exception as e:  # noqa: BLE001 - the practice bot must never stop the daily scan
         print(f"[leia] practice bot skipped: {e!r}")
@@ -173,7 +182,9 @@ def main():
     (out / "history" / f"{date}.json").write_text(json.dumps(digest))
 
     log = scorecard.log_picks(out / "picks_log.json", date, {"catalysts": catalysts, "core": core})
-    (out / "scorecard.json").write_text(json.dumps(clean(scorecard.grade(log)), indent=1))
+    graded_sc.pop("rows", None)
+    graded_sc["picks"] = len(log)
+    (out / "scorecard.json").write_text(json.dumps(clean(graded_sc), indent=1))
 
     print("\n" + digest["greeting"] + " " + digest["summary"])
     for p in catalysts:
@@ -198,6 +209,7 @@ def main():
     pl = paper.push_line(digest.get("paper"))
     if pl:
         body = pl + "\n" + body
+    body = team["push"] + "\n" + body
     if notify.push(title, body,
                    click=os.environ.get("LEIA_DASHBOARD_URL")) and slot != "test":
         state[slot] = date
