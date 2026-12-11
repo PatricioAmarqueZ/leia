@@ -1,21 +1,8 @@
 {
  "sleeves": {
   "fast": {
-   "cash": 223.90888012102113,
+   "cash": 0.0,
    "positions": [
-    {
-     "symbol": "BIIB",
-     "name": "Biogen Inc.",
-     "qty": 0.714771,
-     "entry": 307.4832,
-     "cost": 219.78,
-     "entry_date": "2026-12-03",
-     "bought_at": "2026-12-03",
-     "stop": 285.9594,
-     "target": 338.2315,
-     "score": 75,
-     "last_price": 302.15
-    },
     {
      "symbol": "CRTO",
      "name": "Criteo S.A.",
@@ -27,20 +14,7 @@
      "stop": 22.6216,
      "target": 26.7567,
      "score": 63,
-     "last_price": 25.02
-    },
-    {
-     "symbol": "ATEN",
-     "name": "A10 Networks, Inc.",
-     "qty": 5.202745,
-     "entry": 40.2602,
-     "cost": 209.46,
-     "entry_date": "2026-12-09",
-     "bought_at": "2026-12-09",
-     "stop": 37.442,
-     "target": 44.2862,
-     "score": 63,
-     "last_price": 37.61
+     "last_price": 22.79
     },
     {
      "symbol": "MANU",
@@ -53,7 +27,46 @@
      "stop": 22.5844,
      "target": 26.7127,
      "score": 61,
-     "last_price": 24.35
+     "last_price": 23.64
+    },
+    {
+     "symbol": "VKTX",
+     "name": "Viking Therapeutics, Inc.",
+     "qty": 5.224939,
+     "entry": 40.4304,
+     "cost": 211.25,
+     "entry_date": "2026-12-10",
+     "bought_at": "2026-12-11",
+     "stop": 37.6003,
+     "target": 44.4734,
+     "score": 76,
+     "last_price": 40.39
+    },
+    {
+     "symbol": "VNDA",
+     "name": "Vanda Pharmaceuticals Inc.",
+     "qty": 37.5842,
+     "entry": 5.6206,
+     "cost": 211.25,
+     "entry_date": "2026-12-10",
+     "bought_at": "2026-12-11",
+     "stop": 5.2272,
+     "target": 6.1827,
+     "score": 62,
+     "last_price": 5.615
+    },
+    {
+     "symbol": "GLUE",
+     "name": "Monte Rosa Therapeutics, Inc.",
+     "qty": 18.995075,
+     "entry": 11.1211,
+     "cost": 211.25,
+     "entry_date": "2026-12-10",
+     "bought_at": "2026-12-11",
+     "stop": 10.3426,
+     "target": 12.2332,
+     "score": 59,
+     "last_price": 11.11
     }
    ],
    "closed": [
@@ -126,9 +139,29 @@
      "reason": "time limit",
      "pnl": 4.13,
      "pnl_pct": 1.88
+    },
+    {
+     "symbol": "BIIB",
+     "entry": 307.4832,
+     "exit": 301.1086,
+     "entry_date": "2026-12-03",
+     "exit_date": "2026-12-10",
+     "reason": "time limit",
+     "pnl": -4.56,
+     "pnl_pct": -2.07
+    },
+    {
+     "symbol": "ATEN",
+     "entry": 40.2602,
+     "exit": 37.4046,
+     "entry_date": "2026-12-09",
+     "exit_date": "2026-12-10",
+     "reason": "stop-loss",
+     "pnl": -14.85,
+     "pnl_pct": -7.09
     }
    ],
-   "last_buy_session": "2026-12-09"
+   "last_buy_session": "2026-12-10"
   },
   "steady": {
    "cash": 0.0,
@@ -144,7 +177,7 @@
      "stop": 383.7834,
      "target": 511.7112,
      "score": 73,
-     "last_price": 449.35
+     "last_price": 439.79
     },
     {
      "symbol": "SN",
@@ -157,7 +190,7 @@
      "stop": 216.5944,
      "target": 288.7925,
      "score": 69,
-     "last_price": 248.93
+     "last_price": 246.83
     },
     {
      "symbol": "U",
@@ -170,7 +203,7 @@
      "stop": 48.2972,
      "target": 64.3963,
      "score": 68,
-     "last_price": 54.15
+     "last_price": 52.49
     },
     {
      "symbol": "CHYM",
@@ -183,7 +216,7 @@
      "stop": 30.9279,
      "target": 41.2372,
      "score": 67,
-     "last_price": 36.74
+     "last_price": 33.43
     },
     {
      "symbol": "LTH",
@@ -196,11 +229,11 @@
      "stop": 42.2432,
      "target": 56.3243,
      "score": 67,
-     "last_price": 45.6
+     "last_price": 45.11
     }
    ],
    "closed": [],
-   "last_buy_session": "2026-12-09"
+   "last_buy_session": "2026-12-10"
   }
  },
  "history": [
@@ -251,6 +284,12 @@
    "fast": 1061.04,
    "steady": 1027.57,
    "spy": 988.85
+  },
+  {
+   "date": "2026-12-10",
+   "fast": 1033.26,
+   "steady": 993.8,
+   "spy": 959.86
   }
  ],
  "start_date": "2026-12-01",

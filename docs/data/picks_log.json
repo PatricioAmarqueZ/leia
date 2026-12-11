@@ -4303,5 +4303,117 @@
   "symbol": "DIS",
   "entry": 133.17,
   "score": 64
+ },
+ {
+  "date": "2026-12-10",
+  "list": "catalysts",
+  "symbol": "VNDA",
+  "entry": 5.615,
+  "score": 62
+ },
+ {
+  "date": "2026-12-10",
+  "list": "catalysts",
+  "symbol": "GLUE",
+  "entry": 11.11,
+  "score": 59
+ },
+ {
+  "date": "2026-12-10",
+  "list": "catalysts",
+  "symbol": "MATW",
+  "entry": 20.68,
+  "score": 58
+ },
+ {
+  "date": "2026-12-10",
+  "list": "catalysts",
+  "symbol": "BIOA",
+  "entry": 6.77,
+  "score": 53
+ },
+ {
+  "date": "2026-12-10",
+  "list": "catalysts",
+  "symbol": "GTN",
+  "entry": 7.33,
+  "score": 46
+ },
+ {
+  "date": "2026-12-10",
+  "list": "catalysts",
+  "symbol": "BAH",
+  "entry": 109.76,
+  "score": 39
+ },
+ {
+  "date": "2026-12-10",
+  "list": "catalysts",
+  "symbol": "LYV",
+  "entry": 193.38,
+  "score": 39
+ },
+ {
+  "date": "2026-12-10",
+  "list": "catalysts",
+  "symbol": "RYTM",
+  "entry": 123.32,
+  "score": 39
+ },
+ {
+  "date": "2026-12-10",
+  "list": "catalysts",
+  "symbol": "UNFI",
+  "entry": 56.28,
+  "score": 38
+ },
+ {
+  "date": "2026-12-10",
+  "list": "catalysts",
+  "symbol": "LCID",
+  "entry": 2.97,
+  "score": 38
+ },
+ {
+  "date": "2026-12-10",
+  "list": "catalysts",
+  "symbol": "INN",
+  "entry": 7.22,
+  "score": 36
+ },
+ {
+  "date": "2026-12-10",
+  "list": "catalysts",
+  "symbol": "DIS",
+  "entry": 132.41,
+  "score": 35
+ },
+ {
+  "date": "2026-12-10",
+  "list": "core",
+  "symbol": "CHYM",
+  "entry": 33.43,
+  "score": 72
+ },
+ {
+  "date": "2026-12-10",
+  "list": "core",
+  "symbol": "TRGP",
+  "entry": 307.6,
+  "score": 72
+ },
+ {
+  "date": "2026-12-10",
+  "list": "core",
+  "symbol": "ABBV",
+  "entry": 293.04,
+  "score": 65
+ },
+ {
+  "date": "2026-12-10",
+  "list": "core",
+  "symbol": "LNG",
+  "entry": 320.84,
+  "score": 64
  }
 ]
