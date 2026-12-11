@@ -1,11 +1,11 @@
 {
  "assistant": "Leia",
- "generated_at": "2026-12-11T01:20:58.220728-05:00",
+ "generated_at": "2026-12-11T05:36:47.258520-05:00",
  "date": "2026-12-11",
- "market_state": "PREPRE",
- "universe_size": 2763,
- "greeting": "Good morning. Leia here. Markets are closed, so this is your look ahead.",
- "summary": "I've been through 2,763 stocks. 20 short-term setups made the cut, led by VKTX with a score of 76. For steadier holds, U tops the list.",
+ "market_state": "PRE",
+ "universe_size": 2768,
+ "greeting": "Good morning. Leia here. The opening bell is still ahead of us.",
+ "summary": "I've been through 2,768 stocks. 20 short-term setups made the cut, led by GLUE with a score of 60. For steadier holds, U tops the list.",
  "market": {
   "S&P 500": {
    "price": 703.5,
@@ -16,147 +16,131 @@
    "change_pct": -3.23
   },
   "VIX": {
-   "price": 26.23,
-   "change_pct": 26.53
+   "price": 26.03,
+   "change_pct": -0.76
   }
  },
  "catalysts": [
   {
-   "symbol": "VKTX",
-   "name": "Viking Therapeutics, Inc.",
+   "symbol": "GLUE",
+   "name": "Monte Rosa Therapeutics, Inc.",
    "sector": "Healthcare",
    "industry": "Biotechnology",
-   "price": 40.39,
-   "move_pct": 14.43,
-   "move_label": "day + after-hours",
-   "rel_volume": 3.03,
-   "market_cap": 5150621184.0,
-   "score": 76,
-   "confidence": "High",
+   "price": 11.11,
+   "move_pct": 15.01,
+   "move_label": "today",
+   "rel_volume": 3.44,
+   "market_cap": 949350784.0,
+   "score": 60,
+   "confidence": "Medium",
    "risk": "Very high",
    "reasons": [
-    "Up 14.4% day + after-hours",
-    "Trading 3.0x its normal volume, so real money is behind the move",
-    "Uptrend intact: above both its 50-day and 200-day averages",
-    "Momentum: up 42% over the past month",
-    "19 analysts see 136% upside on average (target $95.32)"
+    "Up 15.0% today",
+    "Trading 3.4x its normal volume, so real money is behind the move",
+    "8 analysts see 128% upside on average (target $25.38)",
+    "27% of the float is sold short: fuel for a squeeze if it keeps rising"
    ],
    "risks": [
+    "Still below its 200-day average, so the longer trend is down",
     "Heavily shorted stocks are violent in both directions",
-    "Typically swings about 6.5% a day"
+    "Small cap ($949M): moves fast both ways and can be thinly traded",
+    "Typically swings about 6.2% a day"
    ],
    "projection": {
-    "target_low": 34.0,
-    "target_mean": 95.3158,
-    "target_high": 125.0,
-    "bear": -15.8,
-    "base": 136.0,
-    "bull": 209.5,
-    "analysts": 19,
+    "target_low": 15.0,
+    "target_mean": 25.375,
+    "target_high": 37.0,
+    "bear": 35.0,
+    "base": 128.4,
+    "bull": 233.0,
+    "analysts": 8,
     "rating": "strong buy",
-    "rating_mean": 1.4286
+    "rating_mean": 1.2
    },
-   "daily_swing": 6.5,
-   "ret_5d": 17.1064,
-   "ret_20d": 42.0183,
-   "ret_60d": 36.8225,
+   "daily_swing": 6.18,
+   "ret_5d": 4.7125,
+   "ret_20d": 7.7594,
+   "ret_60d": -12.1739,
    "earnings": null,
    "spark": [
-    26.86,
-    27.28,
-    26.83,
-    26.09,
-    27.97,
-    25.79,
-    26.84,
-    28.99,
-    28.66,
-    28.44,
-    27.58,
-    29.22,
-    26.8,
-    26.88,
-    26.17,
-    25.84,
-    24.77,
-    27.69,
-    29.48,
-    31.38,
-    31.41,
-    32.59,
-    32.83,
-    34.63,
-    34.49,
-    34.42,
-    32.03,
-    30.91,
-    34.95,
-    40.39
+    10.87,
+    10.76,
+    10.63,
+    10.41,
+    10.82,
+    10.25,
+    10.57,
+    10.58,
+    10.5,
+    10.31,
+    9.31,
+    9.37,
+    9.16,
+    9.07,
+    9.07,
+    8.91,
+    8.64,
+    9.48,
+    9.88,
+    9.34,
+    8.98,
+    9.23,
+    10.24,
+    10.51,
+    10.61,
+    10.61,
+    10.33,
+    9.38,
+    9.66,
+    11.11
    ],
    "news": [
     {
-     "title": "VKTX Stock Cools Overnight After AbbVie Buyout Buzz Fuels Rally: Retail Bulls Brush Off Director\u2019s $3M Sale Plan",
-     "url": "https://stocktwits.com/news-articles/markets/equity/vktx-stock-abbvie-buyout-buzz-rally-bulls-brush-off-director-3m-sale-plan/cN5FsU9R9UQ",
-     "publisher": "Stocktwits"
+     "title": "Why Monte Rosa Therapeutics Stock Slumped Today",
+     "url": "https://www.fool.com/investing/2026/11/27/why-monte-rosa-therapeutics-stock-slumped-today/",
+     "publisher": "Motley Fool"
     },
     {
-     "title": "Viking Therapeutics Just Soared 13%. Is the Stock a Smart Buy for 2027?",
-     "url": "https://www.fool.com/investing/2026/12/10/viking-therapeutics-just-soared-13-is-the-stock-a-smart-buy-for-2027/",
-     "publisher": "Motley Fool"
+     "title": "Why Did Kymera Therapeutics Stock Move?",
+     "url": "https://www.trefis.com/stock/kymr/articles/628612/why-did-kymera-therapeutics-stock-move/2026-11-24",
+     "publisher": "Trefis"
     }
    ],
-   "streak": 2,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=VKTX",
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=GLUE",
    "team": {
     "chart": {
-     "view": "neutral",
-     "score": 0,
+     "view": "bearish",
+     "score": -1,
      "notes": [
-      "Uptrend: price is above its 20-day and 50-day averages",
-      "Stretched 31% above its 20-day average"
+      "Stretched 15% above its 20-day average"
      ],
-     "rsi": 72.2,
-     "support": 24.77,
-     "resistance": 41.65,
-     "room_to_resistance_pct": 3.1
+     "rsi": 59.3,
+     "support": 8.64,
+     "resistance": 12.65,
+     "room_to_resistance_pct": 13.9
     },
     "scout": {
      "score": 2,
      "catalysts": [
       {
-       "kind": "Takeover",
-       "weight": 2,
-       "title": "Viking Therapeutics: Don't Chase Buyout Rumors (NASDAQ:VKTX)",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMFlLNnFjeVMyOEcyc2tGTXJ0VHlZTTVLMTVJcURDbUJvOXo0UW1WUjVOREN5c3NHd3BOUTRxUnRVUXNuVFVJRnMwaTJnc2RWcm5DQ0h4RmFCUDN3S1dnRDE5QWhCWHcybEFBb2ZjTFBpQ1FzSjhMd2NDcmJrbDlwdlZwM3dkZUMyQVQ5MUtn?oc=5",
-       "publisher": "Seeking Alpha",
-       "date": "2026-12-10"
+       "kind": "Trial results",
+       "weight": 1,
+       "title": "Monte Rosa Therapeutics Announces First Patients Enrolled In Gemini-1, A Phase 2 Study Of Mrt-8102 In Patients With Gout",
+       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNby1nT3d6dTVQVTN3Qjh5dUZlSDNkay1vc3Q5anhZNG9oY0NvMzduZjJURl94NER0MDF3TXdIaENhV082U0M2VjhmeUpoWmJFZ0FWQW9DWVJJMkhMZUsxTWpmYlZRUERoTXBvMkh4dGxlYmY4dDMzZ2VBTXladU4zNE9hS3MwVmotN1NLdjczY2Y5U0NlZ3RweG9MU2R0SVBVcU94T3UxbmlHV2c3TGx0N1NodHRpMmJ5R0ZwcFJJVEI3enUtVUZ6OVI2dnFaMl9tb2puM0R5OWJvVFdaS19abHhEa0t5MWo3c3pMVHE3UlIway1jSTVqV3FLZmFJeF81bkpvRlI4THpnRmE2bi1OMENvWU8yWV9W?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-07"
       },
       {
-       "kind": "Takeover",
-       "weight": 2,
-       "title": "VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQenZrdWF4NzEwUXdramxoUVZ6WHdoeldwME9BRWpxalBicDM5VjhVSUhoMndnYk0xNVVtZmk0N1g1VWltQVhrTDhfRkZyNGEtblhxSjQ3ZzdkblkwbFpvd3pPdHNudlpaeEFnQjYyb0VJV3E3d0x0N0tvd1FEbjU3WWdDTXhhQWZI?oc=5",
-       "publisher": "Nasdaq",
-       "date": "2026-12-10"
-      },
-      {
-       "kind": "Takeover",
-       "weight": 2,
-       "title": "Viking Therapeutics Shares Jump 13% as AbbVie Jet Sightings Fuel Takeover Chatter",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WQ2xBRU01a1piZDk2MTZiMk05UGZucWlqWGdydDc5OGVrNjZPLXBRMG1GRzZRMERHNGswam1HbmdnLW9IYW5hWm9nYkxGTGtIR1QwUmpqRE5YQTJnUkRsV0dibG96a1VZMXJZRXZoMmlLbkp0aGc?oc=5",
-       "publisher": "BigGo Finance",
-       "date": "2026-12-10"
-      },
-      {
-       "kind": "Takeover",
-       "weight": 2,
-       "title": "Viking Therapeutics gains amid AbbVie takeover speculation",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc3M5MjZmUUN4c2JHZkN2QngzLUY0U2xfNEpTeEJtbFlad1JNTV9TZ1B0MjF5ZXREQmVWdkRJS09wYVNsZ3k5X1RSX2FLS0w4X1F1VVplc3diQ2lFV0RrOGpobWc3WEsxckJVVWNsQnVXM2JnMDIyZTlHazlReVJ4UkJtYml6b0NhQWotRXVfMDVkbjFtWEc4Rk5SOW0?oc=5",
-       "publisher": "Seeking Alpha",
-       "date": "2026-12-09"
+       "kind": "Trial results",
+       "weight": 1,
+       "title": "Monte Rosa Therapeutics begins patient enrollment in Phase 2 gout study",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEN6bldaYmRZWi0wU2NhZUgzajFuZFlESlBaQjRiV0NqZXQydVpNN0xTWGExWnRxZ2NobDBOQ0kwR05CYy1JTnVDaFNuSlZNMHg2WHJBNGt4SG4wTkRrMndHYl9NVGdFV0ZzcGJzdDhsLVBYNU9UWmRqaWx5eDZqVg?oc=5",
+       "publisher": "Traders Union",
+       "date": "2026-12-07"
       }
      ],
-     "headlines": 27,
+     "headlines": 19,
      "filings": 0
     },
     "insider": {
@@ -169,8 +153,302 @@
      "source": "SEC"
     }
    },
-   "team_score": 86,
+   "team_score": 64,
+   "team_verdict": "Worth a look"
+  },
+  {
+   "symbol": "MATW",
+   "name": "Matthews International Corporat",
+   "sector": "Industrials",
+   "industry": "Conglomerates",
+   "price": 20.68,
+   "move_pct": 22.58,
+   "move_label": "today",
+   "rel_volume": 2.93,
+   "market_cap": 645488384.0,
+   "score": 58,
+   "confidence": "Medium",
+   "risk": "Very high",
+   "reasons": [
+    "Up 22.6% today",
+    "Trading 2.9x its normal volume, so real money is behind the move",
+    "3 analysts see 48% upside on average (target $30.67)",
+    "24% of the float is sold short: fuel for a squeeze if it keeps rising"
+   ],
+   "risks": [
+    "Still below its 200-day average, so the longer trend is down",
+    "Heavily shorted stocks are violent in both directions",
+    "Small cap ($645M): moves fast both ways and can be thinly traded",
+    "Typically swings about 6.0% a day"
+   ],
+   "projection": {
+    "target_low": 24.0,
+    "target_mean": 30.6667,
+    "target_high": 40.0,
+    "bear": 16.1,
+    "base": 48.3,
+    "bull": 93.4,
+    "analysts": 3,
+    "rating": "buy",
+    "rating_mean": 2.0
+   },
+   "daily_swing": 5.96,
+   "ret_5d": 15.66,
+   "ret_20d": 6.1701,
+   "ret_60d": 4.9993,
+   "earnings": null,
+   "spark": [
+    19.09,
+    19.03,
+    19.65,
+    19.4,
+    20.06,
+    19.55,
+    19.08,
+    19.43,
+    19.4,
+    19.48,
+    18.65,
+    18.56,
+    18.18,
+    18.32,
+    19.29,
+    19.12,
+    19.14,
+    19.96,
+    20.08,
+    19.91,
+    20.11,
+    19.52,
+    19.88,
+    19.06,
+    17.88,
+    17.55,
+    16.94,
+    16.46,
+    16.87,
+    20.68
+   ],
+   "news": [
+    {
+     "title": "Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
+     "publisher": "Motley Fool"
+    },
+    {
+     "title": "Tesla, Matthews International End Dispute Over Dry Battery Electrode Technology \u2013 MATW Stock Jumps 20%",
+     "url": "https://stocktwits.com/news-articles/markets/equity/tesla-matthews-international-end-dispute-over-dry-battery-electrode-technology-tsla-matw-stock/cN5NBzFR9Ud",
+     "publisher": "Stocktwits"
+    }
+   ],
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=MATW",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Breaking out above its 3-month high of $20.22"
+     ],
+     "rsi": 60.7,
+     "support": 16.46,
+     "resistance": null,
+     "room_to_resistance_pct": null
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "SEC filing",
+       "weight": 1,
+       "title": "Signed a major agreement (8-K item 1.01)",
+       "url": "https://www.sec.gov/Archives/edgar/data/63296/000006329626000158/0000063296-26-000158-index.htm",
+       "publisher": "SEC EDGAR",
+       "date": "2026-12-10"
+      },
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "MATW: Matthews International Corporation filed SEC Form 8-K: Entry into a Material Definitive Agreement",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ2FWcWdpRldtSG1yVHZ0U18weE96UUdHWFRweVEySkl5MExqLXRVb2RCOTkxM3pydVpPdkZqT3Y3UlEyNUtIMHFHUmFWVkZDTUVZcDRDWDB5cGYzOUtkNkNYcXl3blJoS3ctMW9YYlVxWXlIOHFYaEtncGdZcXBvWEEyZ0dZNDJNQjRnNTNRWk1ReGF5cThlREVtYlIwQ3pYZnFRR1B3SEQ1b1U1Y2c?oc=5",
+       "publisher": "Quantisnow",
+       "date": "2026-12-10"
+      },
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "Matthews International Reaches Intellectual Property Agreement with Tesla",
+       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQy1wM2l5d0sxZjJYWldFUndLUTdSSEtDZ3RtVTRpMVRqd0dva0ROWVhLV0xpcnplT1hRV3VfaExHSU44Tkc1X0sySXRlb2tHMWFFM256bHl3V3R3ZTBlTmV0d0ZURmIyVWloTklpNXFWOWk5dndIMDdyOWI2MGkxeHRMQ0ZMUFFGTWtDQ1RwUDdiYUhkdFVSS3ZVbHFlUlFuRmJLMDlWU2xpdjd1Qm1tRWNOaE1zLVF2YkxDc3hFNmdZeDFaZnhPTnlheWh5TXJRWU5nank4a2N3eXNUUU9fOUZqdDY1T0ZsRU9Yb1EzU25Obnd6NmxYcVB0aUxuYTBG?oc=5",
+       "publisher": "TipRanks",
+       "date": "2026-12-11"
+      }
+     ],
+     "headlines": 11,
+     "filings": 1
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 1,
+     "sell_value": 266892,
+     "score": 0,
+     "note": null,
+     "source": "SEC"
+    }
+   },
+   "team_score": 74,
    "team_verdict": "Strong"
+  },
+  {
+   "symbol": "MBX",
+   "name": "MBX Biosciences, Inc.",
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
+   "price": 82.95,
+   "move_pct": 3.2,
+   "move_label": "today",
+   "rel_volume": 3.66,
+   "market_cap": 4118987008.0,
+   "score": 58,
+   "confidence": "Medium",
+   "risk": "Very high",
+   "reasons": [
+    "Up 3.2% today",
+    "Trading 3.7x its normal volume, so real money is behind the move",
+    "Within 3.2% of its 52-week high",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "Momentum: up 44% over the past month"
+   ],
+   "risks": [
+    "Typically swings about 15.5% a day"
+   ],
+   "projection": {
+    "target_low": 80.0,
+    "target_mean": 108.9091,
+    "target_high": 150.0,
+    "bear": -3.6,
+    "base": 31.3,
+    "bull": 80.8,
+    "analysts": 11,
+    "rating": "strong buy",
+    "rating_mean": 1.25
+   },
+   "daily_swing": 15.47,
+   "ret_5d": 36.6332,
+   "ret_20d": 43.711,
+   "ret_60d": 34.7247,
+   "earnings": null,
+   "spark": [
+    54.54,
+    55.87,
+    54.4,
+    55.0,
+    52.48,
+    48.46,
+    51.35,
+    54.06,
+    56.33,
+    57.72,
+    54.51,
+    55.94,
+    53.12,
+    53.1,
+    53.42,
+    53.41,
+    49.55,
+    54.58,
+    55.63,
+    58.42,
+    59.8,
+    60.14,
+    60.72,
+    64.11,
+    60.71,
+    60.67,
+    58.07,
+    48.99,
+    80.38,
+    82.95
+   ],
+   "news": [
+    {
+     "title": "MBX Rattled Eli Lilly's Weight-Loss Kingdom \u2014 And Catapulted 64%. What's Next?",
+     "url": "https://www.investors.com/news/technology/mbx-stock-mbx-biosciences-weight-loss-drug/?src=A00220&yptr=yahoo",
+     "publisher": "Investor's Business Daily"
+    },
+    {
+     "title": "MBX Stock Soars 64% on Positive Phase I Obesity Drug Study Results",
+     "url": "https://finance.yahoo.com/healthcare/articles/mbx-stock-soars-64-positive-134400619.html",
+     "publisher": "Zacks"
+    }
+   ],
+   "streak": 2,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=MBX",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages",
+      "Breaking out above its 3-month high of $80.38",
+      "Stretched 41% above its 20-day average"
+     ],
+     "rsi": 70.6,
+     "support": 48.99,
+     "resistance": null,
+     "room_to_resistance_pct": null
+    },
+    "scout": {
+     "score": -2,
+     "catalysts": [
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "MBX Biosciences shares surge 64% on once-monthly obesity data, then it files for $400 million offering",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORF9qYW1raFBITjVTWWxOeXhGM2FWc25jS1BEaXlvZ05FQ2hFclhvVTVMTWFiTzMweVlPdmRCWTQ2ZmY5eTJLV05PdlZpbVNTbXRVM2stWThrVmZicDNPY2JnLW51c09BdHJ3cW44LWZwSmNIVE9ZTlhUVVh4MGZBaGNLdDZRSzEzWlg4ZTBtTHlJTUo1VlVxRGhVc1BITGRmbDR4T2p5RUFnZmJEQ2I5UXhyUmVwZkZKa3liVEx2UDBOQXFvWWxKaFFvYWt1aEJTZldQNGlhRXU0ZW8?oc=5",
+       "publisher": "The Pharma Letter",
+       "date": "2026-12-10"
+      },
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "MBX Biosciences Prices $400 Million Public Offering To Support Clinical Development Programs",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX28tM0tPdU96SmxETFd6cDM0bEdnbUpJMzdNbTVXZzhTUVBGbUlLNDgxUFpYVkxoMjB3TmwwZ1JNT3RzVzFkNk9heG5IR2pXZm9rTDBlTlNfZUpJeTdVUTlJVHdNQ2FtOTQ1bGZ2TU9LQUprUm4yYVF6SnZsaVFuMkFwR0J2ZGFiYmhUYjRXTDd4X3pKSTA2X3pMODluVFh0N3d2Wkh0OTZ5Y252akVvQlltWHR3azFMcDlLUw?oc=5",
+       "publisher": "Nasdaq",
+       "date": "2026-12-11"
+      },
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "MBX Biosciences, Inc. (MBX) Proposes $400M Stock Offering",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2Y1c2tsQ1BKQXNWYkRYYTU3Z255b01ITzFqRGhPMFR2N1RNVnpmN1ZJVi1zc29pdVQ1ZDRaQmM2Q05PYlMtTkxBUkkzbVZITHRCSHFuWFJQUklIR0FRZm05QjU1a3FTeGVOV1VHZG90VE5mR0YtLWlQS1VWOEhLQ1B5YUc1NkljRUhZaU5QdEVoT3U5dDFUWWxOWnppSHpiVnE4Vlh5QmVyWVBFMHRCWlNpQ1I?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-09"
+      },
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "MBX Biosciences (MBX) Prices $400M Public Offering",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcGd4cE5pTXlOY1c5ZjhzNFlhWDlaRWVmcUtHY0NfNFNBcjZFVFZ2RThkTTdlNW9RaTZPai1VQjBPNWFmclprQTMwV3ZzMzU4ZG5hSUhDazFzeG5MN3YyUm5HUUpHR08xYUJjX2xLWEtrWUN3UU9LUmc3RWx0Ym5ta1pTX3V6LVZPUTRNZzJFMjFpV21TSVh4OE1FYWZnSGFqNml2cWRYZDFGckFBYnc?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-11"
+      }
+     ],
+     "headlines": 27,
+     "filings": 2
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 2,
+     "sell_value": 288361,
+     "score": 0,
+     "note": null,
+     "source": "SEC"
+    }
+   },
+   "team_score": 54,
+   "team_verdict": "Skip"
   },
   {
    "symbol": "VNDA",
@@ -178,21 +456,20 @@
    "sector": "Healthcare",
    "industry": "Biotechnology",
    "price": 5.615,
-   "move_pct": 32.65,
-   "move_label": "day + after-hours",
+   "move_pct": 2.76,
+   "move_label": "pre-market",
    "rel_volume": 21.55,
    "market_cap": 339548512.0,
-   "score": 62,
+   "score": 52,
    "confidence": "Medium",
    "risk": "Very high",
    "reasons": [
-    "Up 32.6% day + after-hours",
+    "Up 2.8% pre-market",
     "Trading 21.6x its normal volume, so real money is behind the move",
     "Momentum: up 35% over the past month",
     "4 analysts see 103% upside on average (target $11.38)"
    ],
    "risks": [
-    "Already up 33%: buying now means chasing, and sharp reversals are common",
     "Still below its 200-day average, so the longer trend is down",
     "Small cap ($340M): moves fast both ways and can be thinly traded",
     "Typically swings about 8.1% a day"
@@ -321,550 +598,145 @@
      "source": "SEC"
     }
    },
-   "team_score": 77,
-   "team_verdict": "Strong"
-  },
-  {
-   "symbol": "GLUE",
-   "name": "Monte Rosa Therapeutics, Inc.",
-   "sector": "Healthcare",
-   "industry": "Biotechnology",
-   "price": 11.11,
-   "move_pct": 14.2,
-   "move_label": "day + after-hours",
-   "rel_volume": 3.44,
-   "market_cap": 949350784.0,
-   "score": 59,
-   "confidence": "Medium",
-   "risk": "Very high",
-   "reasons": [
-    "Up 14.2% day + after-hours",
-    "Trading 3.4x its normal volume, so real money is behind the move",
-    "8 analysts see 128% upside on average (target $25.38)",
-    "27% of the float is sold short: fuel for a squeeze if it keeps rising"
-   ],
-   "risks": [
-    "Still below its 200-day average, so the longer trend is down",
-    "Heavily shorted stocks are violent in both directions",
-    "Small cap ($949M): moves fast both ways and can be thinly traded",
-    "Typically swings about 6.2% a day"
-   ],
-   "projection": {
-    "target_low": 15.0,
-    "target_mean": 25.375,
-    "target_high": 37.0,
-    "bear": 35.0,
-    "base": 128.4,
-    "bull": 233.0,
-    "analysts": 8,
-    "rating": "strong buy",
-    "rating_mean": 1.2
-   },
-   "daily_swing": 6.18,
-   "ret_5d": 4.7125,
-   "ret_20d": 7.7594,
-   "ret_60d": -12.1739,
-   "earnings": null,
-   "spark": [
-    10.87,
-    10.76,
-    10.63,
-    10.41,
-    10.82,
-    10.25,
-    10.57,
-    10.58,
-    10.5,
-    10.31,
-    9.31,
-    9.37,
-    9.16,
-    9.07,
-    9.07,
-    8.91,
-    8.64,
-    9.48,
-    9.88,
-    9.34,
-    8.98,
-    9.23,
-    10.24,
-    10.51,
-    10.61,
-    10.61,
-    10.33,
-    9.38,
-    9.66,
-    11.11
-   ],
-   "news": [
-    {
-     "title": "Why Monte Rosa Therapeutics Stock Slumped Today",
-     "url": "https://www.fool.com/investing/2026/11/27/why-monte-rosa-therapeutics-stock-slumped-today/",
-     "publisher": "Motley Fool"
-    },
-    {
-     "title": "Why Did Kymera Therapeutics Stock Move?",
-     "url": "https://www.trefis.com/stock/kymr/articles/628612/why-did-kymera-therapeutics-stock-move/2026-11-24",
-     "publisher": "Trefis"
-    }
-   ],
-   "streak": 1,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=GLUE",
-   "team": {
-    "chart": {
-     "view": "bearish",
-     "score": -1,
-     "notes": [
-      "Stretched 15% above its 20-day average"
-     ],
-     "rsi": 59.3,
-     "support": 8.64,
-     "resistance": 12.65,
-     "room_to_resistance_pct": 13.9
-    },
-    "scout": {
-     "score": 2,
-     "catalysts": [
-      {
-       "kind": "Trial results",
-       "weight": 1,
-       "title": "Monte Rosa Therapeutics Announces First Patients Enrolled In Gemini-1, A Phase 2 Study Of Mrt-8102 In Patients With Gout",
-       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNby1nT3d6dTVQVTN3Qjh5dUZlSDNkay1vc3Q5anhZNG9oY0NvMzduZjJURl94NER0MDF3TXdIaENhV082U0M2VjhmeUpoWmJFZ0FWQW9DWVJJMkhMZUsxTWpmYlZRUERoTXBvMkh4dGxlYmY4dDMzZ2VBTXladU4zNE9hS3MwVmotN1NLdjczY2Y5U0NlZ3RweG9MU2R0SVBVcU94T3UxbmlHV2c3TGx0N1NodHRpMmJ5R0ZwcFJJVEI3enUtVUZ6OVI2dnFaMl9tb2puM0R5OWJvVFdaS19abHhEa0t5MWo3c3pMVHE3UlIway1jSTVqV3FLZmFJeF81bkpvRlI4THpnRmE2bi1OMENvWU8yWV9W?oc=5",
-       "publisher": "TradingView",
-       "date": "2026-12-07"
-      },
-      {
-       "kind": "Trial results",
-       "weight": 1,
-       "title": "Monte Rosa Therapeutics Announces First Patients Dosed in GEMINI-1 Phase 2 Study of MRT-8102 in Gout",
-       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS3RvZFNrOVJqSkljbkpweENqUndqRUtOODRJRnQ4ZjZGNWRnenlsc0ZUU3NObjNCMk85dkRIQy0yVGd5T05jendPc3NuamxMTTZlS0FXSUdNTUpfY2RmVG1icC1OWS1xcDR2TVVGMldaaEZWYUlFNXkwUWU5OHdRRDZPbkZYWEI5MFY2UUpQU190ZUg1UDFGTTFxR0ZiNm1xeXZoY21aSXp0b1JqUnNGN2l2SjZiT0p2Z3NQRXVWaXd0SkcwdE9GaFM5X2NtUQ?oc=5",
-       "publisher": "Quiver Quantitative",
-       "date": "2026-12-07"
-      },
-      {
-       "kind": "Trial results",
-       "weight": 1,
-       "title": "Monte Rosa Therapeutics begins patient enrollment in Phase 2 gout study",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEN6bldaYmRZWi0wU2NhZUgzajFuZFlESlBaQjRiV0NqZXQydVpNN0xTWGExWnRxZ2NobDBOQ0kwR05CYy1JTnVDaFNuSlZNMHg2WHJBNGt4SG4wTkRrMndHYl9NVGdFV0ZzcGJzdDhsLVBYNU9UWmRqaWx5eDZqVg?oc=5",
-       "publisher": "Traders Union",
-       "date": "2026-12-07"
-      }
-     ],
-     "headlines": 21,
-     "filings": 0
-    },
-    "insider": {
-     "buys": 0,
-     "buy_value": 0,
-     "sells": 0,
-     "sell_value": 0,
-     "score": 0,
-     "note": null,
-     "source": "SEC"
-    }
-   },
-   "team_score": 63,
+   "team_score": 67,
    "team_verdict": "Worth a look"
   },
   {
-   "symbol": "MATW",
-   "name": "Matthews International Corporat",
-   "sector": "Industrials",
-   "industry": "Conglomerates",
-   "price": 20.68,
-   "move_pct": 21.28,
-   "move_label": "day + after-hours",
-   "rel_volume": 2.93,
-   "market_cap": 645488384.0,
-   "score": 58,
+   "symbol": "VKTX",
+   "name": "Viking Therapeutics, Inc.",
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
+   "price": 40.39,
+   "move_pct": -1.76,
+   "move_label": "pre-market",
+   "rel_volume": 3.03,
+   "market_cap": 5150621184.0,
+   "score": 52,
    "confidence": "Medium",
    "risk": "Very high",
    "reasons": [
-    "Up 21.3% day + after-hours",
-    "Trading 2.9x its normal volume, so real money is behind the move",
-    "3 analysts see 48% upside on average (target $30.67)",
-    "24% of the float is sold short: fuel for a squeeze if it keeps rising"
+    "Trading 3.0x its normal volume, so real money is behind the move",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "Momentum: up 42% over the past month",
+    "19 analysts see 136% upside on average (target $95.32)",
+    "19% of the float is sold short: fuel for a squeeze if it keeps rising"
    ],
    "risks": [
-    "Still below its 200-day average, so the longer trend is down",
     "Heavily shorted stocks are violent in both directions",
-    "Small cap ($645M): moves fast both ways and can be thinly traded",
-    "Typically swings about 6.0% a day"
+    "Typically swings about 6.5% a day"
    ],
    "projection": {
-    "target_low": 24.0,
-    "target_mean": 30.6667,
-    "target_high": 40.0,
-    "bear": 16.1,
-    "base": 48.3,
-    "bull": 93.4,
-    "analysts": 3,
-    "rating": "buy",
-    "rating_mean": 2.0
+    "target_low": 34.0,
+    "target_mean": 95.3158,
+    "target_high": 125.0,
+    "bear": -15.8,
+    "base": 136.0,
+    "bull": 209.5,
+    "analysts": 19,
+    "rating": "strong buy",
+    "rating_mean": 1.4286
    },
-   "daily_swing": 5.96,
-   "ret_5d": 15.66,
-   "ret_20d": 6.1701,
-   "ret_60d": 4.9993,
+   "daily_swing": 6.5,
+   "ret_5d": 17.1064,
+   "ret_20d": 42.0183,
+   "ret_60d": 36.8225,
    "earnings": null,
    "spark": [
-    19.09,
-    19.03,
-    19.65,
-    19.4,
-    20.06,
-    19.55,
-    19.08,
-    19.43,
-    19.4,
-    19.48,
-    18.65,
-    18.56,
-    18.18,
-    18.32,
-    19.29,
-    19.12,
-    19.14,
-    19.96,
-    20.08,
-    19.91,
-    20.11,
-    19.52,
-    19.88,
-    19.06,
-    17.88,
-    17.55,
-    16.94,
-    16.46,
-    16.87,
-    20.68
+    26.86,
+    27.28,
+    26.83,
+    26.09,
+    27.97,
+    25.79,
+    26.84,
+    28.99,
+    28.66,
+    28.44,
+    27.58,
+    29.22,
+    26.8,
+    26.88,
+    26.17,
+    25.84,
+    24.77,
+    27.69,
+    29.48,
+    31.38,
+    31.41,
+    32.59,
+    32.83,
+    34.63,
+    34.49,
+    34.42,
+    32.03,
+    30.91,
+    34.95,
+    40.39
    ],
    "news": [
     {
-     "title": "Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
-     "publisher": "Motley Fool"
+     "title": "VKTX Stock Cools Overnight After AbbVie Buyout Buzz Fuels Rally: Retail Bulls Brush Off Director\u2019s $3M Sale Plan",
+     "url": "https://stocktwits.com/news-articles/markets/equity/vktx-stock-abbvie-buyout-buzz-rally-bulls-brush-off-director-3m-sale-plan/cN5FsU9R9UQ",
+     "publisher": "Stocktwits"
     },
     {
-     "title": "Tesla, Matthews International End Dispute Over Dry Battery Electrode Technology \u2013 MATW Stock Jumps 20%",
-     "url": "https://stocktwits.com/news-articles/markets/equity/tesla-matthews-international-end-dispute-over-dry-battery-electrode-technology-tsla-matw-stock/cN5NBzFR9Ud",
-     "publisher": "Stocktwits"
+     "title": "Viking Therapeutics Just Soared 13%. Is the Stock a Smart Buy for 2027?",
+     "url": "https://www.fool.com/investing/2026/12/10/viking-therapeutics-just-soared-13-is-the-stock-a-smart-buy-for-2027/",
+     "publisher": "Motley Fool"
     }
    ],
-   "streak": 1,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=MATW",
+   "streak": 2,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=VKTX",
    "team": {
     "chart": {
-     "view": "bullish",
-     "score": 1,
+     "view": "neutral",
+     "score": 0,
      "notes": [
-      "Breaking out above its 3-month high of $20.22"
+      "Uptrend: price is above its 20-day and 50-day averages",
+      "Stretched 31% above its 20-day average"
      ],
-     "rsi": 60.7,
-     "support": 16.46,
-     "resistance": null,
-     "room_to_resistance_pct": null
+     "rsi": 72.2,
+     "support": 24.77,
+     "resistance": 41.65,
+     "room_to_resistance_pct": 3.1
     },
     "scout": {
      "score": 2,
      "catalysts": [
       {
-       "kind": "SEC filing",
-       "weight": 1,
-       "title": "Signed a major agreement (8-K item 1.01)",
-       "url": "https://www.sec.gov/Archives/edgar/data/63296/000006329626000158/0000063296-26-000158-index.htm",
-       "publisher": "SEC EDGAR",
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Viking Therapeutics: Don't Chase Buyout Rumors (NASDAQ:VKTX)",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMFlLNnFjeVMyOEcyc2tGTXJ0VHlZTTVLMTVJcURDbUJvOXo0UW1WUjVOREN5c3NHd3BOUTRxUnRVUXNuVFVJRnMwaTJnc2RWcm5DQ0h4RmFCUDN3S1dnRDE5QWhCWHcybEFBb2ZjTFBpQ1FzSjhMd2NDcmJrbDlwdlZwM3dkZUMyQVQ5MUtn?oc=5",
+       "publisher": "Seeking Alpha",
        "date": "2026-12-10"
       },
       {
-       "kind": "Deal / contract",
-       "weight": 1,
-       "title": "MATW: Matthews International Corporation filed SEC Form 8-K: Entry into a Material Definitive Agreement",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ2FWcWdpRldtSG1yVHZ0U18weE96UUdHWFRweVEySkl5MExqLXRVb2RCOTkxM3pydVpPdkZqT3Y3UlEyNUtIMHFHUmFWVkZDTUVZcDRDWDB5cGYzOUtkNkNYcXl3blJoS3ctMW9YYlVxWXlIOHFYaEtncGdZcXBvWEEyZ0dZNDJNQjRnNTNRWk1ReGF5cThlREVtYlIwQ3pYZnFRR1B3SEQ1b1U1Y2c?oc=5",
-       "publisher": "Quantisnow",
-       "date": "2026-12-10"
-      }
-     ],
-     "headlines": 9,
-     "filings": 1
-    },
-    "insider": {
-     "buys": 0,
-     "buy_value": 0,
-     "sells": 1,
-     "sell_value": 266892,
-     "score": 0,
-     "note": null,
-     "source": "SEC"
-    }
-   },
-   "team_score": 74,
-   "team_verdict": "Strong"
-  },
-  {
-   "symbol": "MBX",
-   "name": "MBX Biosciences, Inc.",
-   "sector": "Healthcare",
-   "industry": "Biotechnology",
-   "price": 82.95,
-   "move_pct": 2.64,
-   "move_label": "day + after-hours",
-   "rel_volume": 3.66,
-   "market_cap": 4118987008.0,
-   "score": 57,
-   "confidence": "Medium",
-   "risk": "Very high",
-   "reasons": [
-    "Up 2.6% day + after-hours",
-    "Trading 3.7x its normal volume, so real money is behind the move",
-    "Within 3.3% of its 52-week high",
-    "Uptrend intact: above both its 50-day and 200-day averages",
-    "Momentum: up 44% over the past month"
-   ],
-   "risks": [
-    "Typically swings about 15.5% a day"
-   ],
-   "projection": {
-    "target_low": 80.0,
-    "target_mean": 108.9091,
-    "target_high": 150.0,
-    "bear": -3.6,
-    "base": 31.3,
-    "bull": 80.8,
-    "analysts": 11,
-    "rating": "strong buy",
-    "rating_mean": 1.25
-   },
-   "daily_swing": 15.47,
-   "ret_5d": 36.6332,
-   "ret_20d": 43.711,
-   "ret_60d": 34.7247,
-   "earnings": null,
-   "spark": [
-    54.54,
-    55.87,
-    54.4,
-    55.0,
-    52.48,
-    48.46,
-    51.35,
-    54.06,
-    56.33,
-    57.72,
-    54.51,
-    55.94,
-    53.12,
-    53.1,
-    53.42,
-    53.41,
-    49.55,
-    54.58,
-    55.63,
-    58.42,
-    59.8,
-    60.14,
-    60.72,
-    64.11,
-    60.71,
-    60.67,
-    58.07,
-    48.99,
-    80.38,
-    82.95
-   ],
-   "news": [
-    {
-     "title": "MBX Rattled Eli Lilly's Weight-Loss Kingdom \u2014 And Catapulted 64%. What's Next?",
-     "url": "https://www.investors.com/news/technology/mbx-stock-mbx-biosciences-weight-loss-drug/?src=A00220&yptr=yahoo",
-     "publisher": "Investor's Business Daily"
-    },
-    {
-     "title": "MBX Stock Soars 64% on Positive Phase I Obesity Drug Study Results",
-     "url": "https://finance.yahoo.com/healthcare/articles/mbx-stock-soars-64-positive-134400619.html",
-     "publisher": "Zacks"
-    }
-   ],
-   "streak": 2,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=MBX",
-   "team": {
-    "chart": {
-     "view": "bullish",
-     "score": 1,
-     "notes": [
-      "Uptrend: price is above its 20-day and 50-day averages",
-      "Breaking out above its 3-month high of $80.38",
-      "Stretched 41% above its 20-day average"
-     ],
-     "rsi": 70.6,
-     "support": 48.99,
-     "resistance": null,
-     "room_to_resistance_pct": null
-    },
-    "scout": {
-     "score": -2,
-     "catalysts": [
-      {
-       "kind": "Trouble",
-       "weight": -2,
-       "title": "MBX Biosciences shares surge 64% on once-monthly obesity data, then it files for $400 million offering",
-       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORF9qYW1raFBITjVTWWxOeXhGM2FWc25jS1BEaXlvZ05FQ2hFclhvVTVMTWFiTzMweVlPdmRCWTQ2ZmY5eTJLV05PdlZpbVNTbXRVM2stWThrVmZicDNPY2JnLW51c09BdHJ3cW44LWZwSmNIVE9ZTlhUVVh4MGZBaGNLdDZRSzEzWlg4ZTBtTHlJTUo1VlVxRGhVc1BITGRmbDR4T2p5RUFnZmJEQ2I5UXhyUmVwZkZKa3liVEx2UDBOQXFvWWxKaFFvYWt1aEJTZldQNGlhRXU0ZW8?oc=5",
-       "publisher": "The Pharma Letter",
-       "date": "2026-12-10"
-      },
-      {
-       "kind": "Trouble",
-       "weight": -2,
-       "title": "MBX Biosciences Prices $400 Million Public Offering To Support Clinical Development Programs",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX28tM0tPdU96SmxETFd6cDM0bEdnbUpJMzdNbTVXZzhTUVBGbUlLNDgxUFpYVkxoMjB3TmwwZ1JNT3RzVzFkNk9heG5IR2pXZm9rTDBlTlNfZUpJeTdVUTlJVHdNQ2FtOTQ1bGZ2TU9LQUprUm4yYVF6SnZsaVFuMkFwR0J2ZGFiYmhUYjRXTDd4X3pKSTA2X3pMODluVFh0N3d2Wkh0OTZ5Y252akVvQlltWHR3azFMcDlLUw?oc=5",
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQenZrdWF4NzEwUXdramxoUVZ6WHdoeldwME9BRWpxalBicDM5VjhVSUhoMndnYk0xNVVtZmk0N1g1VWltQVhrTDhfRkZyNGEtblhxSjQ3ZzdkblkwbFpvd3pPdHNudlpaeEFnQjYyb0VJV3E3d0x0N0tvd1FEbjU3WWdDTXhhQWZI?oc=5",
        "publisher": "Nasdaq",
-       "date": "2026-12-11"
+       "date": "2026-12-10"
       },
       {
-       "kind": "Trouble",
-       "weight": -2,
-       "title": "MBX Biosciences, Inc. (MBX) Proposes $400M Stock Offering",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2Y1c2tsQ1BKQXNWYkRYYTU3Z255b01ITzFqRGhPMFR2N1RNVnpmN1ZJVi1zc29pdVQ1ZDRaQmM2Q05PYlMtTkxBUkkzbVZITHRCSHFuWFJQUklIR0FRZm05QjU1a3FTeGVOV1VHZG90VE5mR0YtLWlQS1VWOEhLQ1B5YUc1NkljRUhZaU5QdEVoT3U5dDFUWWxOWnppSHpiVnE4Vlh5QmVyWVBFMHRCWlNpQ1I?oc=5",
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "VKTX Stock Clocks Best Day In Over Two Months On Unconfirmed AbbVie Buyout Speculation",
+       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNcVNmak5ETUE0cGljdHIwelNGa3p1TEJ6UDNUYWVoaU1EZnphWXNFZ1R0eDVvWmJFVjRjTFBESWtCbF8zbVFKSTJKSEh5a191V1VBOWV6bzdCdEZhQTR5Tmw0MUFaNXE1MGRid1FndmcxdXVSU084Zy15Zk84cjY4akFyLW95dzJlckdrNTZQS0xTVkg3Yi05QUdIR3lWenhCUFh5RmtkZms4NkZTY1Q1U0gxanRFZURpbl9hNXBxMHM5aE5Pd3dVY0xaWDRTc0R5WEU4TzAyQjV2R0pNN2I5MjZJSm0tdFlMNGRGM1R3QmMzX0dEazZUM0NB?oc=5",
        "publisher": "TradingView",
-       "date": "2026-12-09"
+       "date": "2026-12-10"
       },
       {
-       "kind": "Share offering",
-       "weight": -1,
-       "title": "Filed to sell new shares (424B5): can dilute holders",
-       "url": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526492244/0001193125-26-492244-index.htm",
-       "publisher": "SEC EDGAR",
-       "date": "2026-12-09"
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Viking Therapeutics Shares Jump 13% as AbbVie Jet Sightings Fuel Takeover Chatter",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WQ2xBRU01a1piZDk2MTZiMk05UGZucWlqWGdydDc5OGVrNjZPLXBRMG1GRzZRMERHNGswam1HbmdnLW9IYW5hWm9nYkxGTGtIR1QwUmpqRE5YQTJnUkRsV0dibG96a1VZMXJZRXZoMmlLbkp0aGc?oc=5",
+       "publisher": "BigGo Finance",
+       "date": "2026-12-10"
       }
      ],
      "headlines": 27,
-     "filings": 2
-    },
-    "insider": {
-     "buys": 0,
-     "buy_value": 0,
-     "sells": 2,
-     "sell_value": 288361,
-     "score": 0,
-     "note": null,
-     "source": "SEC"
-    }
-   },
-   "team_score": 53,
-   "team_verdict": "Skip"
-  },
-  {
-   "symbol": "BIOA",
-   "name": "BioAge Labs, Inc.",
-   "sector": "Healthcare",
-   "industry": "Drug Manufacturers - Specialty & Generic",
-   "price": 6.77,
-   "move_pct": 28.17,
-   "move_label": "day + after-hours",
-   "rel_volume": 5.24,
-   "market_cap": 311139104.0,
-   "score": 53,
-   "confidence": "Medium",
-   "risk": "Very high",
-   "reasons": [
-    "Up 28.2% day + after-hours",
-    "Trading 5.2x its normal volume, so real money is behind the move",
-    "Momentum: up 15% over the past month",
-    "9 analysts see 317% upside on average (target $28.22)"
-   ],
-   "risks": [
-    "Already up 28%: buying now means chasing, and sharp reversals are common",
-    "Still below its 200-day average, so the longer trend is down",
-    "Small cap ($311M): moves fast both ways and can be thinly traded",
-    "Typically swings about 8.8% a day"
-   ],
-   "projection": {
-    "target_low": 6.0,
-    "target_mean": 28.2222,
-    "target_high": 50.0,
-    "bear": -11.4,
-    "base": 316.9,
-    "bull": 638.6,
-    "analysts": 9,
-    "rating": "buy",
-    "rating_mean": 1.8
-   },
-   "daily_swing": 8.79,
-   "ret_5d": 14.7458,
-   "ret_20d": 15.3322,
-   "ret_60d": -12.6452,
-   "earnings": null,
-   "spark": [
-    5.94,
-    5.87,
-    5.8,
-    5.96,
-    5.95,
-    5.54,
-    5.34,
-    5.69,
-    5.78,
-    5.87,
-    5.65,
-    5.55,
-    5.22,
-    5.1,
-    4.77,
-    4.71,
-    4.28,
-    4.26,
-    4.98,
-    5.47,
-    5.35,
-    5.55,
-    5.71,
-    6.13,
-    5.9,
-    5.48,
-    5.17,
-    5.05,
-    5.35,
-    6.77
-   ],
-   "news": [
-    {
-     "title": "BioAge Labs, Inc. (BIOA) Reports Q3 Loss, Misses Revenue Estimates",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/bioage-labs-inc-bioa-reports-214506779.html",
-     "publisher": "Zacks"
-    },
-    {
-     "title": "Earnings Preview: BioAge Labs, Inc. (BIOA) Q3 Earnings Expected to Decline",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/earnings-preview-bioage-labs-inc-130022140.html",
-     "publisher": "Zacks"
-    }
-   ],
-   "streak": 1,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=BIOA",
-   "team": {
-    "chart": {
-     "view": "bearish",
-     "score": -1,
-     "notes": [
-      "Stretched 27% above its 20-day average"
-     ],
-     "rsi": 63.4,
-     "support": 4.26,
-     "resistance": 8.46,
-     "room_to_resistance_pct": 25.0
-    },
-    "scout": {
-     "score": -2,
-     "catalysts": [
-      {
-       "kind": "Trouble",
-       "weight": -2,
-       "title": "BioAge Labs, Inc. (BIOA) Reports Q3 Loss, Misses Revenue Estimates",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/bioage-labs-inc-bioa-reports-214506779.html",
-       "publisher": "Zacks",
-       "date": null
-      }
-     ],
-     "headlines": 11,
      "filings": 0
     },
     "insider": {
@@ -877,8 +749,8 @@
      "source": "SEC"
     }
    },
-   "team_score": 37,
-   "team_verdict": "Skip"
+   "team_score": 62,
+   "team_verdict": "Worth a look"
   },
   {
    "symbol": "GTN",
@@ -1000,293 +872,13 @@
    "team_verdict": "Weak"
   },
   {
-   "symbol": "LAES",
-   "name": "SEALSQ Corp",
-   "sector": "Technology",
-   "industry": "Semiconductors",
-   "price": 3.39,
-   "move_pct": 11.37,
-   "move_label": "day + after-hours",
-   "rel_volume": 4.22,
-   "market_cap": 766345472.0,
-   "score": 43,
-   "confidence": "Speculative",
-   "risk": "Very high",
-   "reasons": [
-    "Up 11.4% day + after-hours",
-    "Trading 4.2x its normal volume, so real money is behind the move",
-    "Uptrend intact: above both its 50-day and 200-day averages"
-   ],
-   "risks": [
-    "Little or no analyst coverage, so there is no consensus to lean on",
-    "Small cap ($766M): moves fast both ways and can be thinly traded",
-    "Low-priced stock: higher pump-and-dump risk",
-    "Typically swings about 15.6% a day"
-   ],
-   "projection": null,
-   "daily_swing": 15.6,
-   "ret_5d": -3.966,
-   "ret_20d": 138.7324,
-   "ret_60d": 54.7945,
-   "earnings": null,
-   "spark": [
-    1.57,
-    1.47,
-    1.36,
-    1.37,
-    1.43,
-    1.23,
-    1.32,
-    1.45,
-    1.42,
-    1.42,
-    1.32,
-    1.25,
-    1.14,
-    1.09,
-    1.2,
-    1.12,
-    0.96,
-    1.01,
-    0.97,
-    1.07,
-    1.37,
-    1.74,
-    2.22,
-    3.01,
-    3.53,
-    3.37,
-    3.72,
-    2.93,
-    3.06,
-    3.39
-   ],
-   "news": [
-    {
-     "title": "LAES Stock Heads For Best Week Since December 2024: SEALSQ Sees Up To 93% Revenue Growth In 2027 As Post-Quantum Security Demand Builds",
-     "url": "https://stocktwits.com/news-articles/markets/equity/laes-stock-sealsq-outlook-post-quantum-cryptography-demand/cN5FzWiR9Uq",
-     "publisher": "Stocktwits"
-    },
-    {
-     "title": "Cybersecurity Stock Craze Goes Global. Some Names to Watch.",
-     "url": "https://www.barrons.com/articles/cybersecurity-stocks-us-europe-asia-67f46040?siteid=yhoof2&yptr=yahoo",
-     "publisher": "Barrons.com"
-    }
-   ],
-   "streak": 1,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=LAES",
-   "team": {
-    "chart": {
-     "view": "neutral",
-     "score": 0,
-     "notes": [
-      "Uptrend: price is above its 20-day and 50-day averages",
-      "Stretched 72% above its 20-day average"
-     ],
-     "rsi": 68.1,
-     "support": 0.96,
-     "resistance": 3.72,
-     "room_to_resistance_pct": 9.7
-    },
-    "scout": {
-     "score": 2,
-     "catalysts": [
-      {
-       "kind": "Takeover",
-       "weight": 2,
-       "title": "SEALSQ Corp Provides Update regarding its LOI to Acquire QuintessenceLabs",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUkplaC1tREl0OEdfdVU1anRWbDJNQ05QTk9pQ1pvWjFnTFRjS3gxbEVlZERDM1FxaFJCUUg3ZlZ4YnJ4T1ZHXzZBbVJTZnVfOExLdVN6R0ZKZ2JCUFo4M3JHeHkwaUoyQmw1SnlqSmVrRDJkM2ViWE5WTml4MTNIQ0ttZ0FvQUlZNHdQaHc5WktJUE9UX1BUZ0RsSmVZNWFfV3NaRw?oc=5",
-       "publisher": "Nasdaq",
-       "date": "2026-12-04"
-      },
-      {
-       "kind": "Takeover",
-       "weight": 2,
-       "title": "SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV1IxeGNlUHpFWEZlT180TzduTWZMSjV3MU94R1BxcDliNVlvWlAyS1Ffc2xfbUJWMjVFaWF4OGNKM0NpQVN2M0NqT2MzSlZ5blRWNGctNHdiaEpZWHRpVFlZS0N0RndIMjhxYUVHLUFwTXFhRHUyOFZSTDc0Zi1DRVJOMjUzRTFXSzZCbEdkZlR0bzMzRFR3UFF4djZIWlA4bE5R?oc=5",
-       "publisher": "Yahoo Finance",
-       "date": "2026-12-04"
-      },
-      {
-       "kind": "Deal / contract",
-       "weight": 1,
-       "title": "SEALSQ and Texas Instruments Sign Long-Term Technology Agreements",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ1N6dG5Yd2xvbHV4cGRnd1c0T0o5SEJTMExXMzc4YVNiUW9tVHdmRm1oMGVNVU1tUW4zUkdsZnFweFdTcU9IemIxdlBwWlRYV2R4TDRMUXU3WWQ2eVdvYXFPMWtfNHIxOHRNWTR2TFJfNmZrUkdJVXc4b0ZLdjM3Sm1xNVpBY2gxemxodmlKR3ZqRFdFUzV5VVlQcTBReDA?oc=5",
-       "publisher": "The Quantum Insider",
-       "date": "2026-12-10"
-      },
-      {
-       "kind": "Deal / contract",
-       "weight": 1,
-       "title": "SEALSQ Corp Announces First Amendment to Agreement and Plan of Merger",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGVpWkJEM1FLRHpIS1FTVXZ3MS0tQU5Nb3Qydjl6TjlOaUk3dEZJV2RJR08zYUxrUFdrVHRncmh6MW5HS09ZbEpENmIzUkVCNzRJaTQ4WkhDbzJQV1hxbEpBVUhWM2ZZaE5hQ1pVWTRSLXJPQnp4SF9leUpVVFhkLVI0QkloOXJ5Y3JQbUFiVGlRQW43NmZoQUZvSQ?oc=5",
-       "publisher": "Nasdaq",
-       "date": "2026-12-03"
-      }
-     ],
-     "headlines": 27,
-     "filings": 0
-    },
-    "insider": {
-     "buys": 0,
-     "buy_value": 0,
-     "sells": 0,
-     "sell_value": 0,
-     "score": 0,
-     "note": null,
-     "source": "SEC"
-    }
-   },
-   "team_score": 53,
-   "team_verdict": "Worth a look"
-  },
-  {
-   "symbol": "VAC",
-   "name": "Marriott Vacations Worldwide Co",
-   "sector": "Consumer Cyclical",
-   "industry": "Resorts & Casinos",
-   "price": 125.32,
-   "move_pct": 3.86,
-   "move_label": "today",
-   "rel_volume": 2.73,
-   "market_cap": 4313383936.0,
-   "score": 43,
-   "confidence": "Speculative",
-   "risk": "High",
-   "reasons": [
-    "Up 3.9% today",
-    "Trading 2.7x its normal volume, so real money is behind the move",
-    "Within 4.6% of its 52-week high",
-    "Uptrend intact: above both its 50-day and 200-day averages"
-   ],
-   "risks": [],
-   "projection": {
-    "target_low": 65.0,
-    "target_mean": 128.8333,
-    "target_high": 160.0,
-    "bear": -48.1,
-    "base": 2.8,
-    "bull": 27.7,
-    "analysts": 12,
-    "rating": "buy",
-    "rating_mean": 2.0833
-   },
-   "daily_swing": 3.47,
-   "ret_5d": 12.2738,
-   "ret_20d": 6.6462,
-   "ret_60d": 23.5288,
-   "earnings": null,
-   "spark": [
-    115.75,
-    115.49,
-    117.5,
-    118.59,
-    114.41,
-    107.18,
-    110.42,
-    115.13,
-    115.68,
-    117.51,
-    114.99,
-    116.81,
-    117.41,
-    114.42,
-    116.33,
-    109.48,
-    106.93,
-    112.0,
-    109.46,
-    106.73,
-    108.71,
-    108.92,
-    112.34,
-    112.41,
-    111.62,
-    110.48,
-    109.63,
-    109.19,
-    120.66,
-    125.32
-   ],
-   "news": [
-    {
-     "title": "Marriott Vacations Worldwide CEO Matt Avril on It's NYC Investor Day",
-     "url": "https://finance.yahoo.com/video/marriott-vacations-worldwide-ceo-matt-201649516.html",
-     "publisher": "NYSE"
-    },
-    {
-     "title": "Travel Stocks Are Cashing In on the Gift of Experiences",
-     "url": "https://www.barrons.com/articles/travel-stocks-holiday-spending-experiences-a229d1cb?siteid=yhoof2&yptr=yahoo",
-     "publisher": "Barrons.com"
-    }
-   ],
-   "streak": 2,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=VAC",
-   "team": {
-    "chart": {
-     "view": "bullish",
-     "score": 2,
-     "notes": [
-      "Uptrend: price is above its 20-day and 50-day averages",
-      "Breaking out above its 3-month high of $120.66"
-     ],
-     "rsi": 67.3,
-     "support": 106.73,
-     "resistance": null,
-     "room_to_resistance_pct": null
-    },
-    "scout": {
-     "score": 2,
-     "catalysts": [
-      {
-       "kind": "Launch",
-       "weight": 1,
-       "title": "Marriott Vacations Worldwide Raises 2026 Guidance and Unveils Next Chapter of Growth and Long-Term Financial Outlook at Investor Day",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcndpTlpwc3BOZW8wc2NpT1FUa0JaamNXWFFmbl81aXFLclB4MlJrR2VISExCNEpEX3pPTkRDLWlyVjRvQndxTThjdWllR0dEMHFuNXd0Mkx4SmE4RFJVMHM5bURqdm9QTzdRX2NibVBpeTZhRWJVSUNSNl9sbnVtWTdmbXVZajZETkl2bk0zOTJFN1l2Wk5FN3hUbUQ5NmNTRmd0WXJxQ2F3bUhTZjhhQW9nVnFtbjVQTnlVcmVybw?oc=5",
-       "publisher": "Nasdaq",
-       "date": "2026-12-09"
-      },
-      {
-       "kind": "Launch",
-       "weight": 1,
-       "title": "Marriott Vacations Worldwide adds 9% as 2026 guidance rises, 2027 outlook unveiled (VAC:NYSE)",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdnBvNDhvdjZ0TDJ6TnR6WG9HUG1UR2g0MVBkZ0o1RjJnTTlwTTNDbGNGdGdMRDdzUkIxeThOQlplanhGTUhUa2hHLUFGYXVHcHdKZnlzRG1FYkhWYzlBLVMyNERpZU9GejFpZGVYNEtsMEdDUDN1XzZTUDE1R2lnaDhhTzhCUE9KdHJwU3RscTQ5UlZMczdGaG9qcWx5blIwV0E2S2p1Zk9IZXlVd1pyNDlSRWxTc0EtRE80ZGdrNXd1eHlR?oc=5",
-       "publisher": "Seeking Alpha",
-       "date": "2026-12-09"
-      },
-      {
-       "kind": "SEC filing",
-       "weight": 0,
-       "title": "Company announcement (8-K item 7.01)",
-       "url": "https://www.sec.gov/Archives/edgar/data/1524358/000152435826000044/0001524358-26-000044-index.htm",
-       "publisher": "SEC EDGAR",
-       "date": "2026-12-09"
-      }
-     ],
-     "headlines": 27,
-     "filings": 1
-    },
-    "insider": {
-     "buys": 0,
-     "buy_value": 0,
-     "sells": 0,
-     "sell_value": 0,
-     "score": 0,
-     "note": null,
-     "source": "SEC"
-    }
-   },
-   "team_score": 65,
-   "team_verdict": "Worth a look"
-  },
-  {
    "symbol": "NAVN",
    "name": "Navan, Inc.",
    "sector": "Technology",
    "industry": "Software - Application",
    "price": 31.49,
-   "move_pct": -6.94,
-   "move_label": "today",
+   "move_pct": -0.92,
+   "move_label": "pre-market",
    "rel_volume": 2.41,
    "market_cap": 8200326656.0,
    "score": 43,
@@ -1422,6 +1014,123 @@
    "team_verdict": "Worth a look"
   },
   {
+   "symbol": "RYTM",
+   "name": "Rhythm Pharmaceuticals, Inc.",
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
+   "price": 123.32,
+   "move_pct": 0.48,
+   "move_label": "today",
+   "rel_volume": 0.61,
+   "market_cap": 8549886976.0,
+   "score": 40,
+   "confidence": "Speculative",
+   "risk": "High",
+   "reasons": [
+    "At or breaking through its 52-week high",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "Momentum: up 10% over the past month",
+    "17 analysts see 14% upside on average (target $140.94)",
+    "19% of the float is sold short: fuel for a squeeze if it keeps rising"
+   ],
+   "risks": [
+    "Heavily shorted stocks are violent in both directions"
+   ],
+   "projection": {
+    "target_low": 112.0,
+    "target_mean": 140.9412,
+    "target_high": 168.0,
+    "bear": -9.2,
+    "base": 14.3,
+    "bull": 36.2,
+    "analysts": 17,
+    "rating": "strong buy",
+    "rating_mean": 1.4737
+   },
+   "daily_swing": 3.36,
+   "ret_5d": 2.4338,
+   "ret_20d": 9.9501,
+   "ret_60d": 25.8239,
+   "earnings": null,
+   "spark": [
+    93.07,
+    92.57,
+    93.44,
+    86.44,
+    110.68,
+    105.02,
+    112.28,
+    113.94,
+    113.95,
+    112.16,
+    109.86,
+    115.02,
+    107.48,
+    116.61,
+    119.04,
+    116.8,
+    112.36,
+    112.0,
+    119.13,
+    119.36,
+    120.23,
+    117.8,
+    119.06,
+    119.97,
+    120.39,
+    121.15,
+    119.14,
+    121.72,
+    122.73,
+    123.32
+   ],
+   "news": [
+    {
+     "title": "TD Cowen names under-the-radar biotech a top pick for 2027 on obesity drug",
+     "url": "https://finance.yahoo.com/healthcare/articles/td-cowen-names-under-radar-073428205.html",
+     "publisher": "Investing.com"
+    },
+    {
+     "title": "Rhythm Pharmaceuticals (RYTM) Stock Looks Pricey As Its Five Year Run Continues",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/rhythm-pharmaceuticals-rytm-stock-looks-201504536.html",
+     "publisher": "Simply Wall St."
+    }
+   ],
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=RYTM",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 2,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages",
+      "Breaking out above its 3-month high of $122.73"
+     ],
+     "rsi": 64.3,
+     "support": 107.48,
+     "resistance": null,
+     "room_to_resistance_pct": null
+    },
+    "scout": {
+     "score": 0,
+     "catalysts": [],
+     "headlines": 2,
+     "filings": 0
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 4,
+     "sell_value": 6602703,
+     "score": -1,
+     "note": "Insiders sold $6,602,703 in the last 60 days (often routine, but worth knowing)",
+     "source": "SEC"
+    }
+   },
+   "team_score": 47,
+   "team_verdict": "Weak"
+  },
+  {
    "symbol": "UPBD",
    "name": "Upbound Group, Inc.",
    "sector": "Technology",
@@ -1522,7 +1231,7 @@
     "scout": {
      "score": 0,
      "catalysts": [],
-     "headlines": 15,
+     "headlines": 14,
      "filings": 0
     },
     "insider": {
@@ -1820,130 +1529,129 @@
    "team_verdict": "Worth a look"
   },
   {
-   "symbol": "RYTM",
-   "name": "Rhythm Pharmaceuticals, Inc.",
+   "symbol": "BIOA",
+   "name": "BioAge Labs, Inc.",
    "sector": "Healthcare",
-   "industry": "Biotechnology",
-   "price": 123.32,
-   "move_pct": -0.14,
-   "move_label": "day + after-hours",
-   "rel_volume": 0.61,
-   "market_cap": 8549886976.0,
+   "industry": "Drug Manufacturers - Specialty & Generic",
+   "price": 6.77,
+   "move_pct": 0.44,
+   "move_label": "pre-market",
+   "rel_volume": 5.24,
+   "market_cap": 311139104.0,
    "score": 39,
    "confidence": "Speculative",
-   "risk": "High",
+   "risk": "Very high",
    "reasons": [
-    "At or breaking through its 52-week high",
-    "Uptrend intact: above both its 50-day and 200-day averages",
-    "Momentum: up 10% over the past month",
-    "17 analysts see 14% upside on average (target $140.94)",
-    "19% of the float is sold short: fuel for a squeeze if it keeps rising"
+    "Trading 5.2x its normal volume, so real money is behind the move",
+    "Momentum: up 15% over the past month",
+    "9 analysts see 317% upside on average (target $28.22)"
    ],
    "risks": [
-    "Heavily shorted stocks are violent in both directions"
+    "Still below its 200-day average, so the longer trend is down",
+    "Small cap ($311M): moves fast both ways and can be thinly traded",
+    "Typically swings about 8.8% a day"
    ],
    "projection": {
-    "target_low": 112.0,
-    "target_mean": 140.9412,
-    "target_high": 168.0,
-    "bear": -9.2,
-    "base": 14.3,
-    "bull": 36.2,
-    "analysts": 17,
-    "rating": "strong buy",
-    "rating_mean": 1.4737
+    "target_low": 6.0,
+    "target_mean": 28.2222,
+    "target_high": 50.0,
+    "bear": -11.4,
+    "base": 316.9,
+    "bull": 638.6,
+    "analysts": 9,
+    "rating": "buy",
+    "rating_mean": 1.8
    },
-   "daily_swing": 3.36,
-   "ret_5d": 2.4338,
-   "ret_20d": 9.9501,
-   "ret_60d": 25.8239,
+   "daily_swing": 8.79,
+   "ret_5d": 14.7458,
+   "ret_20d": 15.3322,
+   "ret_60d": -12.6452,
    "earnings": null,
    "spark": [
-    93.07,
-    92.57,
-    93.44,
-    86.44,
-    110.68,
-    105.02,
-    112.28,
-    113.94,
-    113.95,
-    112.16,
-    109.86,
-    115.02,
-    107.48,
-    116.61,
-    119.04,
-    116.8,
-    112.36,
-    112.0,
-    119.13,
-    119.36,
-    120.23,
-    117.8,
-    119.06,
-    119.97,
-    120.39,
-    121.15,
-    119.14,
-    121.72,
-    122.73,
-    123.32
+    5.94,
+    5.87,
+    5.8,
+    5.96,
+    5.95,
+    5.54,
+    5.34,
+    5.69,
+    5.78,
+    5.87,
+    5.65,
+    5.55,
+    5.22,
+    5.1,
+    4.77,
+    4.71,
+    4.28,
+    4.26,
+    4.98,
+    5.47,
+    5.35,
+    5.55,
+    5.71,
+    6.13,
+    5.9,
+    5.48,
+    5.17,
+    5.05,
+    5.35,
+    6.77
    ],
    "news": [
     {
-     "title": "TD Cowen names under-the-radar biotech a top pick for 2027 on obesity drug",
-     "url": "https://finance.yahoo.com/healthcare/articles/td-cowen-names-under-radar-073428205.html",
-     "publisher": "Investing.com"
+     "title": "BioAge Labs, Inc. (BIOA) Reports Q3 Loss, Misses Revenue Estimates",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bioage-labs-inc-bioa-reports-214506779.html",
+     "publisher": "Zacks"
     },
     {
-     "title": "Rhythm Pharmaceuticals (RYTM) Stock Looks Pricey As Its Five Year Run Continues",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/rhythm-pharmaceuticals-rytm-stock-looks-201504536.html",
-     "publisher": "Simply Wall St."
+     "title": "Earnings Preview: BioAge Labs, Inc. (BIOA) Q3 Earnings Expected to Decline",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/earnings-preview-bioage-labs-inc-130022140.html",
+     "publisher": "Zacks"
     }
    ],
    "streak": 1,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=RYTM",
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=BIOA",
    "team": {
     "chart": {
-     "view": "bullish",
-     "score": 2,
+     "view": "bearish",
+     "score": -1,
      "notes": [
-      "Uptrend: price is above its 20-day and 50-day averages",
-      "Breaking out above its 3-month high of $122.73"
+      "Stretched 27% above its 20-day average"
      ],
-     "rsi": 64.3,
-     "support": 107.48,
-     "resistance": null,
-     "room_to_resistance_pct": null
+     "rsi": 63.4,
+     "support": 4.26,
+     "resistance": 8.46,
+     "room_to_resistance_pct": 25.0
     },
     "scout": {
-     "score": 1,
+     "score": -2,
      "catalysts": [
       {
-       "kind": "Upgrade",
-       "weight": 1,
-       "title": "TD Cowen maintains Rhythm Pharmaceuticals at Buy, raises price target to $150 from $130",
-       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV29uQ2lYeDhzVWZ4MnhUSld0MmtHX3Y2LTk0R0l0TW9rOC0xLVlyc01TdW9LZTlwTXFodHJPRThiS1RmbTA2a0I1UVNFS2FuOWpzS21UMTd5M2Jia2xmdF80SlAwSUREbEFTVjZUazJnb2hMdnd0MW56YnRXajNfd3hSeGRQNkZia0Y3MnhTRXhDd0ZSaTI4REp4ZjZ0RU1VQkFzcEpFXzRnUmtnajBkbVpWblp1a1dEZG5CUU9aaGt1cWIyYVkyeWxMM2RBNVlzdTd6XzZHUm8zbENZSjhz?oc=5",
-       "publisher": "TradingView",
-       "date": "2026-12-04"
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "BioAge Labs, Inc. (BIOA) Reports Q3 Loss, Misses Revenue Estimates",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/bioage-labs-inc-bioa-reports-214506779.html",
+       "publisher": "Zacks",
+       "date": null
       }
      ],
-     "headlines": 8,
+     "headlines": 11,
      "filings": 0
     },
     "insider": {
      "buys": 0,
      "buy_value": 0,
-     "sells": 4,
-     "sell_value": 6602703,
-     "score": -1,
-     "note": "Insiders sold $6,602,703 in the last 60 days (often routine, but worth knowing)",
+     "sells": 0,
+     "sell_value": 0,
+     "score": 0,
+     "note": null,
      "source": "SEC"
     }
    },
-   "team_score": 51,
-   "team_verdict": "Worth a look"
+   "team_score": 23,
+   "team_verdict": "Skip"
   },
   {
    "symbol": "UNFI",
@@ -2062,154 +1770,257 @@
    "team_verdict": "Worth a look"
   },
   {
-   "symbol": "LCID",
-   "name": "Lucid Group, Inc.",
+   "symbol": "VAC",
+   "name": "Marriott Vacations Worldwide Co",
    "sector": "Consumer Cyclical",
-   "industry": "Auto Manufacturers",
-   "price": 2.97,
-   "move_pct": 11.86,
-   "move_label": "day + after-hours",
-   "rel_volume": 2.02,
-   "market_cap": 1176870912.0,
-   "score": 38,
+   "industry": "Resorts & Casinos",
+   "price": 125.32,
+   "move_pct": -0.73,
+   "move_label": "pre-market",
+   "rel_volume": 2.73,
+   "market_cap": 4313383936.0,
+   "score": 36,
    "confidence": "Speculative",
-   "risk": "Very high",
+   "risk": "High",
    "reasons": [
-    "Up 11.9% day + after-hours",
-    "Trading 2.0x its normal volume, so real money is behind the move",
-    "10 analysts see 36% upside on average (target $4.05)",
-    "64% of the float is sold short: fuel for a squeeze if it keeps rising"
+    "Trading 2.7x its normal volume, so real money is behind the move",
+    "Within 4.6% of its 52-week high",
+    "Uptrend intact: above both its 50-day and 200-day averages"
    ],
-   "risks": [
-    "Still below its 200-day average, so the longer trend is down",
-    "Heavily shorted stocks are violent in both directions",
-    "Small cap ($1.2B): moves fast both ways and can be thinly traded",
-    "Low-priced stock: higher pump-and-dump risk"
-   ],
+   "risks": [],
    "projection": {
-    "target_low": 1.0,
-    "target_mean": 4.05,
-    "target_high": 9.0,
-    "bear": -66.3,
-    "base": 36.4,
-    "bull": 203.0,
-    "analysts": 10,
-    "rating": "hold",
-    "rating_mean": 3.3333
+    "target_low": 65.0,
+    "target_mean": 128.8333,
+    "target_high": 160.0,
+    "bear": -48.1,
+    "base": 2.8,
+    "bull": 27.7,
+    "analysts": 12,
+    "rating": "buy",
+    "rating_mean": 2.0833
    },
-   "daily_swing": 7.35,
-   "ret_5d": 5.3192,
-   "ret_20d": -19.0736,
-   "ret_60d": -26.4851,
+   "daily_swing": 3.47,
+   "ret_5d": 12.2738,
+   "ret_20d": 6.6462,
+   "ret_60d": 23.5288,
    "earnings": null,
    "spark": [
-    3.2,
-    3.02,
-    3.0,
-    3.02,
-    3.37,
-    2.98,
-    3.29,
-    3.6,
-    3.77,
-    3.67,
-    3.26,
-    2.95,
-    2.8,
-    2.91,
-    2.94,
-    2.79,
-    2.5,
-    2.61,
-    2.64,
-    2.56,
-    2.6,
-    2.75,
-    2.83,
-    2.79,
-    2.82,
-    2.75,
-    2.36,
-    2.32,
-    2.57,
-    2.97
+    115.75,
+    115.49,
+    117.5,
+    118.59,
+    114.41,
+    107.18,
+    110.42,
+    115.13,
+    115.68,
+    117.51,
+    114.99,
+    116.81,
+    117.41,
+    114.42,
+    116.33,
+    109.48,
+    106.93,
+    112.0,
+    109.46,
+    106.73,
+    108.71,
+    108.92,
+    112.34,
+    112.41,
+    111.62,
+    110.48,
+    109.63,
+    109.19,
+    120.66,
+    125.32
    ],
    "news": [
     {
-     "title": "Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
-     "publisher": "Motley Fool"
+     "title": "Marriott Vacations Worldwide CEO Matt Avril on It's NYC Investor Day",
+     "url": "https://finance.yahoo.com/video/marriott-vacations-worldwide-ceo-matt-201649516.html",
+     "publisher": "NYSE"
     },
     {
-     "title": "Rivian Just Rose 4% After Needham\u2019s Chris Pierce Called Its Vertical Integration a \u2018Durable Competitive Advantage.\u2019 Can the Stock Get Back to $14 by 2027?",
-     "url": "https://247wallst.com/investing/2026/12/10/rivian-just-rose-4-after-needhams-chris-pierce-called-its-vertical-integration-a-durable-competitive-advantage-can-the-stock-get-back-to-14-by-2027/",
-     "publisher": "24/7 Wall St."
+     "title": "Travel Stocks Are Cashing In on the Gift of Experiences",
+     "url": "https://www.barrons.com/articles/travel-stocks-holiday-spending-experiences-a229d1cb?siteid=yhoof2&yptr=yahoo",
+     "publisher": "Barrons.com"
     }
    ],
-   "streak": 1,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=LCID",
+   "streak": 2,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=VAC",
    "team": {
     "chart": {
-     "view": "neutral",
-     "score": 0,
+     "view": "bullish",
+     "score": 2,
      "notes": [
-      "No strong chart signal either way"
+      "Uptrend: price is above its 20-day and 50-day averages",
+      "Breaking out above its 3-month high of $120.66"
      ],
-     "rsi": 52.0,
-     "support": 2.32,
-     "resistance": 4.32,
-     "room_to_resistance_pct": 45.5
+     "rsi": 67.3,
+     "support": 106.73,
+     "resistance": null,
+     "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 1,
+     "score": 2,
      "catalysts": [
       {
-       "kind": "Trouble",
-       "weight": -2,
-       "title": "Rivian, Lucid Hit With U.S. Trade Probe Naming Five Models, Three Patents",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUVqT3BQZHpucVpwRXRpZ2ltUU1CMmhYUFZsRjY1MUNWNDJJRW5ManpLVmVLRHBmOVMyaWNrOHNlUnRmSmlGLVd3NFNJMk96SVJaUWh4SDhneEYzWHhERUFOX290VUhnN1hfVlpuNnhibk44S19jTWV4VEJNX25lZmRWa2pTcGcxbEZVaEIyeUFXSFktaFhWNUlockxfVURMaFI0ZmduNVhGcU0?oc=5",
-       "publisher": "Electric Vehicles",
+       "kind": "Launch",
+       "weight": 1,
+       "title": "Marriott Vacations Worldwide Raises 2026 Guidance and Unveils Next Chapter of Growth and Long-Term Financial Outlook at Investor Day",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcndpTlpwc3BOZW8wc2NpT1FUa0JaamNXWFFmbl81aXFLclB4MlJrR2VISExCNEpEX3pPTkRDLWlyVjRvQndxTThjdWllR0dEMHFuNXd0Mkx4SmE4RFJVMHM5bURqdm9QTzdRX2NibVBpeTZhRWJVSUNSNl9sbnVtWTdmbXVZajZETkl2bk0zOTJFN1l2Wk5FN3hUbUQ5NmNTRmd0WXJxQ2F3bUhTZjhhQW9nVnFtbjVQTnlVcmVybw?oc=5",
+       "publisher": "Nasdaq",
        "date": "2026-12-09"
       },
       {
        "kind": "Launch",
        "weight": 1,
-       "title": "Our Best Look Yet at the Lucid Cosmos SUV Before Its Debut Next Year",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rYXEyWktYTGg5bEx1b1BLdXcxZWJpcWFLWkw4V3dwRkVNWV9pZHQ1d19leGxyV2tBUEpqWHowNlhUOHFkVGV1ZVFuN0VvQktiZ2hKQkhKUVh5SUFkVHR1MnhrUFl1M3hJenNfN1B1OHlwT0xJN3BFSGxn?oc=5",
-       "publisher": "MotorTrend",
+       "title": "Marriott Vacations Worldwide adds 9% as 2026 guidance rises, 2027 outlook unveiled (VAC:NYSE)",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdnBvNDhvdjZ0TDJ6TnR6WG9HUG1UR2g0MVBkZ0o1RjJnTTlwTTNDbGNGdGdMRDdzUkIxeThOQlplanhGTUhUa2hHLUFGYXVHcHdKZnlzRG1FYkhWYzlBLVMyNERpZU9GejFpZGVYNEtsMEdDUDN1XzZTUDE1R2lnaDhhTzhCUE9KdHJwU3RscTQ5UlZMczdGaG9qcWx5blIwV0E2S2p1Zk9IZXlVd1pyNDlSRWxTc0EtRE80ZGdrNXd1eHlR?oc=5",
+       "publisher": "Seeking Alpha",
        "date": "2026-12-09"
       },
       {
-       "kind": "Launch",
-       "weight": 1,
-       "title": "Dive Deep Into Lucid\u2019s Midsize Platform Ahead of the Cosmos and Earth Launch",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONlNURTJmWE1tU1FWWlN0TjkzRzFPRXRpamJoWjJYQWRFUGp2ckVGcUlOSzVfdjIwdUhuc2hQN3FKWm1aVmc4UGpUVkViakc5REY0QXBfUTA3YUdkQ1RiMkdWOWtDQ1VYOEFKY3oyLW45aVNyNVlzUUl5bVZDS1ZoT1Q5SHFhbzk4UG5PRmxkUktySE8tbHc?oc=5",
-       "publisher": "MotorTrend",
-       "date": "2026-12-08"
-      },
-      {
-       "kind": "Launch",
-       "weight": 1,
-       "title": "Lucid Group (LCID) Unveils Midsize Platform And Atlas Drive Units For Lower Cost EVs",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZS0ybWE1UlZZQ2htaFJmU0k3V3UwTUlGQkhzWUxJdzVOYVJnbEN0U1JFSHc5djBZbU1iZ2p0X205QkNieldxU2xMU3JtWGxFNEp5UGRUSEtoX3pneFIxQnN5OTJnZTc3Nzd3aHdrRkliZ3lDQ2RucFk3WUlkaExES09tazdzSEFyX3ByWVZmN1U5YTlBYVZjYW01cGZFdw?oc=5",
-       "publisher": "Yahoo Finance",
+       "kind": "SEC filing",
+       "weight": 0,
+       "title": "Company announcement (8-K item 7.01)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1524358/000152435826000044/0001524358-26-000044-index.htm",
+       "publisher": "SEC EDGAR",
        "date": "2026-12-09"
       }
      ],
      "headlines": 27,
-     "filings": 0
+     "filings": 1
     },
     "insider": {
      "buys": 0,
      "buy_value": 0,
-     "sells": 2,
-     "sell_value": 5830,
+     "sells": 0,
+     "sell_value": 0,
      "score": 0,
      "note": null,
      "source": "SEC"
     }
    },
-   "team_score": 43,
+   "team_score": 58,
+   "team_verdict": "Worth a look"
+  },
+  {
+   "symbol": "CRTO",
+   "name": "Criteo S.A.",
+   "sector": "Communication Services",
+   "industry": "Advertising Agencies",
+   "price": 22.79,
+   "move_pct": -8.91,
+   "move_label": "today",
+   "rel_volume": 2.05,
+   "market_cap": 1121597184.0,
+   "score": 36,
+   "confidence": "Speculative",
+   "risk": "Very high",
+   "reasons": [
+    "Trading 2.1x its normal volume, so real money is behind the move",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "Momentum: up 30% over the past month"
+   ],
+   "risks": [
+    "Already 17% above the average analyst target",
+    "Small cap ($1.1B): moves fast both ways and can be thinly traded",
+    "Typically swings about 5.5% a day"
+   ],
+   "projection": {
+    "target_low": 14.0,
+    "target_mean": 18.85,
+    "target_high": 21.0,
+    "bear": -38.6,
+    "base": -17.3,
+    "bull": -7.9,
+    "analysts": 10,
+    "rating": "buy",
+    "rating_mean": 2.2727
+   },
+   "daily_swing": 5.5,
+   "ret_5d": 15.334,
+   "ret_20d": 29.8576,
+   "ret_60d": 33.2749,
+   "earnings": null,
+   "spark": [
+    14.89,
+    14.65,
+    14.97,
+    15.17,
+    15.64,
+    15.38,
+    15.42,
+    16.61,
+    17.14,
+    17.55,
+    17.43,
+    18.03,
+    19.57,
+    18.54,
+    18.78,
+    17.95,
+    17.67,
+    18.1,
+    19.33,
+    19.1,
+    19.57,
+    19.17,
+    20.91,
+    20.5,
+    19.76,
+    19.89,
+    22.36,
+    24.3,
+    25.02,
+    22.79
+   ],
+   "news": [
+    {
+     "title": "AppLovin (APP) Stock Still Looks Cheap After Sharp Pullback",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-app-stock-still-looks-010705778.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "AppLovin Just Gained 45% in a Month. What Will It Take to Hit $500?",
+     "url": "https://www.tikr.com/blog/applovin-stock-up-50-percent-month-path-to-500-price-target?ref=yahoofinance&tlnk=yf-261119-p963jxx8",
+     "publisher": "TIKR"
+    }
+   ],
+   "streak": 4,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CRTO",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 64.1,
+     "support": 17.43,
+     "resistance": 25.02,
+     "room_to_resistance_pct": 9.8
+    },
+    "scout": {
+     "score": 0,
+     "catalysts": [],
+     "headlines": 2,
+     "filings": 0
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 8,
+     "sell_value": 134226,
+     "score": 0,
+     "note": null,
+     "source": "SEC"
+    }
+   },
+   "team_score": 42,
    "team_verdict": "Weak"
   },
   {
@@ -2218,11 +2029,11 @@
    "sector": "Industrials",
    "industry": "Building Products & Equipment",
    "price": 253.0,
-   "move_pct": 0.8,
-   "move_label": "today",
+   "move_pct": -0.12,
+   "move_label": "pre-market",
    "rel_volume": 3.42,
    "market_cap": 13460141056.0,
-   "score": 37,
+   "score": 36,
    "confidence": "Speculative",
    "risk": "Very high",
    "reasons": [
@@ -2358,92 +2169,90 @@
      "source": "SEC"
     }
    },
-   "team_score": 47,
+   "team_score": 46,
    "team_verdict": "Weak"
   },
   {
-   "symbol": "INN",
-   "name": "Summit Hotel Properties, Inc.",
-   "sector": "Real Estate",
-   "industry": "REIT - Hotel & Motel",
-   "price": 7.22,
-   "move_pct": 1.55,
-   "move_label": "today",
-   "rel_volume": 3.43,
-   "market_cap": 1072664064.0,
-   "score": 36,
+   "symbol": "MICC",
+   "name": "The Magnum Ice Cream Company N.",
+   "sector": "Consumer Defensive",
+   "industry": "Packaged Foods",
+   "price": 19.66,
+   "move_pct": 8.7,
+   "move_label": "pre-market",
+   "rel_volume": 0.58,
+   "market_cap": 11871575040.0,
+   "score": 35,
    "confidence": "Speculative",
-   "risk": "High",
+   "risk": "Moderate",
    "reasons": [
-    "Trading 3.4x its normal volume, so real money is behind the move",
-    "Within 4.1% of its 52-week high",
+    "Up 8.7% pre-market",
+    "Within 5.0% of its 52-week high",
     "Uptrend intact: above both its 50-day and 200-day averages"
    ],
-   "risks": [
-    "Small cap ($1.1B): moves fast both ways and can be thinly traded"
-   ],
+   "risks": [],
    "projection": {
-    "target_low": 7.0,
-    "target_mean": 7.625,
-    "target_high": 8.0,
-    "bear": -3.0,
-    "base": 5.6,
-    "bull": 10.8,
+    "target_low": 18.3,
+    "target_mean": 19.775,
+    "target_high": 20.5,
+    "bear": -6.9,
+    "base": 0.6,
+    "bull": 4.3,
     "analysts": 4,
-    "rating": "hold",
-    "rating_mean": 2.6667
+    "rating": "none",
+    "rating_mean": null
    },
-   "daily_swing": 2.7,
-   "ret_5d": 7.7612,
-   "ret_20d": 0.1448,
-   "ret_60d": 28.3051,
+   "daily_swing": 1.31,
+   "ret_5d": 0.1018,
+   "ret_20d": -0.3043,
+   "ret_60d": 4.5745,
    "earnings": null,
    "spark": [
-    7.19,
-    7.04,
-    7.02,
-    6.96,
-    7.05,
-    6.83,
-    6.92,
-    7.13,
-    7.36,
-    7.21,
-    7.15,
-    7.17,
-    7.33,
-    7.29,
-    7.29,
-    7.18,
-    7.23,
-    7.5,
-    7.34,
-    7.22,
-    7.24,
-    7.17,
-    7.38,
-    6.76,
-    6.7,
-    6.91,
-    7.07,
-    7.25,
-    7.11,
-    7.22
+    18.87,
+    19.87,
+    20.26,
+    19.39,
+    20.14,
+    20.11,
+    19.44,
+    19.7,
+    19.89,
+    19.72,
+    19.67,
+    19.9,
+    19.73,
+    19.47,
+    19.51,
+    19.02,
+    19.04,
+    19.07,
+    18.92,
+    19.49,
+    19.75,
+    19.56,
+    19.38,
+    19.71,
+    19.64,
+    19.92,
+    20.06,
+    20.14,
+    19.78,
+    19.66
    ],
    "news": [
     {
-     "title": "Summit Hotel: 3 Key Takeaways for Long-Term Investors",
-     "url": "https://www.fool.com/earnings/takeaways/2026/12/02/summit-hotel-3-key-takeaways-for-long-term-investors/",
-     "publisher": "Motley Fool"
+     "title": "Magnum hits record high as Blackstone, CD&R reportedly weigh bids",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/magnum-hits-record-high-blackstone-095539124.html",
+     "publisher": "Investing.com"
     },
     {
-     "title": "Should Value Investors Buy Summit Hotel Properties (INN) Stock?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/value-investors-buy-summit-hotel-134004439.html",
-     "publisher": "Zacks"
+     "title": "Analysis-Ice cream sector in investors' sights as demand for sweet treats remains strong",
+     "url": "https://finance.yahoo.com/news/analysis-ice-cream-sector-investors-050608734.html",
+     "publisher": "Reuters"
     }
    ],
-   "streak": 1,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=INN",
+   "streak": 0,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=MICC",
    "team": {
     "chart": {
      "view": "bullish",
@@ -2451,49 +2260,33 @@
      "notes": [
       "Uptrend: price is above its 20-day and 50-day averages"
      ],
-     "rsi": 54.3,
-     "support": 6.7,
-     "resistance": 7.5,
-     "room_to_resistance_pct": 3.9
+     "rsi": 51.8,
+     "support": 18.92,
+     "resistance": 20.26,
+     "room_to_resistance_pct": 3.1
     },
     "scout": {
-     "score": -2,
+     "score": 2,
      "catalysts": [
       {
-       "kind": "Trouble",
-       "weight": -2,
-       "title": "SUMMIT HOTEL PROPERTIES, INC. ANNOUNCES PUBLIC OFFERING OF COMMON STOCK",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb3h3ekc4eWxlMXh2NzMzTzkzSTMzU1VXZWpOckVvRmdEX0xfaE42eEs3b3BQdkJhNTF4UnQ4U2RzdDRka2pHcjBBT29uNExMSlNZMDlCdVk4Y01YQ3VNXzhDSTFzZGNRTkhOdEhfTnFBOTZyRmRrZEVsUWh0STluOEhvWXlaTEZOSXFYcGFJeU1TR0NweVZfT1NNNVkyRDFrVS1IWDJRZ0RMdVkxTGxDaUVxLUNaTmlkNkhQRDJoSjhtTG8?oc=5",
-       "publisher": "PR Newswire",
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "In two Amsterdam trades, Magnum Ice Cream (MICC) tech chief Mark O\u2019Brien acquired 7,000 and 500 shares.",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc2lHTnhoQ2VZbG5HUEp3SmhYLXllSTVSWFZ6ZU1YcXhVa1dTNTFJeUlXZHJFelNZeW1UUmxQNF9HUDZVSWpsRVBfSlhLZUI0UkJVSHpTbFJyNUw4ai1pc1ZudmZRZ1RtMUQ5WmVrbjFGWlc0QkR3TGQwVkV2bGNhOVBlVW15UHpMTWdoX2Zoam5hNzlFUDdPbUtzVXpoaFEwTkxIT1VNbzhIMXMyelRuXzZmQ0VVUU9jRmF3?oc=5",
+       "publisher": "Stock Titan",
        "date": "2026-12-01"
       },
       {
-       "kind": "Trouble",
-       "weight": -2,
-       "title": "SUMMIT HOTEL PROPERTIES, INC. ANNOUNCES PRICING OF COMMON STOCK OFFERING",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR05NVHdQR3NGZXFZT0E5d0xSZlE3bHVZREFydzRvMHZMaHF4Wkw5SEE1MDlqeFRjOHcyU0djcmpYbnUwYUhRLXRpMG1fQUdFcEYydEpmUGxRbGFJeHFmLWdza2hjZktBYnY3LU41RTFWX3dFelF1Z0FmdmtNX09uaDRtQTNudDc2RDhKdVJYYnZxNjZTZW5ZOXFMd0RZOGlFQXNEcXFHeGgybkpVcmJNSmVJM2c4aGZ3SzRSUzFUMjdfM1NZ?oc=5",
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "Alsies Announces National Strategic Partnership with The Magnum Ice Cream Company",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTlB3bl93R3JQYTJxeDcweU12bTk0aXNBNVBZYjJwUGp4VzdhVlJ5d0V6S01DaFhaajdlTnNCN2xIWW5BR3FhcUl0Q3NZd2k3aUpqSlBvSWJZVlMyQjdhZjE3M1luZE56Y2p3N2lZY3J1T0liUlJneVY4VWFiVWczSDA2dlMwUVNWSWt6dlI0ZGJzdVdKVlJNWTVTalVTUnZVUlR0cE9kMy1qcU5seDJqYXNsdElKZlZ3bmJxTm5xREt6NEhod3NoaGFQd1ZfWkRaampB?oc=5",
        "publisher": "PR Newswire",
        "date": "2026-12-02"
-      },
-      {
-       "kind": "Trouble",
-       "weight": -2,
-       "title": "Summit Hotel Properties Raises About $172.6 Million in 27.6 Million-Share Offering",
-       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObFh2aW5UWXNOaG9iTHBIc1V0NHZyenpZWUxXLUZrSkdGTTFmWUk1QVVZMnp1dUVocU9mblBwa1hlNmlvRkJMWWtEb2UxZHVMX2piVmNwZEpOc0RzRlhDQVBUdmpnd21zYXMzQWxRVGlERERfdjA4eFE5QXkxc3NRbElPSWxkVnVDVWVDaTUzaVlvRU5QalRBaTNsTGUwZzNHMVJvRENVcEZLdGV1U3dvekMtYUtHTV9CUG9IRUFzMFljNVgzZWR4UXJHR2lvZjJZb1dwR2lIVy1VY2M?oc=5",
-       "publisher": "TradingView",
-       "date": "2026-12-03"
-      },
-      {
-       "kind": "Trouble",
-       "weight": -2,
-       "title": "Summit Hotel Properties prices 24M-share offering at $6.55, raises $157.2M",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX2d0U0JZcks3cG1BeWZUSVBPSkNZX2oyMXRHUDdqWWFORm1XUDVXVlJKYlAyLVh5MDN5bGdndmJVMWgtaTBMOWVkT0hxYWhKRXZ1UjFuanAwRmMxeWI2N0dheURzYWpyMTNxZDhrb2xpZUF0UUpyTU9iNmphcUpIU3dVREM5WWRxU0tqODNtSkdyclRfOUJHQXlKd3g0UkRDcXk3QzdTRUNBUmk3MXpsaDhNTHBWUTA?oc=5",
-       "publisher": "scanx.trade",
-       "date": "2026-12-04"
       }
      ],
      "headlines": 12,
-     "filings": 3
+     "filings": 0
     },
     "insider": {
      "buys": 0,
@@ -2505,140 +2298,7 @@
      "source": "SEC"
     }
    },
-   "team_score": 32,
-   "team_verdict": "Skip"
-  },
-  {
-   "symbol": "CRTO",
-   "name": "Criteo S.A.",
-   "sector": "Communication Services",
-   "industry": "Advertising Agencies",
-   "price": 22.79,
-   "move_pct": -9.7,
-   "move_label": "day + after-hours",
-   "rel_volume": 2.05,
-   "market_cap": 1121597184.0,
-   "score": 36,
-   "confidence": "Speculative",
-   "risk": "Very high",
-   "reasons": [
-    "Trading 2.1x its normal volume, so real money is behind the move",
-    "Uptrend intact: above both its 50-day and 200-day averages",
-    "Momentum: up 30% over the past month"
-   ],
-   "risks": [
-    "Already 17% above the average analyst target",
-    "Small cap ($1.1B): moves fast both ways and can be thinly traded",
-    "Typically swings about 5.5% a day"
-   ],
-   "projection": {
-    "target_low": 14.0,
-    "target_mean": 18.85,
-    "target_high": 21.0,
-    "bear": -38.6,
-    "base": -17.3,
-    "bull": -7.9,
-    "analysts": 10,
-    "rating": "buy",
-    "rating_mean": 2.2727
-   },
-   "daily_swing": 5.5,
-   "ret_5d": 15.334,
-   "ret_20d": 29.8576,
-   "ret_60d": 33.2749,
-   "earnings": null,
-   "spark": [
-    14.89,
-    14.65,
-    14.97,
-    15.17,
-    15.64,
-    15.38,
-    15.42,
-    16.61,
-    17.14,
-    17.55,
-    17.43,
-    18.03,
-    19.57,
-    18.54,
-    18.78,
-    17.95,
-    17.67,
-    18.1,
-    19.33,
-    19.1,
-    19.57,
-    19.17,
-    20.91,
-    20.5,
-    19.76,
-    19.89,
-    22.36,
-    24.3,
-    25.02,
-    22.79
-   ],
-   "news": [
-    {
-     "title": "AppLovin (APP) Stock Still Looks Cheap After Sharp Pullback",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-app-stock-still-looks-010705778.html",
-     "publisher": "Simply Wall St."
-    },
-    {
-     "title": "AppLovin Just Gained 45% in a Month. What Will It Take to Hit $500?",
-     "url": "https://www.tikr.com/blog/applovin-stock-up-50-percent-month-path-to-500-price-target?ref=yahoofinance&tlnk=yf-261119-p963jxx8",
-     "publisher": "TIKR"
-    }
-   ],
-   "streak": 4,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CRTO",
-   "team": {
-    "chart": {
-     "view": "bullish",
-     "score": 1,
-     "notes": [
-      "Uptrend: price is above its 20-day and 50-day averages"
-     ],
-     "rsi": 64.1,
-     "support": 17.43,
-     "resistance": 25.02,
-     "room_to_resistance_pct": 9.8
-    },
-    "scout": {
-     "score": 2,
-     "catalysts": [
-      {
-       "kind": "Deal / contract",
-       "weight": 1,
-       "title": "Criteo (CRTO) CFO McGogney says 389 shares were sold automatically to cover taxes on equity awards.",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUTNOd1N3TjliNzVfSnVyV1lLd0lvUnVia1ptbC0zdXUycV96d1dMRHBSZGswUExlVmpRZ21XNldmVGw5THBnS2FWUUh5UUZreU9DaXlzUkFiQ0ktTVJHdlVrVU12alJlZElaRG13LWhWVlRLZTl0QUx3OGt5MGMzVGxlclYzMVBVcGpPVXVQMTI?oc=5",
-       "publisher": "Stock Titan",
-       "date": "2026-12-01"
-      },
-      {
-       "kind": "Deal / contract",
-       "weight": 1,
-       "title": "Criteo (CRTO) CEO Komasinski\u2019s automatic sale of 1,655 shares covered tax withholding on an award.",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTGVLendqUDBSa2paRm9UVFFIN2l1dmZNTXc1dU1kQjVEZG05Ty1fWUxaazhkYXNSLVd2SF9UQ2hBVEcteUxpdUY4Ujd1dVNldlY5RmxVWHREc3pSNm1KWFMtbF9LYVNwVy1PYm5remo2b2p3SjVzVmlzQUx1a3ozSkUtTzlsMEZMaTVDZHJCTDhFNWVucG9mTGFpR1M4N2p1Y1JxaWFVdw?oc=5",
-       "publisher": "Stock Titan",
-       "date": "2026-12-02"
-      }
-     ],
-     "headlines": 12,
-     "filings": 0
-    },
-    "insider": {
-     "buys": 0,
-     "buy_value": 0,
-     "sells": 8,
-     "sell_value": 134226,
-     "score": 0,
-     "note": null,
-     "source": "SEC"
-    }
-   },
-   "team_score": 52,
+   "team_score": 51,
    "team_verdict": "Worth a look"
   },
   {
@@ -2647,8 +2307,8 @@
    "sector": "Communication Services",
    "industry": "Entertainment",
    "price": 132.41,
-   "move_pct": -0.57,
-   "move_label": "today",
+   "move_pct": -0.32,
+   "move_label": "pre-market",
    "rel_volume": 1.29,
    "market_cap": 226160214016.0,
    "score": 35,
@@ -2785,6 +2445,259 @@
    },
    "team_score": 51,
    "team_verdict": "Worth a look"
+  },
+  {
+   "symbol": "LYCA",
+   "name": "Lycia Therapeutics, Inc.",
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
+   "price": 40.81,
+   "move_pct": 5.18,
+   "move_label": "today",
+   "rel_volume": 0.72,
+   "market_cap": 2354889472.0,
+   "score": 35,
+   "confidence": "Speculative",
+   "risk": "Very high",
+   "reasons": [
+    "Up 5.2% today",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "4 analysts see 38% upside on average (target $56.25)"
+   ],
+   "risks": [
+    "Typically swings about 5.7% a day"
+   ],
+   "projection": {
+    "target_low": 48.0,
+    "target_mean": 56.25,
+    "target_high": 75.0,
+    "bear": 17.6,
+    "base": 37.8,
+    "bull": 83.8,
+    "analysts": 4,
+    "rating": "strong buy",
+    "rating_mean": 1.0
+   },
+   "daily_swing": 5.71,
+   "ret_5d": -5.0047,
+   "ret_20d": 29.8028,
+   "ret_60d": null,
+   "earnings": null,
+   "spark": [
+    27.73,
+    26.4,
+    27.18,
+    27.6,
+    28.92,
+    28.8,
+    30.5,
+    30.36,
+    31.3,
+    31.44,
+    32.83,
+    31.2,
+    28.61,
+    30.92,
+    31.35,
+    31.77,
+    33.07,
+    32.66,
+    31.05,
+    31.56,
+    32.31,
+    34.63,
+    34.16,
+    37.81,
+    42.96,
+    42.63,
+    42.59,
+    39.82,
+    38.8,
+    40.81
+   ],
+   "news": [
+    {
+     "title": "Cisco upgraded, PepsiCo downgraded: Wall Street\u2019s top analyst calls",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-upgraded-pepsico-downgraded-wall-223602840.html",
+     "publisher": "TipRanks"
+    },
+    {
+     "title": "Cisco upgraded, PepsiCo downgraded: Wall Street's top analyst calls",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-upgraded-doximity-downgraded-wall-134558910.html",
+     "publisher": "The Fly"
+    }
+   ],
+   "streak": 0,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=LYCA",
+   "team": {
+    "chart": {
+     "view": "bearish",
+     "score": -1,
+     "notes": [
+      "Stretched 16% above its 20-day average"
+     ],
+     "rsi": 61.5,
+     "support": 28.61,
+     "resistance": 42.96,
+     "room_to_resistance_pct": 5.3
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Evercore ISI Group maintains Lycia Therapeutics at Outperform, raises price target to $52 from $43",
+       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOa3pOc0hxQmFSVm1ZV2tIelQ1X3NudUo0aHFFMHRTbGl3NVhGdnEwOTU4RHJ1ZDlYMnNwbFhVT3F4TUJhZkc1RjdoUE9ERGVHdDNuM2ZkYVB1eHUzU3Q5VFN5anVHNXZFbWM3bHdZaGpna0p5Q2VTQ2RqT1haUktiQm5PQ3g5UFVpdlQ1M0NxYXhKQ1J4X0ZOQUVoa1d1eUVwNWUyaEp0OVVCQUstbzlmYkFyekZhWHhVLUVNb25ncENtdkZINWpPRmRYMk9YQVJ4aVlXV1c5WXo4cF9OaUZfV1dOc3hsS3lsWkItcFN3?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-08"
+      },
+      {
+       "kind": "Trial results",
+       "weight": 1,
+       "title": "Lycia Therapeutics Reports Initial Phase 1 LCA-0061 Data, Advances LCA-0321 Trial and Highlights Board Additions and IPO Proceeds",
+       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWTZhdktTZkhZeXVGOFVmR3FBMTZTbEZqeUI0eDM3QU5ibTJ4cHVGWGs4QTNwYmhJM0hqRTdKZXlva3lYc0FVdVhvSkJUVkxrVC1QVF9lS1hkTlJNSFoxSE41WF9nTWNqcldmeno1dXBackVZMkFUcHAybTB1RmNsX3lSc2RROFhEcEpGYlFUb3FnbF9zYS1iUWtBUUI3RHZ0MWZqVko1RkdiMjBxdEFRNW1iLTNYeTVLWnJmTjBVeXg0czZuRk9QQzVsUkRrOHpjUkdneldWZWt0cjVPM3YwYndRemdWZ09WaVVEdFQ4NWREc0Za?oc=5",
+       "publisher": "Quiver Quantitative",
+       "date": "2026-12-02"
+      },
+      {
+       "kind": "SEC filing",
+       "weight": 0,
+       "title": "Leadership change (8-K item 5.02)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026076810/0001628280-26-076810-index.htm",
+       "publisher": "SEC EDGAR",
+       "date": "2026-12-02"
+      }
+     ],
+     "headlines": 18,
+     "filings": 1
+    },
+    "insider": {
+     "buys": 12,
+     "buy_value": 38522394,
+     "sells": 0,
+     "sell_value": 0,
+     "score": 2,
+     "note": "1 insider bought $38,522,394 on the open market in the last 60 days: Venrock Healthcare Capital Partners Iii, L.P. (Insider)",
+     "source": "SEC"
+    }
+   },
+   "team_score": 49,
+   "team_verdict": "Weak"
+  },
+  {
+   "symbol": "PRCH",
+   "name": "Porch Group, Inc.",
+   "sector": "Financial Services",
+   "industry": "Insurance - Property & Casualty",
+   "price": 23.47,
+   "move_pct": -1.68,
+   "move_label": "today",
+   "rel_volume": 1.37,
+   "market_cap": 2683369216.0,
+   "score": 35,
+   "confidence": "Speculative",
+   "risk": "High",
+   "reasons": [
+    "Within 2.9% of its 52-week high",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "23% of the float is sold short: fuel for a squeeze if it keeps rising"
+   ],
+   "risks": [
+    "Heavily shorted stocks are violent in both directions"
+   ],
+   "projection": {
+    "target_low": 21.0,
+    "target_mean": 25.4286,
+    "target_high": 31.0,
+    "bear": -10.5,
+    "base": 8.3,
+    "bull": 32.1,
+    "analysts": 7,
+    "rating": "strong buy",
+    "rating_mean": 1.2857
+   },
+   "daily_swing": 3.06,
+   "ret_5d": 7.6606,
+   "ret_20d": 6.0072,
+   "ret_60d": 47.703,
+   "earnings": null,
+   "spark": [
+    20.89,
+    20.56,
+    20.18,
+    21.52,
+    21.56,
+    20.31,
+    19.73,
+    20.64,
+    21.95,
+    22.14,
+    21.31,
+    21.05,
+    20.92,
+    20.51,
+    20.76,
+    19.96,
+    19.88,
+    21.22,
+    22.02,
+    21.49,
+    22.22,
+    21.63,
+    22.04,
+    22.25,
+    21.8,
+    21.7,
+    21.7,
+    22.81,
+    23.87,
+    23.47
+   ],
+   "news": [
+    {
+     "title": "Porch Group (PRCH) Stock Looks Rich As Sales Expectations Stay High",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/porch-group-prch-stock-looks-042221733.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Declining Reinsurance Costs and Capital Building Support Multi-Year Growth for Porch Group (PRCH)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/declining-reinsurance-costs-capital-building-160416426.html",
+     "publisher": "Insider Monkey"
+    }
+   ],
+   "streak": 0,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=PRCH",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 64.2,
+     "support": 19.88,
+     "resistance": 23.87,
+     "room_to_resistance_pct": 1.7
+    },
+    "scout": {
+     "score": 0,
+     "catalysts": [],
+     "headlines": 27,
+     "filings": 0
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 13,
+     "sell_value": 17097843,
+     "score": -1,
+     "note": "Insiders sold $17,097,843 in the last 60 days (often routine, but worth knowing)",
+     "source": "SEC"
+    }
+   },
+   "team_score": 36,
+   "team_verdict": "Weak"
   }
  ],
  "core": [
@@ -2794,8 +2707,8 @@
    "sector": "Technology",
    "industry": "Software - Application",
    "price": 52.49,
-   "move_pct": -5.24,
-   "move_label": "day + after-hours",
+   "move_pct": -1.31,
+   "move_label": "pre-market",
    "rel_volume": 0.82,
    "market_cap": 23296569344.0,
    "score": 72,
@@ -2908,8 +2821,8 @@
    "sector": "Technology",
    "industry": "Software - Application",
    "price": 33.43,
-   "move_pct": -12.92,
-   "move_label": "day + after-hours",
+   "move_pct": -0.21,
+   "move_label": "pre-market",
    "rel_volume": 1.65,
    "market_cap": 12829824000.0,
    "score": 72,
@@ -3030,8 +2943,8 @@
    "sector": "Energy",
    "industry": "Oil & Gas Midstream",
    "price": 307.6,
-   "move_pct": -3.16,
-   "move_label": "day + after-hours",
+   "move_pct": -1.6,
+   "move_label": "today",
    "rel_volume": 0.82,
    "market_cap": 65969254400.0,
    "score": 72,
@@ -3147,15 +3060,15 @@
        "date": "2026-12-10"
       },
       {
-       "kind": "Upgrade",
-       "weight": 1,
-       "title": "Wells Fargo maintains Targa Resources at Overweight, raises price target to $337 from $330",
-       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNGxDdmhkWTJlV3g5WVRpU19BamR2cU5jZEs4SUF1Q3l1TnhPN2c3b21UZGV6N0hLSDQxZnRsNkZNTHVOOEFFaU93aWVCNDJ2Rm9ST1o5TkdkMFg5cGhneHg1U1REYVBYLXhxSWNDUXBzLUhVdFRRN1dyT1RMVnlYeXBRSWtJdl9Xck51YlVYRTY3LUZ4QkQzYVN3WEk4cFBtMWpEVVVKaFZqNVhTTndqcVFHcGtpTm9rMmV1QW40bDA3THlzWEtMbnNCYllPZTRzSjhvakM2ZzZfOE1HSU01VFdRRQ?oc=5",
-       "publisher": "TradingView",
-       "date": "2026-12-02"
+       "kind": "Downgrade",
+       "weight": -1,
+       "title": "Targa Resources Corp. stock underperforms Thursday when compared to competitors",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPck1FX3lKeWszOWQ2aGpJNE5aNTJKRWEtMEhhM3dTQ1pWZmxpR0hiT21KaHVfd3Z4a3pxZWRkUUFwLXM4ak1DLW05TFprT2k4bnJxU2JocWZBb0V1RkM2YmhKbE91U1ZsN2RNejNJMllXUVRYNFpCUnVhSDhwdDRBSkVpYXN6dWpJaWtpcG5ibzZNSmpza1Jwb3BpZWhXZkN6Tno4ZnNxdzNnZEtZMTdUUk82R0huUFJfZWJCV2NqOG5DeXJqS2xldFVMbTBzdEw1bndaMA?oc=5",
+       "publisher": "MarketWatch",
+       "date": "2026-12-10"
       }
      ],
-     "headlines": 27,
+     "headlines": 23,
      "filings": 0
     },
     "insider": {
@@ -3271,7 +3184,7 @@
     "scout": {
      "score": 0,
      "catalysts": [],
-     "headlines": 20,
+     "headlines": 21,
      "filings": 0
     },
     "insider": {
@@ -3418,7 +3331,7 @@
        "date": null
       }
      ],
-     "headlines": 19,
+     "headlines": 17,
      "filings": 0
     },
     "insider": {
@@ -3440,8 +3353,8 @@
    "sector": "Consumer Cyclical",
    "industry": "Furnishings, Fixtures & Appliances",
    "price": 246.83,
-   "move_pct": -1.59,
-   "move_label": "day + after-hours",
+   "move_pct": -0.84,
+   "move_label": "today",
    "rel_volume": 0.85,
    "market_cap": 34781188096.0,
    "score": 68,
@@ -3821,17 +3734,17 @@
       {
        "kind": "Upgrade",
        "weight": 1,
-       "title": "Wells Fargo maintains BridgeBio Pharma at Overweight, raises price target to $123 from $116",
-       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTklMNmQtaFFjblRlMEd5Mnl3UUU4TEVydVVBVkVmTm1Wd2s5bGFpOTBwdks5VFVxLTJiWE9PQzVQZkhFcWczaVpKX0hVQ0s1eC1jbnBXN3drenB2aTRfVWZVV2RreXh4cG1GMm5jYVpDUWNZd0lRVzU4LXdDQkxBZGdZQ05MdGxJWVQxbGlNVm90SUdueHB1MkJPbFFJZlpnNWR2aGJHQlNwS1JuUVlERjZtTE9HZ0JhTDJGYkJxWWtWSWFTS2NMQm14d2haSTBEUkowV29tWkhBZUJVTUR1eUdRZkE?oc=5",
-       "publisher": "TradingView",
+       "title": "Wells Fargo Maintains BridgeBio Pharma(BBIO.US) With Buy Rating, Raises Target Price to $123",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeWtMZlpwTk1xal9BNVhjUkRYZl9nSVB1XzR2WS1pUXlCWTdpazh5NXh6d0d2enZqZGk0RjR4MldBMGtvTzVFazQ1TEZTdDNxelVaT3lKRzM5aHk4dDhYb0ZJMG5TZGhKZkZQLW9Pa21IaFRFT2NzdDlvOHdVeE9UZVhnek9qYVNYM1VBazFpVjE2bDA3OWN6YXR0QXpjRDFPdGZRTVNkc1hYRWJWeUhJZHR3?oc=5",
+       "publisher": "Moomoo",
        "date": "2026-12-04"
       },
       {
        "kind": "Upgrade",
        "weight": 1,
-       "title": "Wells Fargo Maintains BridgeBio Pharma(BBIO.US) With Buy Rating, Raises Target Price to $123",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeWtMZlpwTk1xal9BNVhjUkRYZl9nSVB1XzR2WS1pUXlCWTdpazh5NXh6d0d2enZqZGk0RjR4MldBMGtvTzVFazQ1TEZTdDNxelVaT3lKRzM5aHk4dDhYb0ZJMG5TZGhKZkZQLW9Pa21IaFRFT2NzdDlvOHdVeE9UZVhnek9qYVNYM1VBazFpVjE2bDA3OWN6YXR0QXpjRDFPdGZRTVNkc1hYRWJWeUhJZHR3?oc=5",
-       "publisher": "Moomoo",
+       "title": "Wells Fargo maintains BridgeBio Pharma at Overweight, raises price target to $123 from $116",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTklMNmQtaFFjblRlMEd5Mnl3UUU4TEVydVVBVkVmTm1Wd2s5bGFpOTBwdks5VFVxLTJiWE9PQzVQZkhFcWczaVpKX0hVQ0s1eC1jbnBXN3drenB2aTRfVWZVV2RreXh4cG1GMm5jYVpDUWNZd0lRVzU4LXdDQkxBZGdZQ05MdGxJWVQxbGlNVm90SUdueHB1MkJPbFFJZlpnNWR2aGJHQlNwS1JuUVlERjZtTE9HZ0JhTDJGYkJxWWtWSWFTS2NMQm14d2haSTBEUkowV29tWkhBZUJVTUR1eUdRZkE?oc=5",
+       "publisher": "TradingView",
        "date": "2026-12-04"
       },
       {
@@ -3843,7 +3756,7 @@
        "date": "2026-12-08"
       }
      ],
-     "headlines": 18,
+     "headlines": 16,
      "filings": 0
     },
     "insider": {
@@ -3865,8 +3778,8 @@
    "sector": "Healthcare",
    "industry": "Biotechnology",
    "price": 1035.6,
-   "move_pct": -1.56,
-   "move_label": "today",
+   "move_pct": -0.54,
+   "move_label": "pre-market",
    "rel_volume": 0.87,
    "market_cap": 107130593280.0,
    "score": 65,
@@ -3962,10 +3875,10 @@
       {
        "kind": "Upgrade",
        "weight": 1,
-       "title": "Regeneron Pharmaceuticals Inc. stock outperforms competitors on strong trading day",
-       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUVRVNm45XzgxNjE2R0JZTTRCYnBrSGFwWFowX2paTTdZeWhxTENZRmdkOVp2MDJnQ29IUXVMRHJFTl9aOVMtVHpXRWZlaUh5MFNfWmowMlZrd0tIQ0pPYW9mY0ZQcXVMcXIyVTMtNnBueHZGQ1NROHc3ci1BZlpuYktBeVQ0dUdvYTdiNE1admdtSHNuQXBxbUJSRkZfNFV5eWZYZ01vTXZuNmdCQzExRU1RbHEzWGl2RFBxdjlZQkt1eXVXTkJva0xzMGFwd3VCNEJyenRfZ0s?oc=5",
+       "title": "Regeneron Pharmaceuticals Inc. stock outperforms competitors despite losses on the day",
+       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObDhzcXk4SXpBX2RzX1FycHRCRXVqMlJkNThrWTJKaGdHMTVnbXBDMFZnS0hJazBrQ1ctV3daOTRueWtjaUxFeGoySWxqMHlIb1BsYmJMX0dyN1JQc2N2Ui1oak9fTTVrTW9aV20wb2hCMlpHb3daM1ZnNk92N0xZU1hmbzRRYi0wckxhTW1KbnlrVU5lQUg0MVo1dV91dElSQzBDdjFUUGlKUl9ZeXpwLThmcDE3Zkh4UW9pSmphTGEtRmtYLVRMX1lTZ3hRekw4YWpCS0R5NTFCSVFHdlBURXVjaC1rNnpuSzJiR0dqMDl1NGNyc2c?oc=5",
        "publisher": "MarketWatch",
-       "date": "2026-12-08"
+       "date": "2026-12-10"
       },
       {
        "kind": "Upgrade",
@@ -4006,8 +3919,8 @@
    "sector": "Communication Services",
    "industry": "Entertainment",
    "price": 132.41,
-   "move_pct": -0.57,
-   "move_label": "today",
+   "move_pct": -0.32,
+   "move_label": "pre-market",
    "rel_volume": 1.29,
    "market_cap": 226160214016.0,
    "score": 65,
@@ -4155,8 +4068,8 @@
    "sector": "Healthcare",
    "industry": "Drug Manufacturers - General",
    "price": 293.04,
-   "move_pct": 0.51,
-   "move_label": "today",
+   "move_pct": 0.7,
+   "move_label": "pre-market",
    "rel_volume": 1.26,
    "market_cap": 517982289920.0,
    "score": 65,
@@ -4264,20 +4177,20 @@
        "date": "2026-12-07"
       },
       {
-       "kind": "FDA / approval",
-       "weight": 2,
-       "title": "Pharmalittle: We're reading about mixed results for an AbbVie drug, Capricor challenging the FDA, and more",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMVhYVDdWSFhtVjJycXZXNFBNMFRSZ1M0cDVGXy1RRmprNGVwWDdyM2pSY2FzUlRCM0txTkRBNkk2U3pZcEViWFg1NERVQzMtQWlCTFhQYVQ3SjNTaE9NbXc0SWtNVkIzWEFwSWJ2RjN2Q1BtOWdvRWozSEdadzdPYVI5X3VYaTc4YVA5YXVRQUtpb0lKOFlnRjVSQjF5QVB4Z0dFZVln?oc=5",
-       "publisher": "STAT",
-       "date": "2026-12-02"
-      },
-      {
        "kind": "Takeover",
        "weight": 2,
        "title": "VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie",
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNDM3ZnJtR29rTGFWOTJKSHJ4VnRWWFBiU2Q2SkVrWXpFRDBPcVBJN0lEX1BCUGtPMGxiblNMVndWQzFYbjJralR5RHdKSGtRZEpMc2hhLUJNSExOdnJFQ3RLVG1VZXZrUU1GRTB0aFRwX0xQS2d1X0psTTVBNDJnZFEzTXFCLWZNajFYWERQY1g?oc=5",
        "publisher": "Yahoo Finance",
        "date": "2026-12-10"
+      },
+      {
+       "kind": "FDA / approval",
+       "weight": 2,
+       "title": "Pharmalittle: We're reading about mixed results for an AbbVie drug, Capricor challenging the FDA, and more",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMVhYVDdWSFhtVjJycXZXNFBNMFRSZ1M0cDVGXy1RRmprNGVwWDdyM2pSY2FzUlRCM0txTkRBNkk2U3pZcEViWFg1NERVQzMtQWlCTFhQYVQ3SjNTaE9NbXc0SWtNVkIzWEFwSWJ2RjN2Q1BtOWdvRWozSEdadzdPYVI5X3VYaTc4YVA5YXVRQUtpb0lKOFlnRjVSQjF5QVB4Z0dFZVln?oc=5",
+       "publisher": "STAT",
+       "date": "2026-12-02"
       }
      ],
      "headlines": 27,
@@ -4302,8 +4215,8 @@
    "sector": "Energy",
    "industry": "Oil & Gas Midstream",
    "price": 320.84,
-   "move_pct": -0.79,
-   "move_label": "today",
+   "move_pct": -2.14,
+   "move_label": "pre-market",
    "rel_volume": 0.93,
    "market_cap": 65516785664.0,
    "score": 64,
@@ -4417,6 +4330,14 @@
        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPejBBbHZiQkJ6cU9vRzhLTGIteE9lNFlkRWd0b2dKaXR3eldzM3FncXFUZDNTWUVhbEYwQ3NUdjdDN2pNY2V5V29WTEJ0eDA1UHJGYThiOFBfSVJHRlphWU92eEZuZzUyT0daZW5jNldyTWJUX0dDZWR1TzJqeXZXbzlfUHUxNTFzZkdDTWdUNA?oc=5",
        "publisher": "Yahoo",
        "date": "2026-12-03"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Bernstein maintains Cheniere Energy at Outperform, raises price target to $337 from $312",
+       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSlh0R1FyZXFHUG54RmVvd3BDTTd6VWJvM2xTTmp5MlFwM2hna092UnFHeFBuTVczbVl4bWtndGhkdUNmQ3M2LXZTOFgzR0R3OGJDbTkwakdmMUx2OWlnOHo3cW9pc0EtMGI5SXF2MFpfMENiZlQ2U1RXSXJzWXUxSTVkRVRhSTVKY0szY3NfdkVWMF9ueUU4eTVnOVUtX0tGY2VxUE01a3ZyQkg0YzdWVFdyTGFxOFBoMm1hLWEtb3dSanExTVl0SmtxQ1dKTzJyVTBWRWMzc1VMYnNRNzdWag?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-11"
       }
      ],
      "headlines": 27,
@@ -4620,7 +4541,7 @@
     "label": "Insider Watch",
     "job": "Flags executives buying their own company's stock",
     "ok": true,
-    "seconds": 25.2,
+    "seconds": 47.1,
     "error": null,
     "covered": 31
    },
@@ -4652,7 +4573,7 @@
   "problems": [],
   "weather": {
    "mood": "stormy",
-   "vix": 26.2,
+   "vix": 26.0,
    "max_new_buys": 1,
    "max_per_sector": 2,
    "notes": [
@@ -4704,11 +4625,11 @@
   "plan": {
    "buy_list": [
     {
-     "symbol": "VKTX",
-     "name": "Viking Therapeutics, Inc.",
-     "score": 86,
+     "symbol": "ARGX",
+     "name": "argenx SE",
+     "score": 85,
      "sector": "Healthcare",
-     "from_list": "short-term"
+     "from_list": "steady"
     }
    ],
    "skipped_for_diversity": [],
@@ -4720,14 +4641,6 @@
      "verdict": "Strong",
      "leia_score": 72,
      "from_list": "steady"
-    },
-    {
-     "symbol": "VKTX",
-     "name": "Viking Therapeutics, Inc.",
-     "team_score": 86,
-     "verdict": "Strong",
-     "leia_score": 76,
-     "from_list": "short-term"
     },
     {
      "symbol": "ARGX",
@@ -4786,11 +4699,19 @@
      "from_list": "steady"
     },
     {
-     "symbol": "VNDA",
-     "name": "Vanda Pharmaceuticals Inc.",
+     "symbol": "BBIO",
+     "name": "BridgeBio Pharma, Inc.",
      "team_score": 77,
      "verdict": "Strong",
-     "leia_score": 62,
+     "leia_score": 66,
+     "from_list": "steady"
+    },
+    {
+     "symbol": "MATW",
+     "name": "Matthews International Corporat",
+     "team_score": 74,
+     "verdict": "Strong",
+     "leia_score": 58,
      "from_list": "short-term"
     }
    ]
@@ -4799,21 +4720,21 @@
    "6 of 6 agents reported in. Data is fresh.",
    "SEC feed: on. Scout reads 8-K company filings and Insider Watch reads Form 4 trades directly from the SEC.",
    "Risk Manager: market is stormy, so the Trader may make up to 1 new buys today.",
-   "Chartist: 21 picks look healthy on the chart, 2 look shaky.",
-   "Scout: possible catalysts at VKTX (takeover), VNDA (takeover), GLUE (trial results), MATW (sec filing), LAES (takeover).",
-   "Scout red flags: MBX (trouble), BIOA (trouble), LCID (trouble), INN (trouble).",
-   "Insider Watch: executives bought stock at VNDA, UPBD.",
+   "Chartist: 22 picks look healthy on the chart, 3 look shaky.",
+   "Scout: possible catalysts at GLUE (trial results), MATW (sec filing), VNDA (takeover), VKTX (takeover), NAVN (guidance raised).",
+   "Scout red flags: MBX (trouble), BIOA (trouble), TRGP (downgrade), ABBV (trouble).",
+   "Insider Watch: executives bought stock at VNDA, UPBD, LYCA.",
    "Trader: the team's top pick is TRGP (team score 88).",
    "Coach: still gathering results before judging anyone."
   ]
  },
  "team_buys": [
   {
-   "symbol": "VKTX",
-   "name": "Viking Therapeutics, Inc.",
-   "score": 86,
+   "symbol": "ARGX",
+   "name": "argenx SE",
+   "score": 85,
    "sector": "Healthcare",
-   "from_list": "short-term"
+   "from_list": "steady"
   }
  ],
  "earnings": [],

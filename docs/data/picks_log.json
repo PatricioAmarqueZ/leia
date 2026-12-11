@@ -4831,5 +4831,44 @@
    "insider": 0
   },
   "team_score": 80
+ },
+ {
+  "date": "2026-12-11",
+  "list": "catalysts",
+  "symbol": "MICC",
+  "entry": 19.66,
+  "score": 35,
+  "team": {
+   "chart": 1,
+   "scout": 2,
+   "insider": 0
+  },
+  "team_score": 51
+ },
+ {
+  "date": "2026-12-11",
+  "list": "catalysts",
+  "symbol": "LYCA",
+  "entry": 40.81,
+  "score": 35,
+  "team": {
+   "chart": -1,
+   "scout": 2,
+   "insider": 2
+  },
+  "team_score": 49
+ },
+ {
+  "date": "2026-12-11",
+  "list": "catalysts",
+  "symbol": "PRCH",
+  "entry": 23.47,
+  "score": 35,
+  "team": {
+   "chart": 1,
+   "scout": 0,
+   "insider": -1
+  },
+  "team_score": 36
  }
 ]
