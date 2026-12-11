@@ -4,7 +4,7 @@ from __future__ import annotations
 import time
 from concurrent.futures import ThreadPoolExecutor
 
-from . import chartist, coach, insider, risk, scout, trader
+from . import chartist, coach, insider, risk, scout, sec, trader
 
 ROSTER = {
     "scout": ("Scout", "Scans the news for upcoming launches, FDA decisions, deals and red flags"),
@@ -42,7 +42,7 @@ def run(catalysts, core, hist, graded_rows, held, session):
     def _scout():
         with ThreadPoolExecutor(max_workers=4) as ex:
             return dict(zip(uniq, ex.map(lambda p: scout.scan(p["symbol"], p["name"], p.get("news")), uniq.values())))
-    news = _timed(status, "scout", _scout, lambda r: sum(1 for v in r.values() if v and v["headlines"]))
+    news = _timed(status, "scout", _scout, lambda r: sum(1 for v in r.values() if v and (v["headlines"] or v.get("filings"))))
 
     def _insider():
         with ThreadPoolExecutor(max_workers=4) as ex:
@@ -82,6 +82,8 @@ def run(catalysts, core, hist, graded_rows, held, session):
     lines = []
     ok_n = sum(a["ok"] for a in agents)
     lines.append(f"{ok_n} of {len(agents)} agents reported in." + (" Problems: " + "; ".join(problems) + "." if problems else " Data is fresh."))
+    lines.append("SEC feed: on. Scout reads 8-K company filings and Insider Watch reads Form 4 trades directly from the SEC."
+                 if sec.enabled() else "SEC feed: off, so Scout and Insider Watch are using Yahoo's copy of the filings.")
     lines.append(f"Risk Manager: market is {wx['mood']}, so the Trader may make up to {wx['max_new_buys']} new buys today.")
     lines.append(f"Chartist: {bullish} picks look healthy on the chart, {bearish} look shaky.")
     if cats:

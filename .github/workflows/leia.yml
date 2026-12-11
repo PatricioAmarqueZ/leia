@@ -28,6 +28,7 @@ jobs:
       - run: python -m leia.run
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
           LEIA_DASHBOARD_URL: ${{ vars.LEIA_DASHBOARD_URL }}
           LEIA_FORCE_PUSH: ${{ inputs.force_push && '1' || '0' }}
       - name: Save scan

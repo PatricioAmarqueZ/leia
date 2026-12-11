@@ -9,6 +9,8 @@ from datetime import datetime, timedelta, timezone
 
 import requests
 
+from . import sec
+
 UA = {"User-Agent": "Mozilla/5.0 (Leia personal stock scanner)"}
 # (label, pattern, weight). Positive weights are potential upside catalysts, negative ones are red flags.
 KINDS = [
@@ -72,8 +74,10 @@ def scan(symbol, name, yahoo_news=None):
                     found.append({"kind": label, "weight": w, "title": re.sub(r" - [^-]+$", "", t), "url": it.get("url"),
                                   "publisher": it.get("publisher"), "date": it["when"].date().isoformat() if it["when"] else None})
                 break
+    filings = sec.events(symbol) or []
+    found = filings + found
     if not found:
-        return {"score": 0, "catalysts": [], "headlines": len(items)}
+        return {"score": 0, "catalysts": [], "headlines": len(items), "filings": 0}
     found.sort(key=lambda f: abs(f["weight"]), reverse=True)
     score = max(-2, min(2, sum(f["weight"] for f in found[:4])))
-    return {"score": score, "catalysts": found[:4], "headlines": len(items)}
+    return {"score": score, "catalysts": found[:4], "headlines": len(items), "filings": len(filings)}
