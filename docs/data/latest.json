@@ -1,10 +1,10 @@
 {
  "assistant": "Leia",
- "generated_at": "2026-12-10T23:29:39.901621-05:00",
- "date": "2026-12-10",
- "market_state": "POSTPOST",
+ "generated_at": "2026-12-11T01:16:31.516268-05:00",
+ "date": "2026-12-11",
+ "market_state": "PREPRE",
  "universe_size": 2768,
- "greeting": "Good evening. Leia here. Markets are closed, so this is your look ahead.",
+ "greeting": "Good morning. Leia here. Markets are closed, so this is your look ahead.",
  "summary": "I've been through 2,768 stocks. 20 short-term setups made the cut, led by VKTX with a score of 76. For steadier holds, U tops the list.",
  "market": {
   "S&P 500": {
@@ -105,8 +105,70 @@
      "publisher": "Motley Fool"
     }
    ],
-   "streak": 1,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=VKTX"
+   "streak": 2,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=VKTX",
+   "team": {
+    "chart": {
+     "view": "neutral",
+     "score": 0,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages",
+      "Stretched 31% above its 20-day average"
+     ],
+     "rsi": 72.2,
+     "support": 24.77,
+     "resistance": 41.65,
+     "room_to_resistance_pct": 3.1
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Viking Therapeutics: Don't Chase Buyout Rumors (NASDAQ:VKTX)",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMFlLNnFjeVMyOEcyc2tGTXJ0VHlZTTVLMTVJcURDbUJvOXo0UW1WUjVOREN5c3NHd3BOUTRxUnRVUXNuVFVJRnMwaTJnc2RWcm5DQ0h4RmFCUDN3S1dnRDE5QWhCWHcybEFBb2ZjTFBpQ1FzSjhMd2NDcmJrbDlwdlZwM3dkZUMyQVQ5MUtn?oc=5",
+       "publisher": "Seeking Alpha",
+       "date": "2026-12-10"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQenZrdWF4NzEwUXdramxoUVZ6WHdoeldwME9BRWpxalBicDM5VjhVSUhoMndnYk0xNVVtZmk0N1g1VWltQVhrTDhfRkZyNGEtblhxSjQ3ZzdkblkwbFpvd3pPdHNudlpaeEFnQjYyb0VJV3E3d0x0N0tvd1FEbjU3WWdDTXhhQWZI?oc=5",
+       "publisher": "Nasdaq",
+       "date": "2026-12-10"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Viking Therapeutics Shares Jump 13% as AbbVie Jet Sightings Fuel Takeover Chatter",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WQ2xBRU01a1piZDk2MTZiMk05UGZucWlqWGdydDc5OGVrNjZPLXBRMG1GRzZRMERHNGswam1HbmdnLW9IYW5hWm9nYkxGTGtIR1QwUmpqRE5YQTJnUkRsV0dibG96a1VZMXJZRXZoMmlLbkp0aGc?oc=5",
+       "publisher": "BigGo Finance",
+       "date": "2026-12-10"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Viking Therapeutics gains amid AbbVie takeover speculation",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc3M5MjZmUUN4c2JHZkN2QngzLUY0U2xfNEpTeEJtbFlad1JNTV9TZ1B0MjF5ZXREQmVWdkRJS09wYVNsZ3k5X1RSX2FLS0w4X1F1VVplc3diQ2lFV0RrOGpobWc3WEsxckJVVWNsQnVXM2JnMDIyZTlHazlReVJ4UkJtYml6b0NhQWotRXVfMDVkbjFtWEc4Rk5SOW0?oc=5",
+       "publisher": "Seeking Alpha",
+       "date": "2026-12-09"
+      }
+     ],
+     "headlines": 27
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 0,
+     "sell_value": 0,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 86,
+   "team_verdict": "Strong"
   },
   {
    "symbol": "VNDA",
@@ -193,8 +255,70 @@
      "publisher": "Stocktwits"
     }
    ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=VNDA"
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=VNDA",
+   "team": {
+    "chart": {
+     "view": "neutral",
+     "score": 0,
+     "notes": [
+      "Breaking out above its 3-month high of $5.21",
+      "Stretched 38% above its 20-day average"
+     ],
+     "rsi": 73.6,
+     "support": 3.45,
+     "resistance": null,
+     "room_to_resistance_pct": null
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Vanda Rebuffs Bausch Health\u2019s $454 Million Buyout Bid, Adopts Rights Plan",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHRXQ1N5SzFHQ0ZXVDdyenZEamFLbmR6Y1dBajJvT2VDSGZmeGNfS1pXU3lmcHN2UmMydGtkV1A5c2stQXFHNVVSVVJLSmZxME5KZDBrU01nRFh1QXo1bmxtNGZEOTBrTkc2OGhjZ3RpMThaYldaWmV2bDlTT3p5V2J0M2xDN19yMTZVZnhUVU1Fbng2RHB3Um9tbS1XalJXMFV3?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-10"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Roundup: Bristol Myers Squibb Acquires Halia Therapeutics, Bausch Health Submits Bid to Acquire Vanda Pharmaceuticals",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2xSVWhXOURsX1JYeUE5Smk4OEVxMHdPbkZNdE9KQ1V1a2kzME00UDlqMy1jY2NnQ0ZHTTJQX1luOTNjMTJQY3UzM0NoODdhZXE2UFp5YmcteVlJMnpyNGJtdFduSXFLOUlMZHRhZUxzc2xYR3FTbXFpOUNKNEhsMVUyanp0TDNwLTZoZGY2MVNjVFRrYldyQUc4Q2lmazlSWXE2ZDQ3TkRMY0dEMjd2bUE0NDRDWFlfYlIwMWxqT0FvdW1kVGd3?oc=5",
+       "publisher": "PharmExec.com",
+       "date": "2026-12-10"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Vanda Pharmaceuticals Rejects Unsolicited Acquisition Proposal from Bausch Health",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOWxRd0pUanNXWkRqVElzQUl4ZXRmT1o4VzJTUGgyUURxamprNk40THhvaFppV2phbTRZbmFBZjRsSTJPenpsalQwbVFTQ2JfOVRSWnlpUGQxd2lfdU10ZEk4TGxzWXRFNXg5SlJ6NHl1S0t4eTQ0cFB2MXRvdjFaN2h0cG9NNjNMX0ZjVnZyaDEtTmMyOFotQWstRUhYbjBsZG5PdWRodHo3bXl6aW5xbC11Zk9XYWFmdFp0eGx5S0I4LUJyNlJGOHdkdExGLS1MRmlz?oc=5",
+       "publisher": "PR Newswire",
+       "date": "2026-12-10"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Vanda Pharmaceuticals Shares Surge 31% Following $7-Per-Share Hostile Takeover Bid From Bausch Health",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTUpzcnVOZlFFaU53R1NwU3RCN2p1VmtBems4OTRDZ0ZPWkkwNWhsWnowSVNvd3RkTjRkYUlua20xQkh2LUt1c19KbXVHdTBxZHRvWTUzdnp4WHNLTUZQaWc5MFFndVRKRXRfMVdRXzBwWE0yZDRrQThHNnV2NUFwbC1DZFBsdVRLeVIwTHRzNUVsVzZTSmp6VnN2WVdVQ08yOThRaEc5ZGExS3FHWjVLNTJycDRNbklQU1F6dnFNbGwtRk9NZGo4eVhBTW40azhZbUxhaQ?oc=5",
+       "publisher": "citybiz",
+       "date": "2026-12-10"
+      }
+     ],
+     "headlines": 27
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 0,
+     "sell_value": 0,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 72,
+   "team_verdict": "Strong"
   },
   {
    "symbol": "GLUE",
@@ -281,8 +405,61 @@
      "publisher": "Trefis"
     }
    ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=GLUE"
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=GLUE",
+   "team": {
+    "chart": {
+     "view": "bearish",
+     "score": -1,
+     "notes": [
+      "Stretched 15% above its 20-day average"
+     ],
+     "rsi": 59.3,
+     "support": 8.64,
+     "resistance": 12.65,
+     "room_to_resistance_pct": 13.9
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Trial results",
+       "weight": 1,
+       "title": "Monte Rosa Therapeutics Announces First Patients Enrolled In Gemini-1, A Phase 2 Study Of Mrt-8102 In Patients With Gout",
+       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNby1nT3d6dTVQVTN3Qjh5dUZlSDNkay1vc3Q5anhZNG9oY0NvMzduZjJURl94NER0MDF3TXdIaENhV082U0M2VjhmeUpoWmJFZ0FWQW9DWVJJMkhMZUsxTWpmYlZRUERoTXBvMkh4dGxlYmY4dDMzZ2VBTXladU4zNE9hS3MwVmotN1NLdjczY2Y5U0NlZ3RweG9MU2R0SVBVcU94T3UxbmlHV2c3TGx0N1NodHRpMmJ5R0ZwcFJJVEI3enUtVUZ6OVI2dnFaMl9tb2puM0R5OWJvVFdaS19abHhEa0t5MWo3c3pMVHE3UlIway1jSTVqV3FLZmFJeF81bkpvRlI4THpnRmE2bi1OMENvWU8yWV9W?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-07"
+      },
+      {
+       "kind": "Trial results",
+       "weight": 1,
+       "title": "Monte Rosa Therapeutics Announces First Patients Dosed in GEMINI-1 Phase 2 Study of MRT-8102 in Gout",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS3RvZFNrOVJqSkljbkpweENqUndqRUtOODRJRnQ4ZjZGNWRnenlsc0ZUU3NObjNCMk85dkRIQy0yVGd5T05jendPc3NuamxMTTZlS0FXSUdNTUpfY2RmVG1icC1OWS1xcDR2TVVGMldaaEZWYUlFNXkwUWU5OHdRRDZPbkZYWEI5MFY2UUpQU190ZUg1UDFGTTFxR0ZiNm1xeXZoY21aSXp0b1JqUnNGN2l2SjZiT0p2Z3NQRXVWaXd0SkcwdE9GaFM5X2NtUQ?oc=5",
+       "publisher": "Quiver Quantitative",
+       "date": "2026-12-07"
+      },
+      {
+       "kind": "Trial results",
+       "weight": 1,
+       "title": "Monte Rosa Therapeutics begins patient enrollment in Phase 2 gout study",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEN6bldaYmRZWi0wU2NhZUgzajFuZFlESlBaQjRiV0NqZXQydVpNN0xTWGExWnRxZ2NobDBOQ0kwR05CYy1JTnVDaFNuSlZNMHg2WHJBNGt4SG4wTkRrMndHYl9NVGdFV0ZzcGJzdDhsLVBYNU9UWmRqaWx5eDZqVg?oc=5",
+       "publisher": "Traders Union",
+       "date": "2026-12-07"
+      }
+     ],
+     "headlines": 21
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 0,
+     "sell_value": 0,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 63,
+   "team_verdict": "Worth a look"
   },
   {
    "symbol": "MATW",
@@ -369,8 +546,45 @@
      "publisher": "Stocktwits"
     }
    ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=MATW"
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=MATW",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Breaking out above its 3-month high of $20.22"
+     ],
+     "rsi": 60.7,
+     "support": 16.46,
+     "resistance": null,
+     "room_to_resistance_pct": null
+    },
+    "scout": {
+     "score": 1,
+     "catalysts": [
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "MATW: Matthews International Corporation filed SEC Form 8-K: Entry into a Material Definitive Agreement",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ2FWcWdpRldtSG1yVHZ0U18weE96UUdHWFRweVEySkl5MExqLXRVb2RCOTkxM3pydVpPdkZqT3Y3UlEyNUtIMHFHUmFWVkZDTUVZcDRDWDB5cGYzOUtkNkNYcXl3blJoS3ctMW9YYlVxWXlIOHFYaEtncGdZcXBvWEEyZ0dZNDJNQjRnNTNRWk1ReGF5cThlREVtYlIwQ3pYZnFRR1B3SEQ1b1U1Y2c?oc=5",
+       "publisher": "Quantisnow",
+       "date": "2026-12-10"
+      }
+     ],
+     "headlines": 9
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 1,
+     "sell_value": 266892,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 69,
+   "team_verdict": "Worth a look"
   },
   {
    "symbol": "MBX",
@@ -455,8 +669,71 @@
      "publisher": "Zacks"
     }
    ],
-   "streak": 1,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=MBX"
+   "streak": 2,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=MBX",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages",
+      "Breaking out above its 3-month high of $80.38",
+      "Stretched 41% above its 20-day average"
+     ],
+     "rsi": 70.6,
+     "support": 48.99,
+     "resistance": null,
+     "room_to_resistance_pct": null
+    },
+    "scout": {
+     "score": -2,
+     "catalysts": [
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "MBX Biosciences shares surge 64% on once-monthly obesity data, then it files for $400 million offering",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORF9qYW1raFBITjVTWWxOeXhGM2FWc25jS1BEaXlvZ05FQ2hFclhvVTVMTWFiTzMweVlPdmRCWTQ2ZmY5eTJLV05PdlZpbVNTbXRVM2stWThrVmZicDNPY2JnLW51c09BdHJ3cW44LWZwSmNIVE9ZTlhUVVh4MGZBaGNLdDZRSzEzWlg4ZTBtTHlJTUo1VlVxRGhVc1BITGRmbDR4T2p5RUFnZmJEQ2I5UXhyUmVwZkZKa3liVEx2UDBOQXFvWWxKaFFvYWt1aEJTZldQNGlhRXU0ZW8?oc=5",
+       "publisher": "The Pharma Letter",
+       "date": "2026-12-10"
+      },
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "MBX Biosciences Prices $400 Million Public Offering To Support Clinical Development Programs",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX28tM0tPdU96SmxETFd6cDM0bEdnbUpJMzdNbTVXZzhTUVBGbUlLNDgxUFpYVkxoMjB3TmwwZ1JNT3RzVzFkNk9heG5IR2pXZm9rTDBlTlNfZUpJeTdVUTlJVHdNQ2FtOTQ1bGZ2TU9LQUprUm4yYVF6SnZsaVFuMkFwR0J2ZGFiYmhUYjRXTDd4X3pKSTA2X3pMODluVFh0N3d2Wkh0OTZ5Y252akVvQlltWHR3azFMcDlLUw?oc=5",
+       "publisher": "Nasdaq",
+       "date": "2026-12-11"
+      },
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "MBX Biosciences, Inc. (MBX) Proposes $400M Stock Offering",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2Y1c2tsQ1BKQXNWYkRYYTU3Z255b01ITzFqRGhPMFR2N1RNVnpmN1ZJVi1zc29pdVQ1ZDRaQmM2Q05PYlMtTkxBUkkzbVZITHRCSHFuWFJQUklIR0FRZm05QjU1a3FTeGVOV1VHZG90VE5mR0YtLWlQS1VWOEhLQ1B5YUc1NkljRUhZaU5QdEVoT3U5dDFUWWxOWnppSHpiVnE4Vlh5QmVyWVBFMHRCWlNpQ1I?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-09"
+      },
+      {
+       "kind": "Trial results",
+       "weight": 1,
+       "title": "Why Shares in MBX Biosciences Surged More Than 60% on Weight-Loss Drug Trial Results",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQb0p1cWlfNF9oTHVHeTRnYkhUUzI1alRDQ2gyVXUwQkRzS3FFeWI0VVh0a0pnMEtfdWtxZ0IxX0d4dWRlTE1reExRRF9xVkl4eUh6Y3gzWUdpTjlYYk5LdEp0bDYwQ1VPcExxZHdhRjFvelhMS3ROR3pKT3NMYVFVWUNNX3QzaXdvSkF6V1NWa25jRVhMU0ZZZENTUzMyTnYyVzZWNmdrWQ?oc=5",
+       "publisher": "Nasdaq",
+       "date": "2026-12-09"
+      }
+     ],
+     "headlines": 27
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 2,
+     "sell_value": 288361,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 53,
+   "team_verdict": "Skip"
   },
   {
    "symbol": "BIOA",
@@ -543,8 +820,45 @@
      "publisher": "Zacks"
     }
    ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=BIOA"
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=BIOA",
+   "team": {
+    "chart": {
+     "view": "bearish",
+     "score": -1,
+     "notes": [
+      "Stretched 27% above its 20-day average"
+     ],
+     "rsi": 63.4,
+     "support": 4.26,
+     "resistance": 8.46,
+     "room_to_resistance_pct": 25.0
+    },
+    "scout": {
+     "score": -2,
+     "catalysts": [
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "BioAge Labs, Inc. (BIOA) Reports Q3 Loss, Misses Revenue Estimates",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/bioage-labs-inc-bioa-reports-214506779.html",
+       "publisher": "Zacks",
+       "date": null
+      }
+     ],
+     "headlines": 11
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 0,
+     "sell_value": 0,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 37,
+   "team_verdict": "Skip"
   },
   {
    "symbol": "GTN",
@@ -630,8 +944,38 @@
      "publisher": "Zacks"
     }
    ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=GTN"
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=GTN",
+   "team": {
+    "chart": {
+     "view": "neutral",
+     "score": 0,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages",
+      "Breaking out above its 3-month high of $6.99",
+      "Overbought (RSI 78): up a lot, fast; pullbacks are common from here"
+     ],
+     "rsi": 78.3,
+     "support": 5.46,
+     "resistance": null,
+     "room_to_resistance_pct": null
+    },
+    "scout": {
+     "score": 0,
+     "catalysts": [],
+     "headlines": 27
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 1,
+     "sell_value": 136320,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 46,
+   "team_verdict": "Weak"
   },
   {
    "symbol": "LAES",
@@ -697,18 +1041,80 @@
    ],
    "news": [
     {
+     "title": "LAES Stock Heads For Best Week Since December 2024: SEALSQ Sees Up To 93% Revenue Growth In 2027 As Post-Quantum Security Demand Builds",
+     "url": "https://stocktwits.com/news-articles/markets/equity/laes-stock-sealsq-outlook-post-quantum-cryptography-demand/cN5FzWiR9Uq",
+     "publisher": "Stocktwits"
+    },
+    {
      "title": "Cybersecurity Stock Craze Goes Global. Some Names to Watch.",
      "url": "https://www.barrons.com/articles/cybersecurity-stocks-us-europe-asia-67f46040?siteid=yhoof2&yptr=yahoo",
      "publisher": "Barrons.com"
-    },
-    {
-     "title": "SEALSQ Soars 19% on Long-Term Texas Instruments Deal as TI Plans to \u201cOffer Discrete Security Products\u201d",
-     "url": "https://www.tikr.com/blog/sealsq-soars-19-on-long-term-texas-instruments-deal-as-ti-plans-to-offer-discrete-security-products?ref=yahoofinance&tlnk=yf-261210-q8vgvg62",
-     "publisher": "TIKR"
     }
    ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=LAES"
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=LAES",
+   "team": {
+    "chart": {
+     "view": "neutral",
+     "score": 0,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages",
+      "Stretched 72% above its 20-day average"
+     ],
+     "rsi": 68.1,
+     "support": 0.96,
+     "resistance": 3.72,
+     "room_to_resistance_pct": 9.7
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "SEALSQ Corp Provides Update regarding its LOI to Acquire QuintessenceLabs",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUkplaC1tREl0OEdfdVU1anRWbDJNQ05QTk9pQ1pvWjFnTFRjS3gxbEVlZERDM1FxaFJCUUg3ZlZ4YnJ4T1ZHXzZBbVJTZnVfOExLdVN6R0ZKZ2JCUFo4M3JHeHkwaUoyQmw1SnlqSmVrRDJkM2ViWE5WTml4MTNIQ0ttZ0FvQUlZNHdQaHc5WktJUE9UX1BUZ0RsSmVZNWFfV3NaRw?oc=5",
+       "publisher": "Nasdaq",
+       "date": "2026-12-04"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV1IxeGNlUHpFWEZlT180TzduTWZMSjV3MU94R1BxcDliNVlvWlAyS1Ffc2xfbUJWMjVFaWF4OGNKM0NpQVN2M0NqT2MzSlZ5blRWNGctNHdiaEpZWHRpVFlZS0N0RndIMjhxYUVHLUFwTXFhRHUyOFZSTDc0Zi1DRVJOMjUzRTFXSzZCbEdkZlR0bzMzRFR3UFF4djZIWlA4bE5R?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-04"
+      },
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "SEALSQ and Texas Instruments Sign Long-Term Technology Agreements",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ1N6dG5Yd2xvbHV4cGRnd1c0T0o5SEJTMExXMzc4YVNiUW9tVHdmRm1oMGVNVU1tUW4zUkdsZnFweFdTcU9IemIxdlBwWlRYV2R4TDRMUXU3WWQ2eVdvYXFPMWtfNHIxOHRNWTR2TFJfNmZrUkdJVXc4b0ZLdjM3Sm1xNVpBY2gxemxodmlKR3ZqRFdFUzV5VVlQcTBReDA?oc=5",
+       "publisher": "The Quantum Insider",
+       "date": "2026-12-10"
+      },
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "SEALSQ Corp Announces First Amendment to Agreement and Plan of Merger",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGVpWkJEM1FLRHpIS1FTVXZ3MS0tQU5Nb3Qydjl6TjlOaUk3dEZJV2RJR08zYUxrUFdrVHRncmh6MW5HS09ZbEpENmIzUkVCNzRJaTQ4WkhDbzJQV1hxbEpBVUhWM2ZZaE5hQ1pVWTRSLXJPQnp4SF9leUpVVFhkLVI0QkloOXJ5Y3JQbUFiVGlRQW43NmZoQUZvSQ?oc=5",
+       "publisher": "Nasdaq",
+       "date": "2026-12-03"
+      }
+     ],
+     "headlines": 27
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 1,
+     "sell_value": 48328,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 53,
+   "team_verdict": "Worth a look"
   },
   {
    "symbol": "VAC",
@@ -790,8 +1196,54 @@
      "publisher": "Barrons.com"
     }
    ],
-   "streak": 1,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=VAC"
+   "streak": 2,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=VAC",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 2,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages",
+      "Breaking out above its 3-month high of $120.66"
+     ],
+     "rsi": 67.3,
+     "support": 106.73,
+     "resistance": null,
+     "room_to_resistance_pct": null
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Launch",
+       "weight": 1,
+       "title": "Marriott Vacations Worldwide Raises 2026 Guidance and Unveils Next Chapter of Growth and Long-Term Financial Outlook at Investor Day",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcndpTlpwc3BOZW8wc2NpT1FUa0JaamNXWFFmbl81aXFLclB4MlJrR2VISExCNEpEX3pPTkRDLWlyVjRvQndxTThjdWllR0dEMHFuNXd0Mkx4SmE4RFJVMHM5bURqdm9QTzdRX2NibVBpeTZhRWJVSUNSNl9sbnVtWTdmbXVZajZETkl2bk0zOTJFN1l2Wk5FN3hUbUQ5NmNTRmd0WXJxQ2F3bUhTZjhhQW9nVnFtbjVQTnlVcmVybw?oc=5",
+       "publisher": "Nasdaq",
+       "date": "2026-12-09"
+      },
+      {
+       "kind": "Launch",
+       "weight": 1,
+       "title": "Marriott Vacations Worldwide adds 9% as 2026 guidance rises, 2027 outlook unveiled (VAC:NYSE)",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdnBvNDhvdjZ0TDJ6TnR6WG9HUG1UR2g0MVBkZ0o1RjJnTTlwTTNDbGNGdGdMRDdzUkIxeThOQlplanhGTUhUa2hHLUFGYXVHcHdKZnlzRG1FYkhWYzlBLVMyNERpZU9GejFpZGVYNEtsMEdDUDN1XzZTUDE1R2lnaDhhTzhCUE9KdHJwU3RscTQ5UlZMczdGaG9qcWx5blIwV0E2S2p1Zk9IZXlVd1pyNDlSRWxTc0EtRE80ZGdrNXd1eHlR?oc=5",
+       "publisher": "Seeking Alpha",
+       "date": "2026-12-09"
+      }
+     ],
+     "headlines": 27
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 0,
+     "sell_value": 0,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 65,
+   "team_verdict": "Worth a look"
   },
   {
    "symbol": "NAVN",
@@ -877,8 +1329,53 @@
      "publisher": "Simply Wall St."
     }
    ],
-   "streak": 4,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=NAVN"
+   "streak": 5,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=NAVN",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 63.0,
+     "support": 24.18,
+     "resistance": 33.84,
+     "room_to_resistance_pct": 7.5
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Guidance raised",
+       "weight": 1,
+       "title": "Navan (NASDAQ:NAVN) Beats Q3 Estimates, Posts First GAAP Operating Profit, and Raises Guidance",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcktvbGdiN1NpdFZOeXVIVzdSOEVIaktGNWdfSkhUYzdjNEk0VzRHdkdtRTNDenhTSDdQMEhXaDBJek5LV2txc2tkdkNPRllrRG1UMUhWT0FqSnlOTzd1LWkzQ2gycUd3enBzOERVQ3VBN1dsNmQ1NFJpbjQ3LXp1NGphSWJyczB3cENFNkd4cmNDZFFUTHBXalpRYTByYlV5OGlTVjVIVFB2OTM0UWE0ZFV5UVVpQ3BFb2IzNVcxeU5Ib1dPN0Vvcjk1SkdWaDZJQ1lmclhUTVM?oc=5",
+       "publisher": "ChartMill",
+       "date": "2026-12-08"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Navan: Accelerating Growth Puts Long-Term Risks At Bay (Rating Upgrade) (NASDAQ:NAVN)",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcW9UeWluZVBmTnNrRWJTcHlYYk5RblJGNnlrR003cVJXc0dWR3k0ejNQMXB5Uks3YVRpNEpBRzdsdTBCbXBPWjRDc1VFSzVJVEhab0V3eHk4SjYzQzAxWTdCXzlGdFlCVmlPZFN6ZFlBRHZ1SnFiOVRVekNpQXVtNlE0dHk1QjBXNUVLUHVrRFliaWZkdENEbXlRc05ZUzJxUkszQg?oc=5",
+       "publisher": "Seeking Alpha",
+       "date": "2026-12-09"
+      }
+     ],
+     "headlines": 27
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 2,
+     "sell_value": 1168869,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 59,
+   "team_verdict": "Worth a look"
   },
   {
    "symbol": "UPBD",
@@ -964,8 +1461,36 @@
      "publisher": "Barchart"
     }
    ],
-   "streak": 1,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=UPBD"
+   "streak": 2,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=UPBD",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 73.1,
+     "support": 23.88,
+     "resistance": 30.66,
+     "room_to_resistance_pct": 0.1
+    },
+    "scout": {
+     "score": 0,
+     "catalysts": [],
+     "headlines": 15
+    },
+    "insider": {
+     "buys": 11,
+     "buy_value": 2138509,
+     "sells": 0,
+     "sell_value": 0,
+     "score": 2,
+     "note": "9 insiders bought $2,138,509 of stock in the last 60 days (latest: Lewis Harold G, Director)"
+    }
+   },
+   "team_score": 56,
+   "team_verdict": "Worth a look"
   },
   {
    "symbol": "BAH",
@@ -1049,8 +1574,71 @@
      "publisher": "Zacks"
     }
    ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=BAH"
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=BAH",
+   "team": {
+    "chart": {
+     "view": "neutral",
+     "score": 0,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages",
+      "Breaking out above its 3-month high of $109.20",
+      "Overbought (RSI 81): up a lot, fast; pullbacks are common from here"
+     ],
+     "rsi": 80.9,
+     "support": 81.02,
+     "resistance": null,
+     "room_to_resistance_pct": null
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "Booz Allen Hamilton picks up 9% alongside $9.41M Air Force contract modification (BAH:NYSE)",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRHl3bEsxUGwwX1V1UjBJaDQwbWRMRU5aTjZoV2dMV0RlSDloYzMwRkh5dUdEQThpR0lySXJtX2VYeW4xdVl1RHN3c1NPX2QteVZyQVFmZ1hWcEFvR1ZVeDRCeGRzQzlwcFpNYngzUjZEY1pIMzhjQ3JOZEdNdmJUbnlmcTFnQUhLeEhvbjRpaTh6VkxRUVZjdmh0Tk5sWGNsY0N0UFNZOUJMNEc5R3lGWTJiMUphUlVmZnVMRGphLVpsdw?oc=5",
+       "publisher": "Seeking Alpha",
+       "date": "2026-12-03"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "TD Cowen maintains Booz Allen Hamilton at Buy, raises price target to $120 from $95",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNREVQQlBUaXkzX2pmb0dzTW5zWHNVcFd1TE5CSE1kRFdCYmQ3OHdyTnFvWVo5OXpKNE01VXdteHlwclV3TjdXZG1FY3I3TWV1NWQ0WkZRQmk5Zk1ENjVoT3AxYWsxb1Z0aFFoa1FGTy13QlZpaU1vaGZFV1N6UWlVZlBoNHRXeXJoUmJGU082ZWE0U0hDTTNiRTJya29sanRueGhBYzBJbVpSck9kY1BzXzZydEhmRHdvcDVZWmpHN3RQa0N2VjEtSENhemFtWFdYbEtITk02RXB5UQ?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-08"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Is Booz Allen Hamilton (NYSE:BAH) Riding a Rival's Upgrade After a 22.37% Week?",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzhmWHJiUTZiTEtaakNyRW94TUpRTUJrOU9NWTd2OVVwNlE4aW55bFBybTFLaS1yTDdEMzlJSVNvYW9EbmxtTGVmV1F2UUdKa3ZWOTNSbDZERGlhQWRrdXdUSlhHQ215Zm40M25PU2lteEFYa2VUSTdyb3hOX0U4VlViT1VSVGpPY3JiRE5GdWdtOG9oRFFkN0Q4TUVFM0d0VW1INmVoQkw1NUg2VmFEQWd3?oc=5",
+       "publisher": "Kalkine",
+       "date": "2026-12-10"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "TD Cowen Maintains Booz Allen Hamilton Holding Corp(BAH.US) With Buy Rating, Raises Target Price to $120",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTkExejFDSkp3aFpsUU93WUFlNUxoYWwtMUc2TEcxT0ZZUmNpbjhvMnVvRlpwT3lCOHBhTnF5QmlneGtHNkxLZGxoYTAtZnluV2hiLS1TcjhlalpLbXJhOXNxRmFrcG0xdUZmRTRHYXJBLThkM2RXUHhpRXc4NkdIaDl4Uk12Y2RsSEZBTXY3bkV5MTFTaDd1UXR2SGVEWkhueWNRbmFUX3o?oc=5",
+       "publisher": "\u5bcc\u9014\u725b\u725b",
+       "date": "2026-12-08"
+      }
+     ],
+     "headlines": 27
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 2,
+     "sell_value": 324913,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 49,
+   "team_verdict": "Weak"
   },
   {
    "symbol": "LYV",
@@ -1133,8 +1721,53 @@
      "publisher": "Trefis"
     }
    ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=LYV"
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=LYV",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 68.7,
+     "support": 174.96,
+     "resistance": 193.55,
+     "room_to_resistance_pct": 0.1
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Live Nation Entertainment | Ticketing, Merger, & Antitrust",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JVjZ4SmhSVHdwZjVxYTZfZ1l2QnhVR292c0NITW1TWGh0VEMxU25IZ19OU0FkZGxDRjVaRFVvLUdNb2ZfSVV4YzFpRm5LRDVvdUtCZFA2MlQtSEgzdjk5VmxBQXBEZ3UxN1E?oc=5",
+       "publisher": "Britannica",
+       "date": "2026-12-02"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "List of 26 Acquisitions by Live Nation Entertainment (Dec 2026)",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR1V5bmwwbGk1cXdZOEh6UUo5LXZwc2I1ckhJeXBRdko3S3VqaDRPZzlyaExOTWZwY0hfU3BLeGo3WkxiSnZ6cTlpdEZ1d0l3bHVWX1o5eEEzY1M2cnhaaGtKTEp4dzM3ZDJMT0ZIUENxcjB1SllrMDFQLXIzRDdieFNiM25WTFU3b3BoUURudkxFa216ZDVOZ0Jlc0lqUElyMzJMTW5rTW5IS0tfdVZuVVRDQUI3ZXdCSzRxNmt3?oc=5",
+       "publisher": "Tracxn",
+       "date": "2026-12-01"
+      }
+     ],
+     "headlines": 16
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 0,
+     "sell_value": 0,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 55,
+   "team_verdict": "Worth a look"
   },
   {
    "symbol": "RYTM",
@@ -1219,8 +1852,46 @@
      "publisher": "Simply Wall St."
     }
    ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=RYTM"
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=RYTM",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 2,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages",
+      "Breaking out above its 3-month high of $122.73"
+     ],
+     "rsi": 64.3,
+     "support": 107.48,
+     "resistance": null,
+     "room_to_resistance_pct": null
+    },
+    "scout": {
+     "score": 1,
+     "catalysts": [
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "TD Cowen maintains Rhythm Pharmaceuticals at Buy, raises price target to $150 from $130",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV29uQ2lYeDhzVWZ4MnhUSld0MmtHX3Y2LTk0R0l0TW9rOC0xLVlyc01TdW9LZTlwTXFodHJPRThiS1RmbTA2a0I1UVNFS2FuOWpzS21UMTd5M2Jia2xmdF80SlAwSUREbEFTVjZUazJnb2hMdnd0MW56YnRXajNfd3hSeGRQNkZia0Y3MnhTRXhDd0ZSaTI4REp4ZjZ0RU1VQkFzcEpFXzRnUmtnajBkbVpWblp1a1dEZG5CUU9aaGt1cWIyYVkyeWxMM2RBNVlzdTd6XzZHUm8zbENZSjhz?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-04"
+      }
+     ],
+     "headlines": 9
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 2,
+     "sell_value": 6602703,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 56,
+   "team_verdict": "Worth a look"
   },
   {
    "symbol": "UNFI",
@@ -1304,8 +1975,37 @@
      "publisher": "Proactive"
     }
    ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=UNFI"
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=UNFI",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 2,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages",
+      "Breaking out above its 3-month high of $55.60"
+     ],
+     "rsi": 66.7,
+     "support": 46.89,
+     "resistance": null,
+     "room_to_resistance_pct": null
+    },
+    "scout": {
+     "score": 0,
+     "catalysts": [],
+     "headlines": 27
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 0,
+     "sell_value": 0,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 50,
+   "team_verdict": "Worth a look"
   },
   {
    "symbol": "LCID",
@@ -1392,8 +2092,69 @@
      "publisher": "24/7 Wall St."
     }
    ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=LCID"
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=LCID",
+   "team": {
+    "chart": {
+     "view": "neutral",
+     "score": 0,
+     "notes": [
+      "No strong chart signal either way"
+     ],
+     "rsi": 52.0,
+     "support": 2.32,
+     "resistance": 4.32,
+     "room_to_resistance_pct": 45.5
+    },
+    "scout": {
+     "score": 1,
+     "catalysts": [
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "Rivian, Lucid Hit With U.S. Trade Probe Naming Five Models, Three Patents",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUVqT3BQZHpucVpwRXRpZ2ltUU1CMmhYUFZsRjY1MUNWNDJJRW5ManpLVmVLRHBmOVMyaWNrOHNlUnRmSmlGLVd3NFNJMk96SVJaUWh4SDhneEYzWHhERUFOX290VUhnN1hfVlpuNnhibk44S19jTWV4VEJNX25lZmRWa2pTcGcxbEZVaEIyeUFXSFktaFhWNUlockxfVURMaFI0ZmduNVhGcU0?oc=5",
+       "publisher": "Electric Vehicles",
+       "date": "2026-12-09"
+      },
+      {
+       "kind": "Launch",
+       "weight": 1,
+       "title": "Our Best Look Yet at the Lucid Cosmos SUV Before Its Debut Next Year",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rYXEyWktYTGg5bEx1b1BLdXcxZWJpcWFLWkw4V3dwRkVNWV9pZHQ1d19leGxyV2tBUEpqWHowNlhUOHFkVGV1ZVFuN0VvQktiZ2hKQkhKUVh5SUFkVHR1MnhrUFl1M3hJenNfN1B1OHlwT0xJN3BFSGxn?oc=5",
+       "publisher": "MotorTrend",
+       "date": "2026-12-09"
+      },
+      {
+       "kind": "Launch",
+       "weight": 1,
+       "title": "Dive Deep Into Lucid\u2019s Midsize Platform Ahead of the Cosmos and Earth Launch",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONlNURTJmWE1tU1FWWlN0TjkzRzFPRXRpamJoWjJYQWRFUGp2ckVGcUlOSzVfdjIwdUhuc2hQN3FKWm1aVmc4UGpUVkViakc5REY0QXBfUTA3YUdkQ1RiMkdWOWtDQ1VYOEFKY3oyLW45aVNyNVlzUUl5bVZDS1ZoT1Q5SHFhbzk4UG5PRmxkUktySE8tbHc?oc=5",
+       "publisher": "MotorTrend",
+       "date": "2026-12-08"
+      },
+      {
+       "kind": "Launch",
+       "weight": 1,
+       "title": "Lucid Group (LCID) Unveils Midsize Platform And Atlas Drive Units For Lower Cost EVs",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZS0ybWE1UlZZQ2htaFJmU0k3V3UwTUlGQkhzWUxJdzVOYVJnbEN0U1JFSHc5djBZbU1iZ2p0X205QkNieldxU2xMU3JtWGxFNEp5UGRUSEtoX3pneFIxQnN5OTJnZTc3Nzd3aHdrRkliZ3lDQ2RucFk3WUlkaExES09tazdzSEFyX3ByWVZmN1U5YTlBYVZjYW01cGZFdw?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-09"
+      }
+     ],
+     "headlines": 27
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 2,
+     "sell_value": 5830,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 43,
+   "team_verdict": "Weak"
   },
   {
    "symbol": "MOD",
@@ -1476,8 +2237,71 @@
      "publisher": "TheStreet"
     }
    ],
-   "streak": 1,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=MOD"
+   "streak": 2,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=MOD",
+   "team": {
+    "chart": {
+     "view": "neutral",
+     "score": 0,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages",
+      "Breaking out above its 3-month high of $251.00",
+      "Overbought (RSI 82): up a lot, fast; pullbacks are common from here"
+     ],
+     "rsi": 81.7,
+     "support": 106.1,
+     "resistance": null,
+     "room_to_resistance_pct": null
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Samsung to acquire Racine-based Modexus Solutions, formerly Modine",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PUnpVS3BYVS04cEM3TzVOUGswRF9mZHdCb3hCVmJrNmRhMEV0V3hleHNVc2xlMjVERThnOVJyUWlyNC1Hd0FyLWFua2tMZ2hZOVUzSWw1bm5LdldNQkVWYmZTUmNWWVlKblp6TV9TOTZXZ3c?oc=5",
+       "publisher": "WPR",
+       "date": "2026-12-09"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Samsung to buy cooling tech firm Modexus Solutions for $14.5B in its largest-ever acquisition",
+       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRnFMV1dpSUJOVzdtNE1hbWt2MU5hVG5QOXgwZUkyZjNBTm1Id0thdjhGMXl2WEZDck9lLXB4VGNyeTBSMXByXzZFclpxc2Z6c19abGZrYmFscnlxQUZfc041Vkh4dDN6UU5FaXhpanNXMndXYlFyX3lHdldIVE15ZlV6cXFhVDJDRk9zNVVaVW1vd280V1pHT2VZMnpzal9oTXpHcGJ5ZElsdFZHR0hweTV2bGNmNl9mNWtFUkJxRkV5U0VkS01BWEljODZJT0thZUxseW9VVk5qUVduWVE?oc=5",
+       "publisher": "SiliconANGLE",
+       "date": "2026-12-09"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Samsung agrees to acquire Modexus Solutions in $14.5B deal",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTjBaRGc0dnVsM19NVXlWRVlSRGpwQVBsWWRFdzQ1SERMeFpnWFFERzlNbUFLeDVoUDV6WkNSUndocWh3bGppd1EtSFRNeTlrY29CNFhWQmw0ank3WU9Td2JmeWhWNkpJTFlDWEZ1a2EteGhrWmRZTXhKaU50OFN1VHZWS3BqOWltLVFYSUJXX1JtRHBMdzdQNXVyVjlrTnlp?oc=5",
+       "publisher": "The Business Journals",
+       "date": "2026-12-09"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Samsung to acquire Modexus Solutions for $14.5B in all-cash deal",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkQzVE9LYllIR2FIUHhfMm40alRVT2JhNFFheW15dWI0eTREcHgwYVNFbnRLekVlb2JrazhaSmtjZnJWQU0yMjY3ZlUzYjZiYzZRTHozc0c2ZmtabnpFWGZoR0Z3c3RXVVhPM3MwZ21PbXlKSGdsV3FuWFVuRFd0T3hnUGM1QzJfVXUxQjN2UVVhU3NjZzRXengyNFh1RjVXUnp3?oc=5",
+       "publisher": "Seeking Alpha",
+       "date": "2026-12-08"
+      }
+     ],
+     "headlines": 27
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 0,
+     "sell_value": 0,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 47,
+   "team_verdict": "Weak"
   },
   {
    "symbol": "INN",
@@ -1560,8 +2384,69 @@
      "publisher": "Zacks"
     }
    ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=INN"
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=INN",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 54.3,
+     "support": 6.7,
+     "resistance": 7.5,
+     "room_to_resistance_pct": 3.9
+    },
+    "scout": {
+     "score": -2,
+     "catalysts": [
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "SUMMIT HOTEL PROPERTIES, INC. ANNOUNCES PUBLIC OFFERING OF COMMON STOCK",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb3h3ekc4eWxlMXh2NzMzTzkzSTMzU1VXZWpOckVvRmdEX0xfaE42eEs3b3BQdkJhNTF4UnQ4U2RzdDRka2pHcjBBT29uNExMSlNZMDlCdVk4Y01YQ3VNXzhDSTFzZGNRTkhOdEhfTnFBOTZyRmRrZEVsUWh0STluOEhvWXlaTEZOSXFYcGFJeU1TR0NweVZfT1NNNVkyRDFrVS1IWDJRZ0RMdVkxTGxDaUVxLUNaTmlkNkhQRDJoSjhtTG8?oc=5",
+       "publisher": "PR Newswire",
+       "date": "2026-12-01"
+      },
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "SUMMIT HOTEL PROPERTIES, INC. ANNOUNCES PRICING OF COMMON STOCK OFFERING",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR05NVHdQR3NGZXFZT0E5d0xSZlE3bHVZREFydzRvMHZMaHF4Wkw5SEE1MDlqeFRjOHcyU0djcmpYbnUwYUhRLXRpMG1fQUdFcEYydEpmUGxRbGFJeHFmLWdza2hjZktBYnY3LU41RTFWX3dFelF1Z0FmdmtNX09uaDRtQTNudDc2RDhKdVJYYnZxNjZTZW5ZOXFMd0RZOGlFQXNEcXFHeGgybkpVcmJNSmVJM2c4aGZ3SzRSUzFUMjdfM1NZ?oc=5",
+       "publisher": "PR Newswire",
+       "date": "2026-12-02"
+      },
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "Summit Hotel Properties Raises About $172.6 Million in 27.6 Million-Share Offering",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObFh2aW5UWXNOaG9iTHBIc1V0NHZyenpZWUxXLUZrSkdGTTFmWUk1QVVZMnp1dUVocU9mblBwa1hlNmlvRkJMWWtEb2UxZHVMX2piVmNwZEpOc0RzRlhDQVBUdmpnd21zYXMzQWxRVGlERERfdjA4eFE5QXkxc3NRbElPSWxkVnVDVWVDaTUzaVlvRU5QalRBaTNsTGUwZzNHMVJvRENVcEZLdGV1U3dvekMtYUtHTV9CUG9IRUFzMFljNVgzZWR4UXJHR2lvZjJZb1dwR2lIVy1VY2M?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-03"
+      },
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "Summit Hotel Properties prices 24M-share offering at $6.55, raises $157.2M",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX2d0U0JZcks3cG1BeWZUSVBPSkNZX2oyMXRHUDdqWWFORm1XUDVXVlJKYlAyLVh5MDN5bGdndmJVMWgtaTBMOWVkT0hxYWhKRXZ1UjFuanAwRmMxeWI2N0dheURzYWpyMTNxZDhrb2xpZUF0UUpyTU9iNmphcUpIU3dVREM5WWRxU0tqODNtSkdyclRfOUJHQXlKd3g0UkRDcXk3QzdTRUNBUmk3MXpsaDhNTHBWUTA?oc=5",
+       "publisher": "scanx.trade",
+       "date": "2026-12-04"
+      }
+     ],
+     "headlines": 13
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 0,
+     "sell_value": 0,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 32,
+   "team_verdict": "Skip"
   },
   {
    "symbol": "CRTO",
@@ -1646,8 +2531,45 @@
      "publisher": "TIKR"
     }
    ],
-   "streak": 3,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CRTO"
+   "streak": 4,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CRTO",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 64.1,
+     "support": 17.43,
+     "resistance": 25.02,
+     "room_to_resistance_pct": 9.8
+    },
+    "scout": {
+     "score": 1,
+     "catalysts": [
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "Criteo (CRTO) CEO Komasinski\u2019s automatic sale of 1,655 shares covered tax withholding on an award.",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTGVLendqUDBSa2paRm9UVFFIN2l1dmZNTXc1dU1kQjVEZG05Ty1fWUxaazhkYXNSLVd2SF9UQ2hBVEcteUxpdUY4Ujd1dVNldlY5RmxVWHREc3pSNm1KWFMtbF9LYVNwVy1PYm5remo2b2p3SjVzVmlzQUx1a3ozSkUtTzlsMEZMaTVDZHJCTDhFNWVucG9mTGFpR1M4N2p1Y1JxaWFVdw?oc=5",
+       "publisher": "Stock Titan",
+       "date": "2026-12-02"
+      }
+     ],
+     "headlines": 11
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 3,
+     "sell_value": 106602,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 47,
+   "team_verdict": "Weak"
   },
   {
    "symbol": "DIS",
@@ -1729,7 +2651,52 @@
     }
    ],
    "streak": 10,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=DIS"
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=DIS",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 72.1,
+     "support": 116.94,
+     "resistance": 133.17,
+     "room_to_resistance_pct": 0.6
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "Disney Earns 24 Golden Globe Award\u00ae Nominations",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SV1NpNmYyQW5LR2VScmRJRzBQUnE1ckZHX0xqUDU3SDM4ZmJJeTNHMnVVZmNHbXA3MXVwc3ZjTHJsWDBIWDhBb3B3cXZwZXNzR096N1FnR2ZfS2ZRb3MtSHVUUGpXRWtpNVhCTFdZRTk4YUhPUmNqd1FyOElNbXc?oc=5",
+       "publisher": "The Walt Disney Company",
+       "date": "2026-12-07"
+      },
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "Disney Leads Children & Family Emmy Award Nominations",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNzVUd3c4UGhnN25ySVhwNVdreVNIQWNzSjAwb19IMkxUQmtuaDc0c1Rqd2VESFZjVEIySnVkWWFtanJOS2xDWlBnZFJpUDA0cEM4ZDNRc0VxQlVRb0hMUjdjenQxRmJIYkRxcUtDUElnT0tEQmhrOHdJYndzY1djN25NQ3FmUG5aaUE?oc=5",
+       "publisher": "The Walt Disney Company",
+       "date": "2026-12-08"
+      }
+     ],
+     "headlines": 27
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 9,
+     "sell_value": 43171576,
+     "score": -1,
+     "note": "Insiders sold $43,171,576 in the last 60 days (often routine, but worth knowing)"
+    }
+   },
+   "team_score": 46,
+   "team_verdict": "Weak"
   }
  ],
  "core": [
@@ -1814,8 +2781,36 @@
      "publisher": "Investor's Business Daily"
     }
    ],
-   "streak": 4,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=U"
+   "streak": 5,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=U",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 58.4,
+     "support": 44.75,
+     "resistance": 54.15,
+     "room_to_resistance_pct": 3.2
+    },
+    "scout": {
+     "score": 0,
+     "catalysts": [],
+     "headlines": 27
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 5,
+     "sell_value": 16500723,
+     "score": -1,
+     "note": "Insiders sold $16,500,723 in the last 60 days (often routine, but worth knowing)"
+    }
+   },
+   "team_score": 73,
+   "team_verdict": "Strong"
   },
   {
    "symbol": "CHYM",
@@ -1897,8 +2892,45 @@
      "publisher": "Insider Monkey"
     }
    ],
-   "streak": 8,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CHYM"
+   "streak": 9,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CHYM",
+   "team": {
+    "chart": {
+     "view": "neutral",
+     "score": 0,
+     "notes": [
+      "No strong chart signal either way"
+     ],
+     "rsi": 50.8,
+     "support": 30.34,
+     "resistance": 36.74,
+     "room_to_resistance_pct": 9.9
+    },
+    "scout": {
+     "score": 1,
+     "catalysts": [
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "All You Need to Know About Chime Financial, Inc. (CHYM) Rating Upgrade to Strong Buy",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb0tMWklMQUxaWHNHekxyRGdrQWZteC1VaEM2bHh0QnpkMVRodVFfMDBiYTlYcUNUREViNkRpSldGWDhwQ3EtRXhtakl6cHplOEdSbVllRFA0ZGREZFo1R21YSk5uNjRaZ1VHV2RTQ1dqRHNiQjZGV3VmSGY2Um5Sd29tcUk?oc=5",
+       "publisher": "Yahoo Finance Singapore",
+       "date": "2026-12-09"
+      }
+     ],
+     "headlines": 27
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 10,
+     "sell_value": 55302288,
+     "score": -1,
+     "note": "Insiders sold $55,302,288 in the last 60 days (often routine, but worth knowing)"
+    }
+   },
+   "team_score": 72,
+   "team_verdict": "Strong"
   },
   {
    "symbol": "TRGP",
@@ -1981,8 +3013,69 @@
      "publisher": "TIKR"
     }
    ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=TRGP"
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=TRGP",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 57.6,
+     "support": 277.27,
+     "resistance": 314.99,
+     "room_to_resistance_pct": 2.4
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Targa Resources Corp. stock outperforms competitors on strong trading day",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPejBmdWl2ZXNoakQ4QUp0cGxWWkRkSGFVWXVPYTNjbnB2ZHdkeUJlZlFvX3BrNTNNU1VwUXNnLUJfYXBSYVJOUjZKWmd1N3lqcE0zS0ZQcEFVOC1ITWlwNkduYmdTTDJaZ0dHNmpIU0lHZTdKZGlrUUlORkJQR2s4X0NkdmtndmhXSmJ3VHlEYWtfbElSOVg1WTdBdzN3YkxZRnBLNEIyZG5NWWk3NHh3RmwybWxtbHBXYkh4ckxSTVJranlZQ0t1Um5qVkJfX2hfY2QyVW5jaEw1eHlHQVNNeG9sYkQ?oc=5",
+       "publisher": "MarketWatch",
+       "date": "2026-12-08"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Truist Securities maintains Targa Resources at Buy, raises price target to $361 from $346",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORmIwLVZNUGRHaEJCeURLMGFDMWlUdFBPNmY1dUhZbllpY1pwNmZrMmt6LXV6OUJ6Mnd6NGd2bThWemk0MVN5ZDBiQXFpbjhuNmNha1pWcG1KZUo0QXY1YlViOWZ4NEg0N20zbGV4N2ZZM2VMZXBSeEloR0pXX3VPdF9zdHo5U3llekVPa3BsVmdvM1pUSVpEYUphYVNUcnNja1JkNXlnX0FXOE83TlZGQnJLYmNka2Fad3M1cHk4R1h6VlZ0Y0NaZm5NNmNjZndQbEtmRS0yTGxEa0Q5WW1sdHRB?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-07"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Scotiabank Maintains Targa Resources(TRGP.US) With Buy Rating, Raises Target Price to $363",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSS1BaThMWGlLSnRHU3RPYzZNa0dhUVlULUU4U2x3RDFZM0RvYXFhVXVJMTgzWk9YZkhLWk54UDNweDQ4Sjg0Ul93bHhMeE5oU05Yc0ZVSmluNVgwMmNOZ05TVm9hNHJWM3RITVpzbTdIYmpDdUVtZWlzUDNIbzhVQXFOREhCM3dkS081TGRJMkhvUm9mVW1NNllBVVZTMXhFaWFnWTI4bWd4emtGLVFmQzB0WDBPV1g4?oc=5",
+       "publisher": "Moomoo",
+       "date": "2026-12-10"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Barclays maintains Targa Resources at Overweight, raises price target to $311 from $294",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR09DeG1fQV9hV0szb3JkUDhkbUM3bHVZeWVHWjBlaklEOTl0MGFWUWUzSUI1MmpYYmFKY1dOV09MLXdtNFp6cUx3QlhwSG5HRmhlN0dSQUcwYVgtMVVVams5RVRMVjFjaUY0b2gxRkctbEF0eVVpRjBIVTA0UXFKOXV3dVZHS1Z1Z1J1dWNlX2F5UUw5VGJsM2YxWDQ2UGJqR2kzLXdpUlB1MWNRRS1QQ1BHOTkxLXFIakIwckMtUU9sRFBLUkQ0bFhEZ2FPdGFDMm1nYWh6S3ZWSkNkanNR?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-01"
+      }
+     ],
+     "headlines": 27
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 0,
+     "sell_value": 0,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 88,
+   "team_verdict": "Strong"
   },
   {
    "symbol": "ONC",
@@ -2068,7 +3161,35 @@
     }
    ],
    "streak": 10,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ONC"
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ONC",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 62.5,
+     "support": 390.94,
+     "resistance": 452.62,
+     "room_to_resistance_pct": 2.9
+    },
+    "scout": {
+     "score": 0,
+     "catalysts": [],
+     "headlines": 19
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 5,
+     "sell_value": 3578774,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 75,
+   "team_verdict": "Strong"
   },
   {
    "symbol": "ARGX",
@@ -2151,8 +3272,67 @@
      "publisher": "BioPharma Dive"
     }
    ],
-   "streak": 7,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ARGX"
+   "streak": 8,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ARGX",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 67.3,
+     "support": 925.7,
+     "resistance": 1195.23,
+     "room_to_resistance_pct": 4.3
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Jefferies Maintains Argenx SE(ARGX.US) With Buy Rating, Raises Target Price to $1,257",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUS1lcGhHY2JsUzM4S2hia2RQV3RJU0VNcTJTSUd5REtqUjl1X3lFX2J1NTNpZ1V3cjdYaG9XWlQ1WXdNX2xfLWZCR3lvWXFoMG1sd0JtQUs5cS1Ra2dOelBpeE53bktZSXVlczNZa3I3QlZhOXVjWHNST1ZySzFJYWhTN2lxR044MHdwWWZCUGdEMlB2RkVFWHlJMDVmbTNWVHM4SENRUjFfa2x5TFNR?oc=5",
+       "publisher": "Moomoo",
+       "date": "2026-12-04"
+      },
+      {
+       "kind": "Launch",
+       "weight": 1,
+       "title": "argenx SE Stock (ARGX) Moved Up by 18.36% on Dec 2: Key Drivers Unveiled",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYkQ4UWkwZzJaOFI3THFmVGZuenVNSHdnRjduM1RIRkJhZExLanR1ZnBUNEdCXzFFcEF5T2xPTWlBU0VBNjc0RktETHV6cW5VNmtlb0t2dk90ZUF3TXNhUFE0M1RuR19yeXVMM3FTRURkZmpQRHdxR29NX2toTzZVS0FacGRoRGlHU2Fr?oc=5",
+       "publisher": "TradingKey",
+       "date": "2026-12-02"
+      },
+      {
+       "kind": "Launch",
+       "weight": 1,
+       "title": "ARGX Stock On Track To Hit Record High \u2013 Argenx Eyes Second Drug Launch After Multifocal Motor Neuropathy Treatment Shows Promise",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcnByTGZYaW14UG1UOFVqMFNGd2kwLTAyZXJGNE1raFQ1Zk1QeXBaVmFTNm56NDNCamg3UWdZcFZSZXJ6cnRzWVowdVZCeU9XUlZDTklDMzIyZkhxOEM2NmVnQUxYbVhOTUpvRHJyckdsb1JkNDRHYklVTE4yMVJKZTRLalpJN3FYUzBoV1R0ZkZ6UQ?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-02"
+      },
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+       "url": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
+       "publisher": "BioPharma Dive",
+       "date": null
+      }
+     ],
+     "headlines": 19
+    },
+    "insider": {
+     "buys": 0,
+     "sells": 0,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 85,
+   "team_verdict": "Strong"
   },
   {
    "symbol": "SN",
@@ -2237,7 +3417,50 @@
     }
    ],
    "streak": 10,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=SN"
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=SN",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 59.6,
+     "support": 212.64,
+     "resistance": 264.23,
+     "room_to_resistance_pct": 7.0
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Launch",
+       "weight": 1,
+       "title": "Shark Beauty Launches Shark Jet\u2122",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOam1Lc3M5Sm5JWjFsWTl5emN3SFhYT0NYaU1EWDE5d2YxdC1Cb2k1d2xtRFVBekFmdU1QVjg4a29Ud0FKSzdSMDl4RW5KMDYxUlJEQVhsd0w1UVNfRi1paGZyZnBhQzlBVlFPcnVfMHAtOEVReDFOX3RwdEt1aG9yQl9GanhEd2l5ZVVUNlhySk1MUFg5Z3VDMA?oc=5",
+       "publisher": "SharkNinja",
+       "date": "2026-12-01"
+      },
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "SharkNinja, Inc. Announces Partnership With Truemed To Offer HSA And FSA Payment Options On Select Products",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX3hYZjRGaDNZWU9TMzBaVmxzeGVUeGVORlZxY2s5X0Q2ZzJOYnBldHBvUlhkNThDMFVHSEgxTV9VcnFpUTJ3Y3BTblVRU1FUcjFHek1BMHV2VFpNZWxsbklyOVk2RzB3OGsxeVUxVjJvLVJGRGN0MWFJQnQtbzhzQ2RiMjBEaEk2czg5UnpxcFVIaWpNMklqSms2QnpuME1hci1kbmpnSzQ0ZGt1UjIza1lHYWl1QXVWbjJZNXJCNmV3VTEwRkdvQzJ1VFpmQmdZNlNZWUtVZHVqNndmLVhpQm5MTHJ3Zw?oc=5",
+       "publisher": "marketscreener.com",
+       "date": "2026-12-09"
+      }
+     ],
+     "headlines": 27
+    },
+    "insider": {
+     "buys": 0,
+     "sells": 0,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 84,
+   "team_verdict": "Strong"
   },
   {
    "symbol": "OMC",
@@ -2320,8 +3543,69 @@
      "publisher": "Trefis"
     }
    ],
-   "streak": 4,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=OMC"
+   "streak": 5,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=OMC",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 57.3,
+     "support": 85.18,
+     "resistance": 94.92,
+     "room_to_resistance_pct": 3.4
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "NewsGuard Presses To Block FTC Omnicom-IPG Merger Condition 10/07/2026",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObVZodFpteF95QTJTdktpLWRkYnRrMHcyeDBIVngyMVptM3Q0c1FiUV9xZ0E4S0tmb3FvalU1UmFucklENWVHYkNNV0Nhb3hCN1dzWV9WUlJnNXZ4VXlQSFJ6RVhIeGo5djRRNjR4MWtVNkR0QjRUakRGRjQ5azNWZm5ENmowdkZDRzVhSzlZYUdnM1hXenFqTzhmaHc2RHMyc0Fka3BuZjBGWGlM?oc=5",
+       "publisher": "MediaPost",
+       "date": "2026-12-07"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Omnicom at UBS conference: merger gains set up cleaner growth story",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbjRYNG9ZeXVnQ0plZ0hzTHg3dUVUcnUzUVlaOWJMWklIMkJnTXQ3TW96eS10YURHWXpFMjI2RGxMUkNvXzFNN2JMaG9qUzhJaXFPQ0QtcVJrd1NuRXpoLUotYlNmU2lIenpneXRIU3c3dEx6SFB4ZnhZcWZsc0QwMzgyVGtqTmg5VWtWalo2RUNGNUx2aVlLOGc0Z2ZEV1JVS0wwWVNpakJiQWRFZXZPSGRraHJyd2RiWGt5UWxPdw?oc=5",
+       "publisher": "Investing.com",
+       "date": "2026-12-08"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Omnicom Group Inc. stock outperforms competitors on strong trading day",
+       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUU9Fa1FhMXFZcnZWZkpxYmtra2VrZ254VG44U2puTWVuZkNvTlFHNDd5WW9ROUh6aW1rVl9ILW53SExhYlRFYWZ4NjhrLURUcUlFV28zbG5DZUJHOHd5a3JIY1NoUjJZb1AwTGZhSWo5QmFvWl90MklHODFjV2YtTmF4b3ZOOXFSZUxGeHdXWF9BYzctZ0o0cUhJV3RBdFd2aXU0WlhmcHJxczhKcGwyT3FScHBpd09WOFBGU1U3YmpnSER0UjMtZEhJOWwxRmdyZGJSWndxSkwyQUtuclRXUw?oc=5",
+       "publisher": "MarketWatch",
+       "date": "2026-12-07"
+      },
+      {
+       "kind": "Launch",
+       "weight": 1,
+       "title": "Omnicom Advertising Asia launches MicroSeries Challenge with TikTok and Leonardo.ai",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRUlldnZRd2hEanBxc1BiMjZRV255V0hBeGhvVHF3X3lIVURuWHBnWGVTeVZadFloa2RKZ2puSWc0bkFFbTljNDJiU0s1RDhuNW9WWXpPa0haazJwYm5jMEI4bTB4aEJ2OVFydkJES05jUzVqV1dfX3UtSkUzSkFIVGRoS2JMdlNxQlNURFZfcE5aREMzblNxNk84ZEd1ZWJSU1dZelJzT1FPOXpkQ1ZtM08zX2QySWFESGE1M2p0TzBKRjg?oc=5",
+       "publisher": "Campaign Brief Asia",
+       "date": "2026-12-03"
+      }
+     ],
+     "headlines": 27
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 1,
+     "sell_value": 61280,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 84,
+   "team_verdict": "Strong"
   },
   {
    "symbol": "BBIO",
@@ -2403,8 +3687,61 @@
      "publisher": "MarketBeat"
     }
    ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=BBIO"
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=BBIO",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 63.2,
+     "support": 76.03,
+     "resistance": 91.12,
+     "room_to_resistance_pct": 2.4
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Wells Fargo Maintains BridgeBio Pharma(BBIO.US) With Buy Rating, Raises Target Price to $123",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeWtMZlpwTk1xal9BNVhjUkRYZl9nSVB1XzR2WS1pUXlCWTdpazh5NXh6d0d2enZqZGk0RjR4MldBMGtvTzVFazQ1TEZTdDNxelVaT3lKRzM5aHk4dDhYb0ZJMG5TZGhKZkZQLW9Pa21IaFRFT2NzdDlvOHdVeE9UZVhnek9qYVNYM1VBazFpVjE2bDA3OWN6YXR0QXpjRDFPdGZRTVNkc1hYRWJWeUhJZHR3?oc=5",
+       "publisher": "Moomoo",
+       "date": "2026-12-04"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Wells Fargo maintains BridgeBio Pharma at Overweight, raises price target to $123 from $116",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTklMNmQtaFFjblRlMEd5Mnl3UUU4TEVydVVBVkVmTm1Wd2s5bGFpOTBwdks5VFVxLTJiWE9PQzVQZkhFcWczaVpKX0hVQ0s1eC1jbnBXN3drenB2aTRfVWZVV2RreXh4cG1GMm5jYVpDUWNZd0lRVzU4LXdDQkxBZGdZQ05MdGxJWVQxbGlNVm90SUdueHB1MkJPbFFJZlpnNWR2aGJHQlNwS1JuUVlERjZtTE9HZ0JhTDJGYkJxWWtWSWFTS2NMQm14d2haSTBEUkowV29tWkhBZUJVTUR1eUdRZkE?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-04"
+      },
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "25 new BridgeBio hires get stock awards, with a quarter vesting in November 2027.",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdGlGM0tyWTNWU1g0Tk52YWd1cDM5a3p3aHVCam0yeGloQU5sNnI2cE94dGt6VUxMV1NEb2tVcXRsOHdxMVdKN1RQTjNRazhhb1hDa2pBQnJ0QnhSYjU1NkhNRDFRRXY0TUI2R1libEZ3bGhNWnJMYnFxRHlvSlBlZ1Zud3JFeXE2VkVJdDRnczQ2blRKSnlPcHY1eTI4UGE5d3c5VTg0U3ZRRzlRdnlFMGQxTDJqQ2dib1Q0?oc=5",
+       "publisher": "Stock Titan",
+       "date": "2026-12-08"
+      }
+     ],
+     "headlines": 18
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 4,
+     "sell_value": 19304696,
+     "score": -1,
+     "note": "Insiders sold $19,304,696 in the last 60 days (often routine, but worth knowing)"
+    }
+   },
+   "team_score": 77,
+   "team_verdict": "Strong"
   },
   {
    "symbol": "REGN",
@@ -2490,7 +3827,60 @@
     }
    ],
    "streak": 10,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=REGN"
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=REGN",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 66.9,
+     "support": 920.69,
+     "resistance": 1060.48,
+     "room_to_resistance_pct": 2.4
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Regeneron Pharmaceuticals Inc. stock outperforms competitors despite losses on the day",
+       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObDhzcXk4SXpBX2RzX1FycHRCRXVqMlJkNThrWTJKaGdHMTVnbXBDMFZnS0hJazBrQ1ctV3daOTRueWtjaUxFeGoySWxqMHlIb1BsYmJMX0dyN1JQc2N2Ui1oak9fTTVrTW9aV20wb2hCMlpHb3daM1ZnNk92N0xZU1hmbzRRYi0wckxhTW1KbnlrVU5lQUg0MVo1dV91dElSQzBDdjFUUGlKUl9ZeXpwLThmcDE3Zkh4UW9pSmphTGEtRmtYLVRMX1lTZ3hRekw4YWpCS0R5NTFCSVFHdlBURXVjaC1rNnpuSzJiR0dqMDl1NGNyc2c?oc=5",
+       "publisher": "MarketWatch",
+       "date": "2026-12-10"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Jefferies Maintains Regeneron Pharmaceuticals(REGN.US) With Buy Rating, Raises Target Price to $1,152",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNakJrZTQ2a2V2Wjk3NlIzY0RJZ1FYR1FwWmJULXROOGhsTUdPUXU3UjJ5T3JGTWFDRkZOaUg4dW1yOXR4VEJmVFBKbUxQRG5uTGxDUjF4dE0tbmdaaVp4NmZYYlR5cS1ZSGFWaUhYV1ZaRWszblpDM2VfZ2YyLUF4czZ4TU9jLTdrZnp0MmNvRnBtaDZVcTRMTHBPUWNqbkZEc1l5Yzd6OGJqRW9NRmc5dkJPUzl0Unl5OGVnaTVzUE53WjBh?oc=5",
+       "publisher": "Moomoo",
+       "date": "2026-12-04"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "HSBC maintains Regeneron Pharmaceuticals at Buy, raises price target to $1100 from $920",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNk9fRTRiaExtcHhSTlJ5VTRsaXV5VkxaME8zSmxvLWF0RW1Mdjg1bkIya0NwbXcxTjVwUHpkUFhyU3JYN0ZiOXBEd0RyVVo4QVEtRkNIYnVlN1E1MmFmM0dRWTZ6U1lQSFZlMWc4dDk5WjBvYkhIV3h0SHYyRnlSSFdzR0dZWDZrcUlVaEs1SjlBYy1UZ3N1MEhOSHp5eVFydERFSTBVRUp0WTRyMXMzLXFBTlMxb2t2SEpXeTh6Q2pRU2NjNHVMMlV1ejFMVnI5Rkh2azVCeEdyZmlyTjRr?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-10"
+      }
+     ],
+     "headlines": 27
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 12,
+     "sell_value": 51376970,
+     "score": -1,
+     "note": "Insiders sold $51,376,970 in the last 60 days (often routine, but worth knowing)"
+    }
+   },
+   "team_score": 76,
+   "team_verdict": "Strong"
   },
   {
    "symbol": "DIS",
@@ -2576,7 +3966,52 @@
     }
    ],
    "streak": 10,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=DIS"
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=DIS",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 72.1,
+     "support": 116.94,
+     "resistance": 133.17,
+     "room_to_resistance_pct": 0.6
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "Disney Earns 24 Golden Globe Award\u00ae Nominations",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SV1NpNmYyQW5LR2VScmRJRzBQUnE1ckZHX0xqUDU3SDM4ZmJJeTNHMnVVZmNHbXA3MXVwc3ZjTHJsWDBIWDhBb3B3cXZwZXNzR096N1FnR2ZfS2ZRb3MtSHVUUGpXRWtpNVhCTFdZRTk4YUhPUmNqd1FyOElNbXc?oc=5",
+       "publisher": "The Walt Disney Company",
+       "date": "2026-12-07"
+      },
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "Disney Leads Children & Family Emmy Award Nominations",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNzVUd3c4UGhnN25ySVhwNVdreVNIQWNzSjAwb19IMkxUQmtuaDc0c1Rqd2VESFZjVEIySnVkWWFtanJOS2xDWlBnZFJpUDA0cEM4ZDNRc0VxQlVRb0hMUjdjenQxRmJIYkRxcUtDUElnT0tEQmhrOHdJYndzY1djN25NQ3FmUG5aaUE?oc=5",
+       "publisher": "The Walt Disney Company",
+       "date": "2026-12-08"
+      }
+     ],
+     "headlines": 27
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 9,
+     "sell_value": 43171576,
+     "score": -1,
+     "note": "Insiders sold $43,171,576 in the last 60 days (often routine, but worth knowing)"
+    }
+   },
+   "team_score": 76,
+   "team_verdict": "Strong"
   },
   {
    "symbol": "ABBV",
@@ -2659,8 +4094,69 @@
      "publisher": "Motley Fool"
     }
    ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ABBV"
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ABBV",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 56.0,
+     "support": 283.54,
+     "resistance": 300.28,
+     "room_to_resistance_pct": 2.5
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "FDA / approval",
+       "weight": 2,
+       "title": "AbbVie, Genmab pause FDA filing for Epkinly combo in first-line DLBCL, seeking to confirm phase 3 win",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNU94cG9DazcwM0ZLQXhZNm1yV2NFdF81VjJENEtXZmZHSGUxc3lOMnZLUmZnaHpuZGp0cEF1NFF6WEE0dFJ0SnRrME9LUGdrakpVeFdYcDFQNThvcE5qeUJDUll3MWU3N1I0UmtRY3NJRFhCNjM1dEs3SHJNYnRONmN5T3VDUVljMDl4Z1NjVzRjWkJ0ajRqazNmZHF3ak95dkFnOUxaX2t3UTZPZGZjbFRGYzVGTGtm?oc=5",
+       "publisher": "Fierce Pharma",
+       "date": "2026-12-07"
+      },
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "AbbVie and Genmab Delay Epcoritamab Filing in DLBCL",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNjlKc3dOVnB6bWRGMkpaeHJHVENxbUlJMGpaVGk3V0xEYllldnFvWGVoNndQM2VBNTQxcVJScTNJczA4eWFhcUF2U1lrNHZXVWJ2WDVNYVp3S2RTSnh2MVJ5RGR6enNXdGxJUnR2clF2YmlFUTFYZDlHeWJ4cXRsNERVQlRtNDVWelhjZg?oc=5",
+       "publisher": "Targeted Oncology",
+       "date": "2026-12-07"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNDM3ZnJtR29rTGFWOTJKSHJ4VnRWWFBiU2Q2SkVrWXpFRDBPcVBJN0lEX1BCUGtPMGxiblNMVndWQzFYbjJralR5RHdKSGtRZEpMc2hhLUJNSExOdnJFQ3RLVG1VZXZrUU1GRTB0aFRwX0xQS2d1X0psTTVBNDJnZFEzTXFCLWZNajFYWERQY1g?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-10"
+      },
+      {
+       "kind": "FDA / approval",
+       "weight": 2,
+       "title": "Pharmalittle: We're reading about mixed results for an AbbVie drug, Capricor challenging the FDA, and more",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMVhYVDdWSFhtVjJycXZXNFBNMFRSZ1M0cDVGXy1RRmprNGVwWDdyM2pSY2FzUlRCM0txTkRBNkk2U3pZcEViWFg1NERVQzMtQWlCTFhQYVQ3SjNTaE9NbXc0SWtNVkIzWEFwSWJ2RjN2Q1BtOWdvRWozSEdadzdPYVI5X3VYaTc4YVA5YXVRQUtpb0lKOFlnRjVSQjF5QVB4Z0dFZVln?oc=5",
+       "publisher": "STAT",
+       "date": "2026-12-02"
+      }
+     ],
+     "headlines": 27
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 1,
+     "sell_value": 11925738,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 81,
+   "team_verdict": "Strong"
   },
   {
    "symbol": "LNG",
@@ -2743,8 +4239,61 @@
      "publisher": "Zacks"
     }
    ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=LNG"
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=LNG",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 60.5,
+     "support": 294.84,
+     "resistance": 329.58,
+     "room_to_resistance_pct": 2.7
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "FDA / approval",
+       "weight": 2,
+       "title": "Cheniere Energy (LNG) Stock May Trade At A Discount After Sabine Pass Expansion Approval",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMGxNOGhCdXJNc0NHVWFYOUZPRW1VTzdUSmxUSVozUVk5MzgyMm5KalhvVGhqQUlwV3d3TEJPWnZmRWRJdU11bHV6UWhMeEVGUmNSYW5DWkJxOEIzXzJ0ZFRZaFBlLTdoMkZOQTZ4MFdLZkFmejc4NVkwR0ZFTGxkVDhMN2FzcmlCY2JwdjhWdXo0ek5jNWswYnJR?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-03"
+      },
+      {
+       "kind": "FDA / approval",
+       "weight": 2,
+       "title": "Cheniere Energy wins DOE approval to boost LNG exports at Corpus Christi plant by 15.45%",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTnR5OGNQNnp1NU5OY1UxN2lSdzVFaDR5WXRXMGFsTUc1ODJCb1Frdzc1SHJRcFExay1oemNDclI1REhYV2JuX3d2OUt2c3pFeERrZW96bXlOblBvVXNmVEoxd1dFUlI0V1FyMkZ4Y0ZBdy1wTFJwZ2tORXZNMW1HWHpDS2g3R2gxajE5ZTdRYUItTlF2WGFpZnd3bU9Zd2s3?oc=5",
+       "publisher": "BIC Magazine",
+       "date": "2026-12-03"
+      },
+      {
+       "kind": "FDA / approval",
+       "weight": 2,
+       "title": "Cheniere Energy gets federal approval to increase LNG exports from Corpus Christi facility",
+       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQbXB0SXdJNkZZSzk4SmcyYzF2ZTkyVmQxaExkbHhycWFqTG5oYWo3eEc1bm1XQTliSFBpbW9nY2ZDUU9DQ0RsemtGRktOc0FINFN3RkJCcUZtNl96NENkM25nQUFKVE9QNmxHLWxSbGVDTzhHNEZVYURmZlBKVWg4cHhnS3VpSEY0VDhzTHc2ZXRJRlBDRksycm1wNmowZXpsOFZ5enBQSEhkM2xPdU81VUFBUC1ZZkN4T0d2dzlJZ1VPamRLS1gybmtHX0ZrYmtmRDVyMTNUTlNHODJSY054NVp1el9peF9JTEs3eE05SVFGVzgyX0RvMWlCMlVkMXVXQnBab0xsNVdyX1M3QXdxUTRhM2ZPQQ?oc=5",
+       "publisher": "KRIS 6 News Corpus Christi",
+       "date": "2026-12-03"
+      }
+     ],
+     "headlines": 27
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 0,
+     "sell_value": 0,
+     "score": 0,
+     "note": null
+    }
+   },
+   "team_score": 80,
+   "team_verdict": "Strong"
   }
  ],
  "since_last": {
@@ -2906,6 +4455,226 @@
    }
   }
  },
+ "team": {
+  "agents": [
+   {
+    "key": "scout",
+    "label": "Scout",
+    "job": "Scans the news for upcoming launches, FDA decisions, deals and red flags",
+    "ok": true,
+    "seconds": 2.5,
+    "error": null,
+    "covered": 31
+   },
+   {
+    "key": "chartist",
+    "label": "Chartist",
+    "job": "Reads each pick's chart: trend, floors and ceilings, overbought, breakouts",
+    "ok": true,
+    "seconds": 0.0,
+    "error": null,
+    "covered": 31
+   },
+   {
+    "key": "insider",
+    "label": "Insider Watch",
+    "job": "Flags executives buying their own company's stock",
+    "ok": true,
+    "seconds": 0.5,
+    "error": null,
+    "covered": 31
+   },
+   {
+    "key": "risk",
+    "label": "Risk Manager",
+    "job": "Reads the market's weather and limits how much the Trader can buy",
+    "ok": true,
+    "seconds": 0.0,
+    "error": null
+   },
+   {
+    "key": "trader",
+    "label": "Trader",
+    "job": "Combines everyone's views into a team score and runs the Team bot",
+    "ok": true,
+    "seconds": 0.0,
+    "error": null
+   },
+   {
+    "key": "coach",
+    "label": "Coach",
+    "job": "Checks whose calls worked and adjusts how much each agent counts",
+    "ok": true,
+    "seconds": 0.0,
+    "error": null
+   }
+  ],
+  "problems": [],
+  "weather": {
+   "mood": "stormy",
+   "vix": 26.2,
+   "max_new_buys": 1,
+   "max_per_sector": 2,
+   "notes": [
+    "S&P 500 is below its 50-day average (downtrend)",
+    "S&P 500 is 7.1% off its recent high",
+    "Fear index (VIX) is high at 26"
+   ]
+  },
+  "coach": {
+   "min_n": 20,
+   "agents": {
+    "chart": {
+     "label": "Chartist",
+     "n_positive": 0,
+     "n_rest": 0,
+     "avg_positive": null,
+     "avg_rest": null,
+     "status": "learning",
+     "note": "Still learning: needs about 40 more graded picks before judging Chartist",
+     "weight": 1.0
+    },
+    "scout": {
+     "label": "Scout",
+     "n_positive": 0,
+     "n_rest": 0,
+     "avg_positive": null,
+     "avg_rest": null,
+     "status": "learning",
+     "note": "Still learning: needs about 40 more graded picks before judging Scout",
+     "weight": 1.0
+    },
+    "insider": {
+     "label": "Insider Watch",
+     "n_positive": 0,
+     "n_rest": 0,
+     "avg_positive": null,
+     "avg_rest": null,
+     "status": "learning",
+     "note": "Still learning: needs about 40 more graded picks before judging Insider Watch",
+     "weight": 1.0
+    }
+   },
+   "weights": {
+    "chart": 1.0,
+    "scout": 1.0,
+    "insider": 1.0
+   }
+  },
+  "plan": {
+   "buy_list": [
+    {
+     "symbol": "TRGP",
+     "name": "Targa Resources, Inc.",
+     "score": 88,
+     "sector": "Energy",
+     "from_list": "steady"
+    }
+   ],
+   "skipped_for_diversity": [],
+   "top": [
+    {
+     "symbol": "TRGP",
+     "name": "Targa Resources, Inc.",
+     "team_score": 88,
+     "verdict": "Strong",
+     "leia_score": 72,
+     "from_list": "steady"
+    },
+    {
+     "symbol": "VKTX",
+     "name": "Viking Therapeutics, Inc.",
+     "team_score": 86,
+     "verdict": "Strong",
+     "leia_score": 76,
+     "from_list": "short-term"
+    },
+    {
+     "symbol": "ARGX",
+     "name": "argenx SE",
+     "team_score": 85,
+     "verdict": "Strong",
+     "leia_score": 69,
+     "from_list": "steady"
+    },
+    {
+     "symbol": "SN",
+     "name": "SharkNinja, Inc.",
+     "team_score": 84,
+     "verdict": "Strong",
+     "leia_score": 68,
+     "from_list": "steady"
+    },
+    {
+     "symbol": "OMC",
+     "name": "Omnicom Group Inc.",
+     "team_score": 84,
+     "verdict": "Strong",
+     "leia_score": 68,
+     "from_list": "steady"
+    },
+    {
+     "symbol": "ABBV",
+     "name": "AbbVie Inc.",
+     "team_score": 81,
+     "verdict": "Strong",
+     "leia_score": 65,
+     "from_list": "steady"
+    },
+    {
+     "symbol": "LNG",
+     "name": "Cheniere Energy, Inc.",
+     "team_score": 80,
+     "verdict": "Strong",
+     "leia_score": 64,
+     "from_list": "steady"
+    },
+    {
+     "symbol": "BBIO",
+     "name": "BridgeBio Pharma, Inc.",
+     "team_score": 77,
+     "verdict": "Strong",
+     "leia_score": 66,
+     "from_list": "steady"
+    },
+    {
+     "symbol": "DIS",
+     "name": "Walt Disney Company (The)",
+     "team_score": 76,
+     "verdict": "Strong",
+     "leia_score": 65,
+     "from_list": "steady"
+    },
+    {
+     "symbol": "REGN",
+     "name": "Regeneron Pharmaceuticals, Inc.",
+     "team_score": 76,
+     "verdict": "Strong",
+     "leia_score": 65,
+     "from_list": "steady"
+    }
+   ]
+  },
+  "report": [
+   "6 of 6 agents reported in. Data is fresh.",
+   "Risk Manager: market is stormy, so the Trader may make up to 1 new buys today.",
+   "Chartist: 21 picks look healthy on the chart, 2 look shaky.",
+   "Scout: possible catalysts at VKTX (takeover), VNDA (takeover), GLUE (trial results), MATW (deal / contract), LAES (takeover).",
+   "Scout red flags: MBX (trouble), BIOA (trouble), LCID (trouble), INN (trouble).",
+   "Insider Watch: executives bought stock at UPBD.",
+   "Trader: the team's top pick is TRGP (team score 88).",
+   "Coach: still gathering results before judging anyone."
+  ]
+ },
+ "team_buys": [
+  {
+   "symbol": "TRGP",
+   "name": "Targa Resources, Inc.",
+   "score": 88,
+   "sector": "Energy",
+   "from_list": "steady"
+  }
+ ],
  "earnings": [],
  "disclaimer": "Leia ranks setups from public data; she does not predict prices and this is not financial advice. Short-term trading is risky and most picks with big upside carry matching downside.",
  "paper": {
@@ -2919,6 +4688,7 @@
     "cash": 0.0,
     "return_pct": 3.33,
     "spy_return_pct": -4.01,
+    "start_date": "2026-12-01",
     "trades": 9,
     "win_rate": 55.6,
     "positions": [
@@ -3058,6 +4828,7 @@
     "cash": 0.0,
     "return_pct": -0.62,
     "spy_return_pct": -4.01,
+    "start_date": "2026-12-01",
     "trades": 0,
     "win_rate": null,
     "positions": [
@@ -3105,6 +4876,29 @@
       "stop": 42.2432,
       "target": 56.3243,
       "since": "2026-12-01"
+     }
+    ],
+    "recent": []
+   },
+   "team": {
+    "label": "Team bot",
+    "about": "Buys what the agent team agrees on, within the Risk Manager's limits. Sells at -8%, +15%, or after 10 trading days.",
+    "equity": 999.0,
+    "cash": 0.0,
+    "return_pct": -0.1,
+    "spy_return_pct": 0.0,
+    "start_date": "2026-12-10",
+    "trades": 0,
+    "win_rate": null,
+    "positions": [
+     {
+      "symbol": "TRGP",
+      "entry": 307.9076,
+      "last": 307.6,
+      "pct": -0.1,
+      "stop": 283.275,
+      "target": 354.0937,
+      "since": "2026-12-10"
      }
     ],
     "recent": []
@@ -3163,6 +4957,7 @@
     "date": "2026-12-10",
     "fast": 1033.26,
     "steady": 993.8,
+    "team": 999.0,
     "spy": 959.86
    }
   ],

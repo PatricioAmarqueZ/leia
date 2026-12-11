@@ -161,7 +161,9 @@
      "pnl_pct": -7.09
     }
    ],
-   "last_buy_session": "2026-12-10"
+   "last_buy_session": "2026-12-10",
+   "start_date": "2026-12-01",
+   "spy_start": 732.9199829101562
   },
   "steady": {
    "cash": 0.0,
@@ -233,7 +235,32 @@
     }
    ],
    "closed": [],
-   "last_buy_session": "2026-12-10"
+   "last_buy_session": "2026-12-10",
+   "start_date": "2026-12-01",
+   "spy_start": 732.9199829101562
+  },
+  "team": {
+   "cash": 0.0,
+   "positions": [
+    {
+     "symbol": "TRGP",
+     "name": "Targa Resources, Inc.",
+     "qty": 3.247728,
+     "entry": 307.9076,
+     "cost": 1000.0,
+     "entry_date": "2026-12-10",
+     "bought_at": "2026-12-11",
+     "stop": 283.275,
+     "target": 354.0937,
+     "score": 88,
+     "sector": "Energy",
+     "last_price": 307.6
+    }
+   ],
+   "closed": [],
+   "last_buy_session": "2026-12-10",
+   "start_date": "2026-12-10",
+   "spy_start": 703.5
   }
  },
  "history": [
@@ -289,9 +316,11 @@
    "date": "2026-12-10",
    "fast": 1033.26,
    "steady": 993.8,
+   "team": 999.0,
    "spy": 959.86
   }
  ],
  "start_date": "2026-12-01",
- "spy_start": 732.9199829101562
+ "spy_start": 732.9199829101562,
+ "spy_now": 703.5
 }
