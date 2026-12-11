@@ -1,11 +1,11 @@
 {
  "assistant": "Leia",
- "generated_at": "2026-12-11T01:16:31.516268-05:00",
+ "generated_at": "2026-12-11T01:20:58.220728-05:00",
  "date": "2026-12-11",
  "market_state": "PREPRE",
- "universe_size": 2768,
+ "universe_size": 2763,
  "greeting": "Good morning. Leia here. Markets are closed, so this is your look ahead.",
- "summary": "I've been through 2,768 stocks. 20 short-term setups made the cut, led by VKTX with a score of 76. For steadier holds, U tops the list.",
+ "summary": "I've been through 2,763 stocks. 20 short-term setups made the cut, led by VKTX with a score of 76. For steadier holds, U tops the list.",
  "market": {
   "S&P 500": {
    "price": 703.5,
@@ -156,7 +156,8 @@
        "date": "2026-12-09"
       }
      ],
-     "headlines": 27
+     "headlines": 27,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
@@ -164,7 +165,8 @@
      "sells": 0,
      "sell_value": 0,
      "score": 0,
-     "note": null
+     "note": null,
+     "source": "SEC"
     }
    },
    "team_score": 86,
@@ -306,18 +308,20 @@
        "date": "2026-12-10"
       }
      ],
-     "headlines": 27
+     "headlines": 27,
+     "filings": 0
     },
     "insider": {
-     "buys": 0,
-     "buy_value": 0,
+     "buys": 3,
+     "buy_value": 38094,
      "sells": 0,
      "sell_value": 0,
-     "score": 0,
-     "note": null
+     "score": 1,
+     "note": "1 insider bought $38,094 on the open market in the last 60 days: Duncan Charles Cliff (Director)",
+     "source": "SEC"
     }
    },
-   "team_score": 72,
+   "team_score": 77,
    "team_verdict": "Strong"
   },
   {
@@ -447,7 +451,8 @@
        "date": "2026-12-07"
       }
      ],
-     "headlines": 21
+     "headlines": 21,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
@@ -455,7 +460,8 @@
      "sells": 0,
      "sell_value": 0,
      "score": 0,
-     "note": null
+     "note": null,
+     "source": "SEC"
     }
    },
    "team_score": 63,
@@ -561,8 +567,16 @@
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 1,
+     "score": 2,
      "catalysts": [
+      {
+       "kind": "SEC filing",
+       "weight": 1,
+       "title": "Signed a major agreement (8-K item 1.01)",
+       "url": "https://www.sec.gov/Archives/edgar/data/63296/000006329626000158/0000063296-26-000158-index.htm",
+       "publisher": "SEC EDGAR",
+       "date": "2026-12-10"
+      },
       {
        "kind": "Deal / contract",
        "weight": 1,
@@ -572,7 +586,8 @@
        "date": "2026-12-10"
       }
      ],
-     "headlines": 9
+     "headlines": 9,
+     "filings": 1
     },
     "insider": {
      "buys": 0,
@@ -580,11 +595,12 @@
      "sells": 1,
      "sell_value": 266892,
      "score": 0,
-     "note": null
+     "note": null,
+     "source": "SEC"
     }
    },
-   "team_score": 69,
-   "team_verdict": "Worth a look"
+   "team_score": 74,
+   "team_verdict": "Strong"
   },
   {
    "symbol": "MBX",
@@ -602,7 +618,7 @@
    "reasons": [
     "Up 2.6% day + after-hours",
     "Trading 3.7x its normal volume, so real money is behind the move",
-    "Within 3.2% of its 52-week high",
+    "Within 3.3% of its 52-week high",
     "Uptrend intact: above both its 50-day and 200-day averages",
     "Momentum: up 44% over the past month"
    ],
@@ -713,15 +729,16 @@
        "date": "2026-12-09"
       },
       {
-       "kind": "Trial results",
-       "weight": 1,
-       "title": "Why Shares in MBX Biosciences Surged More Than 60% on Weight-Loss Drug Trial Results",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQb0p1cWlfNF9oTHVHeTRnYkhUUzI1alRDQ2gyVXUwQkRzS3FFeWI0VVh0a0pnMEtfdWtxZ0IxX0d4dWRlTE1reExRRF9xVkl4eUh6Y3gzWUdpTjlYYk5LdEp0bDYwQ1VPcExxZHdhRjFvelhMS3ROR3pKT3NMYVFVWUNNX3QzaXdvSkF6V1NWa25jRVhMU0ZZZENTUzMyTnYyVzZWNmdrWQ?oc=5",
-       "publisher": "Nasdaq",
+       "kind": "Share offering",
+       "weight": -1,
+       "title": "Filed to sell new shares (424B5): can dilute holders",
+       "url": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526492244/0001193125-26-492244-index.htm",
+       "publisher": "SEC EDGAR",
        "date": "2026-12-09"
       }
      ],
-     "headlines": 27
+     "headlines": 27,
+     "filings": 2
     },
     "insider": {
      "buys": 0,
@@ -729,7 +746,8 @@
      "sells": 2,
      "sell_value": 288361,
      "score": 0,
-     "note": null
+     "note": null,
+     "source": "SEC"
     }
    },
    "team_score": 53,
@@ -846,7 +864,8 @@
        "date": null
       }
      ],
-     "headlines": 11
+     "headlines": 11,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
@@ -854,7 +873,8 @@
      "sells": 0,
      "sell_value": 0,
      "score": 0,
-     "note": null
+     "note": null,
+     "source": "SEC"
     }
    },
    "team_score": 37,
@@ -963,7 +983,8 @@
     "scout": {
      "score": 0,
      "catalysts": [],
-     "headlines": 27
+     "headlines": 27,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
@@ -971,7 +992,8 @@
      "sells": 1,
      "sell_value": 136320,
      "score": 0,
-     "note": null
+     "note": null,
+     "source": "SEC"
     }
    },
    "team_score": 46,
@@ -1102,15 +1124,17 @@
        "date": "2026-12-03"
       }
      ],
-     "headlines": 27
+     "headlines": 27,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
      "buy_value": 0,
-     "sells": 1,
-     "sell_value": 48328,
+     "sells": 0,
+     "sell_value": 0,
      "score": 0,
-     "note": null
+     "note": null,
+     "source": "SEC"
     }
    },
    "team_score": 53,
@@ -1229,9 +1253,18 @@
        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdnBvNDhvdjZ0TDJ6TnR6WG9HUG1UR2g0MVBkZ0o1RjJnTTlwTTNDbGNGdGdMRDdzUkIxeThOQlplanhGTUhUa2hHLUFGYXVHcHdKZnlzRG1FYkhWYzlBLVMyNERpZU9GejFpZGVYNEtsMEdDUDN1XzZTUDE1R2lnaDhhTzhCUE9KdHJwU3RscTQ5UlZMczdGaG9qcWx5blIwV0E2S2p1Zk9IZXlVd1pyNDlSRWxTc0EtRE80ZGdrNXd1eHlR?oc=5",
        "publisher": "Seeking Alpha",
        "date": "2026-12-09"
+      },
+      {
+       "kind": "SEC filing",
+       "weight": 0,
+       "title": "Company announcement (8-K item 7.01)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1524358/000152435826000044/0001524358-26-000044-index.htm",
+       "publisher": "SEC EDGAR",
+       "date": "2026-12-09"
       }
      ],
-     "headlines": 27
+     "headlines": 27,
+     "filings": 1
     },
     "insider": {
      "buys": 0,
@@ -1239,7 +1272,8 @@
      "sells": 0,
      "sell_value": 0,
      "score": 0,
-     "note": null
+     "note": null,
+     "source": "SEC"
     }
    },
    "team_score": 65,
@@ -1361,20 +1395,30 @@
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcW9UeWluZVBmTnNrRWJTcHlYYk5RblJGNnlrR003cVJXc0dWR3k0ejNQMXB5Uks3YVRpNEpBRzdsdTBCbXBPWjRDc1VFSzVJVEhab0V3eHk4SjYzQzAxWTdCXzlGdFlCVmlPZFN6ZFlBRHZ1SnFiOVRVekNpQXVtNlE0dHk1QjBXNUVLUHVrRFliaWZkdENEbXlRc05ZUzJxUkszQg?oc=5",
        "publisher": "Seeking Alpha",
        "date": "2026-12-09"
+      },
+      {
+       "kind": "SEC filing",
+       "weight": 0,
+       "title": "Company announcement (8-K item 7.01)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/0001628280-26-077939-index.htm",
+       "publisher": "SEC EDGAR",
+       "date": "2026-12-08"
       }
      ],
-     "headlines": 27
+     "headlines": 27,
+     "filings": 1
     },
     "insider": {
      "buys": 0,
      "buy_value": 0,
-     "sells": 2,
-     "sell_value": 1168869,
-     "score": 0,
-     "note": null
+     "sells": 4,
+     "sell_value": 9311089,
+     "score": -1,
+     "note": "Insiders sold $9,311,089 in the last 60 days (often routine, but worth knowing)",
+     "source": "SEC"
     }
    },
-   "team_score": 59,
+   "team_score": 54,
    "team_verdict": "Worth a look"
   },
   {
@@ -1478,15 +1522,17 @@
     "scout": {
      "score": 0,
      "catalysts": [],
-     "headlines": 15
+     "headlines": 15,
+     "filings": 0
     },
     "insider": {
-     "buys": 11,
-     "buy_value": 2138509,
+     "buys": 7,
+     "buy_value": 1641905,
      "sells": 0,
      "sell_value": 0,
      "score": 2,
-     "note": "9 insiders bought $2,138,509 of stock in the last 60 days (latest: Lewis Harold G, Director)"
+     "note": "6 insiders bought $1,641,905 on the open market in the last 60 days: Lewis Harold G (Director), Jain Charu (Director)",
+     "source": "SEC"
     }
    },
    "team_score": 56,
@@ -1594,14 +1640,6 @@
      "score": 2,
      "catalysts": [
       {
-       "kind": "Deal / contract",
-       "weight": 1,
-       "title": "Booz Allen Hamilton picks up 9% alongside $9.41M Air Force contract modification (BAH:NYSE)",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRHl3bEsxUGwwX1V1UjBJaDQwbWRMRU5aTjZoV2dMV0RlSDloYzMwRkh5dUdEQThpR0lySXJtX2VYeW4xdVl1RHN3c1NPX2QteVZyQVFmZ1hWcEFvR1ZVeDRCeGRzQzlwcFpNYngzUjZEY1pIMzhjQ3JOZEdNdmJUbnlmcTFnQUhLeEhvbjRpaTh6VkxRUVZjdmh0Tk5sWGNsY0N0UFNZOUJMNEc5R3lGWTJiMUphUlVmZnVMRGphLVpsdw?oc=5",
-       "publisher": "Seeking Alpha",
-       "date": "2026-12-03"
-      },
-      {
        "kind": "Upgrade",
        "weight": 1,
        "title": "TD Cowen maintains Booz Allen Hamilton at Buy, raises price target to $120 from $95",
@@ -1624,9 +1662,18 @@
        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTkExejFDSkp3aFpsUU93WUFlNUxoYWwtMUc2TEcxT0ZZUmNpbjhvMnVvRlpwT3lCOHBhTnF5QmlneGtHNkxLZGxoYTAtZnluV2hiLS1TcjhlalpLbXJhOXNxRmFrcG0xdUZmRTRHYXJBLThkM2RXUHhpRXc4NkdIaDl4Uk12Y2RsSEZBTXY3bkV5MTFTaDd1UXR2SGVEWkhueWNRbmFUX3o?oc=5",
        "publisher": "\u5bcc\u9014\u725b\u725b",
        "date": "2026-12-08"
+      },
+      {
+       "kind": "Launch",
+       "weight": 1,
+       "title": "Booz Allen Hamilton Holding Corporation Releases the Defensive Frontier: Ai as the Defender and Introduces the Booz Allen Cyber Defense Index",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQnZreXpIbm5DN2V2VVdyQ01WMWpnYkJsSXBCWFpMWmY2Rlhqb1dYM1VDcVh3YXhKZUJ6dGZMRlVMSzFhbllkRks5MkVxZTJIZ1NjY3lzWFVWMWg2d3pQT205Zk1LZnh2NFl3RDBGVUxpZXN5eVRoQWFoNjdaWWZuemlBVmEteU9NNE5kdWR2bTljWGhPcVpGaDFiSW5LUjRWX3JHUEZPZmFWR2o3bG80M09HLWVvUUIyS2pZNHBnWHVEcHVfX0hGbmxwZjFpZFBkMHBXOTk4ODhINjM5cTV3YzdJcV84UUU?oc=5",
+       "publisher": "marketscreener.com",
+       "date": "2026-12-09"
       }
      ],
-     "headlines": 27
+     "headlines": 27,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
@@ -1634,7 +1681,8 @@
      "sells": 2,
      "sell_value": 324913,
      "score": 0,
-     "note": null
+     "note": null,
+     "source": "SEC"
     }
    },
    "team_score": 49,
@@ -1755,18 +1803,20 @@
        "date": "2026-12-01"
       }
      ],
-     "headlines": 16
+     "headlines": 16,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
      "buy_value": 0,
-     "sells": 0,
-     "sell_value": 0,
-     "score": 0,
-     "note": null
+     "sells": 7,
+     "sell_value": 54143797,
+     "score": -1,
+     "note": "Insiders sold $54,143,797 in the last 60 days (often routine, but worth knowing)",
+     "source": "SEC"
     }
    },
-   "team_score": 55,
+   "team_score": 50,
    "team_verdict": "Worth a look"
   },
   {
@@ -1879,18 +1929,20 @@
        "date": "2026-12-04"
       }
      ],
-     "headlines": 9
+     "headlines": 8,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
      "buy_value": 0,
-     "sells": 2,
+     "sells": 4,
      "sell_value": 6602703,
-     "score": 0,
-     "note": null
+     "score": -1,
+     "note": "Insiders sold $6,602,703 in the last 60 days (often routine, but worth knowing)",
+     "source": "SEC"
     }
    },
-   "team_score": 56,
+   "team_score": 51,
    "team_verdict": "Worth a look"
   },
   {
@@ -1993,7 +2045,8 @@
     "scout": {
      "score": 0,
      "catalysts": [],
-     "headlines": 27
+     "headlines": 27,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
@@ -2001,7 +2054,8 @@
      "sells": 0,
      "sell_value": 0,
      "score": 0,
-     "note": null
+     "note": null,
+     "source": "SEC"
     }
    },
    "team_score": 50,
@@ -2142,7 +2196,8 @@
        "date": "2026-12-09"
       }
      ],
-     "headlines": 27
+     "headlines": 27,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
@@ -2150,7 +2205,8 @@
      "sells": 2,
      "sell_value": 5830,
      "score": 0,
-     "note": null
+     "note": null,
+     "source": "SEC"
     }
    },
    "team_score": 43,
@@ -2289,7 +2345,8 @@
        "date": "2026-12-08"
       }
      ],
-     "headlines": 27
+     "headlines": 27,
+     "filings": 1
     },
     "insider": {
      "buys": 0,
@@ -2297,7 +2354,8 @@
      "sells": 0,
      "sell_value": 0,
      "score": 0,
-     "note": null
+     "note": null,
+     "source": "SEC"
     }
    },
    "team_score": 47,
@@ -2434,7 +2492,8 @@
        "date": "2026-12-04"
       }
      ],
-     "headlines": 13
+     "headlines": 12,
+     "filings": 3
     },
     "insider": {
      "buys": 0,
@@ -2442,7 +2501,8 @@
      "sells": 0,
      "sell_value": 0,
      "score": 0,
-     "note": null
+     "note": null,
+     "source": "SEC"
     }
    },
    "team_score": 32,
@@ -2546,8 +2606,16 @@
      "room_to_resistance_pct": 9.8
     },
     "scout": {
-     "score": 1,
+     "score": 2,
      "catalysts": [
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "Criteo (CRTO) CFO McGogney says 389 shares were sold automatically to cover taxes on equity awards.",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUTNOd1N3TjliNzVfSnVyV1lLd0lvUnVia1ptbC0zdXUycV96d1dMRHBSZGswUExlVmpRZ21XNldmVGw5THBnS2FWUUh5UUZreU9DaXlzUkFiQ0ktTVJHdlVrVU12alJlZElaRG13LWhWVlRLZTl0QUx3OGt5MGMzVGxlclYzMVBVcGpPVXVQMTI?oc=5",
+       "publisher": "Stock Titan",
+       "date": "2026-12-01"
+      },
       {
        "kind": "Deal / contract",
        "weight": 1,
@@ -2557,19 +2625,21 @@
        "date": "2026-12-02"
       }
      ],
-     "headlines": 11
+     "headlines": 12,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
      "buy_value": 0,
-     "sells": 3,
-     "sell_value": 106602,
+     "sells": 8,
+     "sell_value": 134226,
      "score": 0,
-     "note": null
+     "note": null,
+     "source": "SEC"
     }
    },
-   "team_score": 47,
-   "team_verdict": "Weak"
+   "team_score": 52,
+   "team_verdict": "Worth a look"
   },
   {
    "symbol": "DIS",
@@ -2682,21 +2752,39 @@
        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNzVUd3c4UGhnN25ySVhwNVdreVNIQWNzSjAwb19IMkxUQmtuaDc0c1Rqd2VESFZjVEIySnVkWWFtanJOS2xDWlBnZFJpUDA0cEM4ZDNRc0VxQlVRb0hMUjdjenQxRmJIYkRxcUtDUElnT0tEQmhrOHdJYndzY1djN25NQ3FmUG5aaUE?oc=5",
        "publisher": "The Walt Disney Company",
        "date": "2026-12-08"
+      },
+      {
+       "kind": "SEC filing",
+       "weight": 0,
+       "title": "Leadership change (8-K item 5.02)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000074/0001744489-26-000074-index.htm",
+       "publisher": "SEC EDGAR",
+       "date": "2026-12-03"
+      },
+      {
+       "kind": "SEC filing",
+       "weight": 0,
+       "title": "Leadership change (8-K item 5.02)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000073/0001744489-26-000073-index.htm",
+       "publisher": "SEC EDGAR",
+       "date": "2026-12-03"
       }
      ],
-     "headlines": 27
+     "headlines": 27,
+     "filings": 2
     },
     "insider": {
      "buys": 0,
      "buy_value": 0,
-     "sells": 9,
-     "sell_value": 43171576,
-     "score": -1,
-     "note": "Insiders sold $43,171,576 in the last 60 days (often routine, but worth knowing)"
+     "sells": 2,
+     "sell_value": 633132,
+     "score": 0,
+     "note": null,
+     "source": "SEC"
     }
    },
-   "team_score": 46,
-   "team_verdict": "Weak"
+   "team_score": 51,
+   "team_verdict": "Worth a look"
   }
  ],
  "core": [
@@ -2798,15 +2886,17 @@
     "scout": {
      "score": 0,
      "catalysts": [],
-     "headlines": 27
+     "headlines": 27,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
      "buy_value": 0,
-     "sells": 5,
+     "sells": 27,
      "sell_value": 16500723,
      "score": -1,
-     "note": "Insiders sold $16,500,723 in the last 60 days (often routine, but worth knowing)"
+     "note": "Insiders sold $16,500,723 in the last 60 days (often routine, but worth knowing)",
+     "source": "SEC"
     }
    },
    "team_score": 73,
@@ -2918,15 +3008,17 @@
        "date": "2026-12-09"
       }
      ],
-     "headlines": 27
+     "headlines": 27,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
      "buy_value": 0,
-     "sells": 10,
-     "sell_value": 55302288,
+     "sells": 13,
+     "sell_value": 19177367,
      "score": -1,
-     "note": "Insiders sold $55,302,288 in the last 60 days (often routine, but worth knowing)"
+     "note": "Insiders sold $19,177,367 in the last 60 days (often routine, but worth knowing)",
+     "source": "SEC"
     }
    },
    "team_score": 72,
@@ -3057,13 +3149,14 @@
       {
        "kind": "Upgrade",
        "weight": 1,
-       "title": "Barclays maintains Targa Resources at Overweight, raises price target to $311 from $294",
-       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR09DeG1fQV9hV0szb3JkUDhkbUM3bHVZeWVHWjBlaklEOTl0MGFWUWUzSUI1MmpYYmFKY1dOV09MLXdtNFp6cUx3QlhwSG5HRmhlN0dSQUcwYVgtMVVVams5RVRMVjFjaUY0b2gxRkctbEF0eVVpRjBIVTA0UXFKOXV3dVZHS1Z1Z1J1dWNlX2F5UUw5VGJsM2YxWDQ2UGJqR2kzLXdpUlB1MWNRRS1QQ1BHOTkxLXFIakIwckMtUU9sRFBLUkQ0bFhEZ2FPdGFDMm1nYWh6S3ZWSkNkanNR?oc=5",
+       "title": "Wells Fargo maintains Targa Resources at Overweight, raises price target to $337 from $330",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNGxDdmhkWTJlV3g5WVRpU19BamR2cU5jZEs4SUF1Q3l1TnhPN2c3b21UZGV6N0hLSDQxZnRsNkZNTHVOOEFFaU93aWVCNDJ2Rm9ST1o5TkdkMFg5cGhneHg1U1REYVBYLXhxSWNDUXBzLUhVdFRRN1dyT1RMVnlYeXBRSWtJdl9Xck51YlVYRTY3LUZ4QkQzYVN3WEk4cFBtMWpEVVVKaFZqNVhTTndqcVFHcGtpTm9rMmV1QW40bDA3THlzWEtMbnNCYllPZTRzSjhvakM2ZzZfOE1HSU01VFdRRQ?oc=5",
        "publisher": "TradingView",
-       "date": "2026-12-01"
+       "date": "2026-12-02"
       }
      ],
-     "headlines": 27
+     "headlines": 27,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
@@ -3071,7 +3164,8 @@
      "sells": 0,
      "sell_value": 0,
      "score": 0,
-     "note": null
+     "note": null,
+     "source": "SEC"
     }
    },
    "team_score": 88,
@@ -3177,18 +3271,20 @@
     "scout": {
      "score": 0,
      "catalysts": [],
-     "headlines": 19
+     "headlines": 20,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
      "buy_value": 0,
-     "sells": 5,
-     "sell_value": 3578774,
-     "score": 0,
-     "note": null
+     "sells": 23,
+     "sell_value": 14840906,
+     "score": -1,
+     "note": "Insiders sold $14,840,906 in the last 60 days (often routine, but worth knowing)",
+     "source": "SEC"
     }
    },
-   "team_score": 75,
+   "team_score": 70,
    "team_verdict": "Strong"
   },
   {
@@ -3322,13 +3418,17 @@
        "date": null
       }
      ],
-     "headlines": 19
+     "headlines": 19,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
+     "buy_value": 0,
      "sells": 0,
+     "sell_value": 0,
      "score": 0,
-     "note": null
+     "note": null,
+     "source": "SEC"
     }
    },
    "team_score": 85,
@@ -3442,6 +3542,14 @@
        "date": "2026-12-01"
       },
       {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Stifel Maintains SharkNinja(SN.US) With Buy Rating, Raises Target Price to $290",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY202N2N6Z2NyaFk5TDJyU3BOQUp2SlRhd19EYzFyTGJadzZVUXZ4VWdXUnNvMDRMQ19VTkR0VDVrMFo3NU1Sckh1V2FVLWdFZ2lQbWpCSGczSkw4WGZFT3U1a3VQVDhtSjk0Y2k4ZEstQXl2Skh0RDBxWnh0NFN2a0o1cHliVzNRbjZpVHJ2RXJVdFJXdnZHbW1mVXFha1JWUFlYVnBneTI4VVBBdFBLcHN3?oc=5",
+       "publisher": "Moomoo",
+       "date": "2026-12-07"
+      },
+      {
        "kind": "Deal / contract",
        "weight": 1,
        "title": "SharkNinja, Inc. Announces Partnership With Truemed To Offer HSA And FSA Payment Options On Select Products",
@@ -3450,16 +3558,20 @@
        "date": "2026-12-09"
       }
      ],
-     "headlines": 27
+     "headlines": 27,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
-     "sells": 0,
-     "score": 0,
-     "note": null
+     "buy_value": 0,
+     "sells": 41,
+     "sell_value": 228567839,
+     "score": -1,
+     "note": "Insiders sold $228,567,839 in the last 60 days (often routine, but worth knowing)",
+     "source": "SEC"
     }
    },
-   "team_score": 84,
+   "team_score": 79,
    "team_verdict": "Strong"
   },
   {
@@ -3593,7 +3705,8 @@
        "date": "2026-12-03"
       }
      ],
-     "headlines": 27
+     "headlines": 27,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
@@ -3601,7 +3714,8 @@
      "sells": 1,
      "sell_value": 61280,
      "score": 0,
-     "note": null
+     "note": null,
+     "source": "SEC"
     }
    },
    "team_score": 84,
@@ -3707,17 +3821,17 @@
       {
        "kind": "Upgrade",
        "weight": 1,
-       "title": "Wells Fargo Maintains BridgeBio Pharma(BBIO.US) With Buy Rating, Raises Target Price to $123",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeWtMZlpwTk1xal9BNVhjUkRYZl9nSVB1XzR2WS1pUXlCWTdpazh5NXh6d0d2enZqZGk0RjR4MldBMGtvTzVFazQ1TEZTdDNxelVaT3lKRzM5aHk4dDhYb0ZJMG5TZGhKZkZQLW9Pa21IaFRFT2NzdDlvOHdVeE9UZVhnek9qYVNYM1VBazFpVjE2bDA3OWN6YXR0QXpjRDFPdGZRTVNkc1hYRWJWeUhJZHR3?oc=5",
-       "publisher": "Moomoo",
+       "title": "Wells Fargo maintains BridgeBio Pharma at Overweight, raises price target to $123 from $116",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTklMNmQtaFFjblRlMEd5Mnl3UUU4TEVydVVBVkVmTm1Wd2s5bGFpOTBwdks5VFVxLTJiWE9PQzVQZkhFcWczaVpKX0hVQ0s1eC1jbnBXN3drenB2aTRfVWZVV2RreXh4cG1GMm5jYVpDUWNZd0lRVzU4LXdDQkxBZGdZQ05MdGxJWVQxbGlNVm90SUdueHB1MkJPbFFJZlpnNWR2aGJHQlNwS1JuUVlERjZtTE9HZ0JhTDJGYkJxWWtWSWFTS2NMQm14d2haSTBEUkowV29tWkhBZUJVTUR1eUdRZkE?oc=5",
+       "publisher": "TradingView",
        "date": "2026-12-04"
       },
       {
        "kind": "Upgrade",
        "weight": 1,
-       "title": "Wells Fargo maintains BridgeBio Pharma at Overweight, raises price target to $123 from $116",
-       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTklMNmQtaFFjblRlMEd5Mnl3UUU4TEVydVVBVkVmTm1Wd2s5bGFpOTBwdks5VFVxLTJiWE9PQzVQZkhFcWczaVpKX0hVQ0s1eC1jbnBXN3drenB2aTRfVWZVV2RreXh4cG1GMm5jYVpDUWNZd0lRVzU4LXdDQkxBZGdZQ05MdGxJWVQxbGlNVm90SUdueHB1MkJPbFFJZlpnNWR2aGJHQlNwS1JuUVlERjZtTE9HZ0JhTDJGYkJxWWtWSWFTS2NMQm14d2haSTBEUkowV29tWkhBZUJVTUR1eUdRZkE?oc=5",
-       "publisher": "TradingView",
+       "title": "Wells Fargo Maintains BridgeBio Pharma(BBIO.US) With Buy Rating, Raises Target Price to $123",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeWtMZlpwTk1xal9BNVhjUkRYZl9nSVB1XzR2WS1pUXlCWTdpazh5NXh6d0d2enZqZGk0RjR4MldBMGtvTzVFazQ1TEZTdDNxelVaT3lKRzM5aHk4dDhYb0ZJMG5TZGhKZkZQLW9Pa21IaFRFT2NzdDlvOHdVeE9UZVhnek9qYVNYM1VBazFpVjE2bDA3OWN6YXR0QXpjRDFPdGZRTVNkc1hYRWJWeUhJZHR3?oc=5",
+       "publisher": "Moomoo",
        "date": "2026-12-04"
       },
       {
@@ -3729,15 +3843,17 @@
        "date": "2026-12-08"
       }
      ],
-     "headlines": 18
+     "headlines": 18,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
      "buy_value": 0,
-     "sells": 4,
+     "sells": 12,
      "sell_value": 19304696,
      "score": -1,
-     "note": "Insiders sold $19,304,696 in the last 60 days (often routine, but worth knowing)"
+     "note": "Insiders sold $19,304,696 in the last 60 days (often routine, but worth knowing)",
+     "source": "SEC"
     }
    },
    "team_score": 77,
@@ -3846,10 +3962,10 @@
       {
        "kind": "Upgrade",
        "weight": 1,
-       "title": "Regeneron Pharmaceuticals Inc. stock outperforms competitors despite losses on the day",
-       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObDhzcXk4SXpBX2RzX1FycHRCRXVqMlJkNThrWTJKaGdHMTVnbXBDMFZnS0hJazBrQ1ctV3daOTRueWtjaUxFeGoySWxqMHlIb1BsYmJMX0dyN1JQc2N2Ui1oak9fTTVrTW9aV20wb2hCMlpHb3daM1ZnNk92N0xZU1hmbzRRYi0wckxhTW1KbnlrVU5lQUg0MVo1dV91dElSQzBDdjFUUGlKUl9ZeXpwLThmcDE3Zkh4UW9pSmphTGEtRmtYLVRMX1lTZ3hRekw4YWpCS0R5NTFCSVFHdlBURXVjaC1rNnpuSzJiR0dqMDl1NGNyc2c?oc=5",
+       "title": "Regeneron Pharmaceuticals Inc. stock outperforms competitors on strong trading day",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUVRVNm45XzgxNjE2R0JZTTRCYnBrSGFwWFowX2paTTdZeWhxTENZRmdkOVp2MDJnQ29IUXVMRHJFTl9aOVMtVHpXRWZlaUh5MFNfWmowMlZrd0tIQ0pPYW9mY0ZQcXVMcXIyVTMtNnBueHZGQ1NROHc3ci1BZlpuYktBeVQ0dUdvYTdiNE1admdtSHNuQXBxbUJSRkZfNFV5eWZYZ01vTXZuNmdCQzExRU1RbHEzWGl2RFBxdjlZQkt1eXVXTkJva0xzMGFwd3VCNEJyenRfZ0s?oc=5",
        "publisher": "MarketWatch",
-       "date": "2026-12-10"
+       "date": "2026-12-08"
       },
       {
        "kind": "Upgrade",
@@ -3868,18 +3984,20 @@
        "date": "2026-12-10"
       }
      ],
-     "headlines": 27
+     "headlines": 27,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
      "buy_value": 0,
-     "sells": 12,
-     "sell_value": 51376970,
-     "score": -1,
-     "note": "Insiders sold $51,376,970 in the last 60 days (often routine, but worth knowing)"
+     "sells": 0,
+     "sell_value": 0,
+     "score": 0,
+     "note": null,
+     "source": "SEC"
     }
    },
-   "team_score": 76,
+   "team_score": 81,
    "team_verdict": "Strong"
   },
   {
@@ -3997,20 +4115,38 @@
        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNzVUd3c4UGhnN25ySVhwNVdreVNIQWNzSjAwb19IMkxUQmtuaDc0c1Rqd2VESFZjVEIySnVkWWFtanJOS2xDWlBnZFJpUDA0cEM4ZDNRc0VxQlVRb0hMUjdjenQxRmJIYkRxcUtDUElnT0tEQmhrOHdJYndzY1djN25NQ3FmUG5aaUE?oc=5",
        "publisher": "The Walt Disney Company",
        "date": "2026-12-08"
+      },
+      {
+       "kind": "SEC filing",
+       "weight": 0,
+       "title": "Leadership change (8-K item 5.02)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000074/0001744489-26-000074-index.htm",
+       "publisher": "SEC EDGAR",
+       "date": "2026-12-03"
+      },
+      {
+       "kind": "SEC filing",
+       "weight": 0,
+       "title": "Leadership change (8-K item 5.02)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000073/0001744489-26-000073-index.htm",
+       "publisher": "SEC EDGAR",
+       "date": "2026-12-03"
       }
      ],
-     "headlines": 27
+     "headlines": 27,
+     "filings": 2
     },
     "insider": {
      "buys": 0,
      "buy_value": 0,
-     "sells": 9,
-     "sell_value": 43171576,
-     "score": -1,
-     "note": "Insiders sold $43,171,576 in the last 60 days (often routine, but worth knowing)"
+     "sells": 2,
+     "sell_value": 633132,
+     "score": 0,
+     "note": null,
+     "source": "SEC"
     }
    },
-   "team_score": 76,
+   "team_score": 81,
    "team_verdict": "Strong"
   },
   {
@@ -4128,23 +4264,24 @@
        "date": "2026-12-07"
       },
       {
-       "kind": "Takeover",
-       "weight": 2,
-       "title": "VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNDM3ZnJtR29rTGFWOTJKSHJ4VnRWWFBiU2Q2SkVrWXpFRDBPcVBJN0lEX1BCUGtPMGxiblNMVndWQzFYbjJralR5RHdKSGtRZEpMc2hhLUJNSExOdnJFQ3RLVG1VZXZrUU1GRTB0aFRwX0xQS2d1X0psTTVBNDJnZFEzTXFCLWZNajFYWERQY1g?oc=5",
-       "publisher": "Yahoo Finance",
-       "date": "2026-12-10"
-      },
-      {
        "kind": "FDA / approval",
        "weight": 2,
        "title": "Pharmalittle: We're reading about mixed results for an AbbVie drug, Capricor challenging the FDA, and more",
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMVhYVDdWSFhtVjJycXZXNFBNMFRSZ1M0cDVGXy1RRmprNGVwWDdyM2pSY2FzUlRCM0txTkRBNkk2U3pZcEViWFg1NERVQzMtQWlCTFhQYVQ3SjNTaE9NbXc0SWtNVkIzWEFwSWJ2RjN2Q1BtOWdvRWozSEdadzdPYVI5X3VYaTc4YVA5YXVRQUtpb0lKOFlnRjVSQjF5QVB4Z0dFZVln?oc=5",
        "publisher": "STAT",
        "date": "2026-12-02"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNDM3ZnJtR29rTGFWOTJKSHJ4VnRWWFBiU2Q2SkVrWXpFRDBPcVBJN0lEX1BCUGtPMGxiblNMVndWQzFYbjJralR5RHdKSGtRZEpMc2hhLUJNSExOdnJFQ3RLVG1VZXZrUU1GRTB0aFRwX0xQS2d1X0psTTVBNDJnZFEzTXFCLWZNajFYWERQY1g?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-10"
       }
      ],
-     "headlines": 27
+     "headlines": 27,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
@@ -4152,7 +4289,8 @@
      "sells": 1,
      "sell_value": 11925738,
      "score": 0,
-     "note": null
+     "note": null,
+     "source": "SEC"
     }
    },
    "team_score": 81,
@@ -4276,12 +4414,13 @@
        "kind": "FDA / approval",
        "weight": 2,
        "title": "Cheniere Energy gets federal approval to increase LNG exports from Corpus Christi facility",
-       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQbXB0SXdJNkZZSzk4SmcyYzF2ZTkyVmQxaExkbHhycWFqTG5oYWo3eEc1bm1XQTliSFBpbW9nY2ZDUU9DQ0RsemtGRktOc0FINFN3RkJCcUZtNl96NENkM25nQUFKVE9QNmxHLWxSbGVDTzhHNEZVYURmZlBKVWg4cHhnS3VpSEY0VDhzTHc2ZXRJRlBDRksycm1wNmowZXpsOFZ5enBQSEhkM2xPdU81VUFBUC1ZZkN4T0d2dzlJZ1VPamRLS1gybmtHX0ZrYmtmRDVyMTNUTlNHODJSY054NVp1el9peF9JTEs3eE05SVFGVzgyX0RvMWlCMlVkMXVXQnBab0xsNVdyX1M3QXdxUTRhM2ZPQQ?oc=5",
-       "publisher": "KRIS 6 News Corpus Christi",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPejBBbHZiQkJ6cU9vRzhLTGIteE9lNFlkRWd0b2dKaXR3eldzM3FncXFUZDNTWUVhbEYwQ3NUdjdDN2pNY2V5V29WTEJ0eDA1UHJGYThiOFBfSVJHRlphWU92eEZuZzUyT0daZW5jNldyTWJUX0dDZWR1TzJqeXZXbzlfUHUxNTFzZkdDTWdUNA?oc=5",
+       "publisher": "Yahoo",
        "date": "2026-12-03"
       }
      ],
-     "headlines": 27
+     "headlines": 27,
+     "filings": 0
     },
     "insider": {
      "buys": 0,
@@ -4289,7 +4428,8 @@
      "sells": 0,
      "sell_value": 0,
      "score": 0,
-     "note": null
+     "note": null,
+     "source": "SEC"
     }
    },
    "team_score": 80,
@@ -4462,7 +4602,7 @@
     "label": "Scout",
     "job": "Scans the news for upcoming launches, FDA decisions, deals and red flags",
     "ok": true,
-    "seconds": 2.5,
+    "seconds": 5.3,
     "error": null,
     "covered": 31
    },
@@ -4480,7 +4620,7 @@
     "label": "Insider Watch",
     "job": "Flags executives buying their own company's stock",
     "ok": true,
-    "seconds": 0.5,
+    "seconds": 25.2,
     "error": null,
     "covered": 31
    },
@@ -4564,11 +4704,11 @@
   "plan": {
    "buy_list": [
     {
-     "symbol": "TRGP",
-     "name": "Targa Resources, Inc.",
-     "score": 88,
-     "sector": "Energy",
-     "from_list": "steady"
+     "symbol": "VKTX",
+     "name": "Viking Therapeutics, Inc.",
+     "score": 86,
+     "sector": "Healthcare",
+     "from_list": "short-term"
     }
    ],
    "skipped_for_diversity": [],
@@ -4598,19 +4738,27 @@
      "from_list": "steady"
     },
     {
-     "symbol": "SN",
-     "name": "SharkNinja, Inc.",
+     "symbol": "OMC",
+     "name": "Omnicom Group Inc.",
      "team_score": 84,
      "verdict": "Strong",
      "leia_score": 68,
      "from_list": "steady"
     },
     {
-     "symbol": "OMC",
-     "name": "Omnicom Group Inc.",
-     "team_score": 84,
+     "symbol": "DIS",
+     "name": "Walt Disney Company (The)",
+     "team_score": 81,
      "verdict": "Strong",
-     "leia_score": 68,
+     "leia_score": 65,
+     "from_list": "steady"
+    },
+    {
+     "symbol": "REGN",
+     "name": "Regeneron Pharmaceuticals, Inc.",
+     "team_score": 81,
+     "verdict": "Strong",
+     "leia_score": 65,
      "from_list": "steady"
     },
     {
@@ -4630,49 +4778,42 @@
      "from_list": "steady"
     },
     {
-     "symbol": "BBIO",
-     "name": "BridgeBio Pharma, Inc.",
+     "symbol": "SN",
+     "name": "SharkNinja, Inc.",
+     "team_score": 79,
+     "verdict": "Strong",
+     "leia_score": 68,
+     "from_list": "steady"
+    },
+    {
+     "symbol": "VNDA",
+     "name": "Vanda Pharmaceuticals Inc.",
      "team_score": 77,
      "verdict": "Strong",
-     "leia_score": 66,
-     "from_list": "steady"
-    },
-    {
-     "symbol": "DIS",
-     "name": "Walt Disney Company (The)",
-     "team_score": 76,
-     "verdict": "Strong",
-     "leia_score": 65,
-     "from_list": "steady"
-    },
-    {
-     "symbol": "REGN",
-     "name": "Regeneron Pharmaceuticals, Inc.",
-     "team_score": 76,
-     "verdict": "Strong",
-     "leia_score": 65,
-     "from_list": "steady"
+     "leia_score": 62,
+     "from_list": "short-term"
     }
    ]
   },
   "report": [
    "6 of 6 agents reported in. Data is fresh.",
+   "SEC feed: on. Scout reads 8-K company filings and Insider Watch reads Form 4 trades directly from the SEC.",
    "Risk Manager: market is stormy, so the Trader may make up to 1 new buys today.",
    "Chartist: 21 picks look healthy on the chart, 2 look shaky.",
-   "Scout: possible catalysts at VKTX (takeover), VNDA (takeover), GLUE (trial results), MATW (deal / contract), LAES (takeover).",
+   "Scout: possible catalysts at VKTX (takeover), VNDA (takeover), GLUE (trial results), MATW (sec filing), LAES (takeover).",
    "Scout red flags: MBX (trouble), BIOA (trouble), LCID (trouble), INN (trouble).",
-   "Insider Watch: executives bought stock at UPBD.",
+   "Insider Watch: executives bought stock at VNDA, UPBD.",
    "Trader: the team's top pick is TRGP (team score 88).",
    "Coach: still gathering results before judging anyone."
   ]
  },
  "team_buys": [
   {
-   "symbol": "TRGP",
-   "name": "Targa Resources, Inc.",
-   "score": 88,
-   "sector": "Energy",
-   "from_list": "steady"
+   "symbol": "VKTX",
+   "name": "Viking Therapeutics, Inc.",
+   "score": 86,
+   "sector": "Healthcare",
+   "from_list": "short-term"
   }
  ],
  "earnings": [],
