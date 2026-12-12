@@ -172,7 +172,7 @@
      "pnl_pct": -7.18
     }
    ],
-   "last_buy_session": "2026-12-11",
+   "last_buy_session": "2026-12-12",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -246,7 +246,7 @@
     }
    ],
    "closed": [],
-   "last_buy_session": "2026-12-11",
+   "last_buy_session": "2026-12-12",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -269,7 +269,7 @@
     }
    ],
    "closed": [],
-   "last_buy_session": "2026-12-11",
+   "last_buy_session": "2026-12-12",
    "start_date": "2026-12-10",
    "spy_start": 703.5
   }
@@ -332,6 +332,13 @@
   },
   {
    "date": "2026-12-11",
+   "fast": 1020.55,
+   "steady": 995.39,
+   "team": 944.5,
+   "spy": 962.3
+  },
+  {
+   "date": "2026-12-12",
    "fast": 1020.55,
    "steady": 995.39,
    "team": 944.5,
