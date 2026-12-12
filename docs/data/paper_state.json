@@ -4,19 +4,6 @@
    "cash": 0.0,
    "positions": [
     {
-     "symbol": "CRTO",
-     "name": "Criteo S.A.",
-     "qty": 8.611292,
-     "entry": 24.3243,
-     "cost": 209.46,
-     "entry_date": "2026-12-09",
-     "bought_at": "2026-12-09",
-     "stop": 22.6216,
-     "target": 26.7567,
-     "score": 63,
-     "last_price": 22.79
-    },
-    {
      "symbol": "MANU",
      "name": "Manchester",
      "qty": 8.62549,
@@ -27,7 +14,7 @@
      "stop": 22.5844,
      "target": 26.7127,
      "score": 61,
-     "last_price": 23.64
+     "last_price": 24.01
     },
     {
      "symbol": "VKTX",
@@ -40,7 +27,7 @@
      "stop": 37.6003,
      "target": 44.4734,
      "score": 76,
-     "last_price": 40.39
+     "last_price": 38.15
     },
     {
      "symbol": "VNDA",
@@ -53,7 +40,7 @@
      "stop": 5.2272,
      "target": 6.1827,
      "score": 62,
-     "last_price": 5.615
+     "last_price": 5.82
     },
     {
      "symbol": "GLUE",
@@ -66,7 +53,21 @@
      "stop": 10.3426,
      "target": 12.2332,
      "score": 59,
-     "last_price": 11.11
+     "last_price": 10.59
+    },
+    {
+     "symbol": "LYCA",
+     "name": "Lycia Therapeutics, Inc.",
+     "qty": 4.497022,
+     "entry": 43.2332,
+     "cost": 194.42,
+     "entry_date": "2026-12-11",
+     "bought_at": "2026-12-12",
+     "stop": 40.2069,
+     "target": 47.5565,
+     "score": 70,
+     "sector": "Healthcare",
+     "last_price": 43.19
     }
    ],
    "closed": [
@@ -159,9 +160,19 @@
      "reason": "stop-loss",
      "pnl": -14.85,
      "pnl_pct": -7.09
+    },
+    {
+     "symbol": "CRTO",
+     "entry": 24.3243,
+     "exit": 22.5774,
+     "entry_date": "2026-12-09",
+     "exit_date": "2026-12-11",
+     "reason": "stop-loss",
+     "pnl": -15.04,
+     "pnl_pct": -7.18
     }
    ],
-   "last_buy_session": "2026-12-10",
+   "last_buy_session": "2026-12-11",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -179,7 +190,7 @@
      "stop": 383.7834,
      "target": 511.7112,
      "score": 73,
-     "last_price": 439.79
+     "last_price": 445.8
     },
     {
      "symbol": "SN",
@@ -192,7 +203,7 @@
      "stop": 216.5944,
      "target": 288.7925,
      "score": 69,
-     "last_price": 246.83
+     "last_price": 241.23
     },
     {
      "symbol": "U",
@@ -205,7 +216,7 @@
      "stop": 48.2972,
      "target": 64.3963,
      "score": 68,
-     "last_price": 52.49
+     "last_price": 52.69
     },
     {
      "symbol": "CHYM",
@@ -218,7 +229,7 @@
      "stop": 30.9279,
      "target": 41.2372,
      "score": 67,
-     "last_price": 33.43
+     "last_price": 33.84
     },
     {
      "symbol": "LTH",
@@ -231,11 +242,11 @@
      "stop": 42.2432,
      "target": 56.3243,
      "score": 67,
-     "last_price": 45.11
+     "last_price": 45.18
     }
    ],
    "closed": [],
-   "last_buy_session": "2026-12-10",
+   "last_buy_session": "2026-12-11",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -254,11 +265,11 @@
      "target": 354.0937,
      "score": 88,
      "sector": "Energy",
-     "last_price": 307.6
+     "last_price": 290.82
     }
    ],
    "closed": [],
-   "last_buy_session": "2026-12-10",
+   "last_buy_session": "2026-12-11",
    "start_date": "2026-12-10",
    "spy_start": 703.5
   }
@@ -318,9 +329,16 @@
    "steady": 993.8,
    "team": 999.0,
    "spy": 959.86
+  },
+  {
+   "date": "2026-12-11",
+   "fast": 1020.55,
+   "steady": 995.39,
+   "team": 944.5,
+   "spy": 962.3
   }
  ],
  "start_date": "2026-12-01",
  "spy_start": 732.9199829101562,
- "spy_now": 703.5
+ "spy_now": 705.2899780273438
 }
