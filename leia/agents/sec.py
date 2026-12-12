@@ -121,7 +121,9 @@ def insider(symbol, days=60, max_filings=8):
             continue
         name = _txt(root, ".//reportingOwner/reportingOwnerId/rptOwnerName").title()
         rel = root.find(".//reportingOwner/reportingOwnerRelationship")
-        role = (_txt(rel, "officerTitle") or ("Director" if _txt(rel, "isDirector") in ("1", "true") else "Insider")) if rel is not None else "Insider"
+        yes = lambda tag: rel is not None and _txt(rel, tag) in ("1", "true")  # noqa: E731
+        role = ((_txt(rel, "officerTitle") if rel is not None else "") or ("Director" if yes("isDirector") else
+                "Major shareholder (10%+)" if yes("isTenPercentOwner") else "Insider"))
         for t in root.findall(".//nonDerivativeTable/nonDerivativeTransaction"):
             code = _txt(t, "transactionCoding/transactionCode")
             try:
