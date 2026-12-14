@@ -99,7 +99,8 @@ def _buy(sl, rules, picks, prices, today, session):
     free = rules["slots"] - len(sl["positions"])
     candidates = [p for p in picks if p["symbol"] not in held and prices.get(p["symbol"])][:max(free, 0)]
     for i, p in enumerate(candidates):
-        budget = sl["cash"] / (len(candidates) - i)  # split remaining cash evenly over remaining buys
+        # One slot's share of the cash, even when fewer picks qualify: unused slots stay in cash.
+        budget = sl["cash"] / (free - i)
         if budget < 5:
             break
         price = prices[p["symbol"]] * (1 + SLIPPAGE)
