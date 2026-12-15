@@ -14,7 +14,7 @@
      "stop": 22.5844,
      "target": 26.7127,
      "score": 61,
-     "last_price": 23.36
+     "last_price": 23.095
     },
     {
      "symbol": "VKTX",
@@ -27,7 +27,7 @@
      "stop": 37.6003,
      "target": 44.4734,
      "score": 76,
-     "last_price": 39.69
+     "last_price": 39.6401
     },
     {
      "symbol": "BRVE",
@@ -41,7 +41,7 @@
      "target": 37.7237,
      "score": 75,
      "sector": "Healthcare",
-     "last_price": 34.26
+     "last_price": 34.29
     },
     {
      "symbol": "ORKA",
@@ -55,7 +55,7 @@
      "target": 120.4273,
      "score": 69,
      "sector": "Healthcare",
-     "last_price": 109.37
+     "last_price": 110.05
     },
     {
      "symbol": "DMRA",
@@ -69,7 +69,7 @@
      "target": 35.2132,
      "score": 66,
      "sector": "Healthcare",
-     "last_price": 31.98
+     "last_price": 32.85
     }
    ],
    "closed": [
@@ -204,7 +204,7 @@
      "pnl_pct": 9.89
     }
    ],
-   "last_buy_session": "2026-12-14",
+   "last_buy_session": "2026-12-15",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -222,7 +222,7 @@
      "stop": 383.7834,
      "target": 511.7112,
      "score": 73,
-     "last_price": 443.76
+     "last_price": 438.82
     },
     {
      "symbol": "SN",
@@ -235,20 +235,7 @@
      "stop": 216.5944,
      "target": 288.7925,
      "score": 69,
-     "last_price": 239.26
-    },
-    {
-     "symbol": "U",
-     "name": "Unity Software Inc.",
-     "qty": 3.72692,
-     "entry": 53.6636,
-     "cost": 200.0,
-     "entry_date": "2026-12-01",
-     "bought_at": "2026-12-02",
-     "stop": 48.2972,
-     "target": 64.3963,
-     "score": 68,
-     "last_price": 49.65
+     "last_price": 242.27
     },
     {
      "symbol": "CHYM",
@@ -261,7 +248,7 @@
      "stop": 30.9279,
      "target": 41.2372,
      "score": 67,
-     "last_price": 33.64
+     "last_price": 33.665
     },
     {
      "symbol": "LTH",
@@ -274,11 +261,36 @@
      "stop": 42.2432,
      "target": 56.3243,
      "score": 67,
-     "last_price": 44.64
+     "last_price": 44.46
+    },
+    {
+     "symbol": "U",
+     "name": "Unity Software Inc.",
+     "qty": 3.758162,
+     "entry": 47.8478,
+     "cost": 179.82,
+     "entry_date": "2026-12-15",
+     "bought_at": "2026-12-15",
+     "stop": 43.063,
+     "target": 57.4174,
+     "score": 75,
+     "sector": "Technology",
+     "last_price": 47.8
     }
    ],
-   "closed": [],
-   "last_buy_session": "2026-12-14",
+   "closed": [
+    {
+     "symbol": "U",
+     "entry": 53.6636,
+     "exit": 48.2489,
+     "entry_date": "2026-12-01",
+     "exit_date": "2026-12-15",
+     "reason": "stop-loss",
+     "pnl": -20.18,
+     "pnl_pct": -10.09
+    }
+   ],
+   "last_buy_session": "2026-12-15",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -297,11 +309,11 @@
      "target": 354.0937,
      "score": 88,
      "sector": "Energy",
-     "last_price": 294.98
+     "last_price": 297.285
     }
    ],
    "closed": [],
-   "last_buy_session": "2026-12-14",
+   "last_buy_session": "2026-12-15",
    "start_date": "2026-12-10",
    "spy_start": 703.5
   }
@@ -382,9 +394,16 @@
    "steady": 978.01,
    "team": 958.01,
    "spy": 951.58
+  },
+  {
+   "date": "2026-12-15",
+   "fast": 1018.81,
+   "steady": 972.17,
+   "team": 965.5,
+   "spy": 950.96
   }
  ],
  "start_date": "2026-12-01",
  "spy_start": 732.9199829101562,
- "spy_now": 697.4299926757812
+ "spy_now": 696.97998046875
 }

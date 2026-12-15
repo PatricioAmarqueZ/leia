@@ -5975,5 +5975,198 @@
    "insider": 0
   },
   "team_score": 71
+ },
+ {
+  "date": "2026-12-15",
+  "list": "catalysts",
+  "symbol": "KOD",
+  "entry": 131.0,
+  "score": 73,
+  "team": {
+   "chart": 1,
+   "scout": 2,
+   "insider": 2
+  },
+  "team_score": 99
+ },
+ {
+  "date": "2026-12-15",
+  "list": "catalysts",
+  "symbol": "MANE",
+  "entry": 146.66,
+  "score": 66,
+  "team": {
+   "chart": 0,
+   "scout": 1,
+   "insider": -1
+  },
+  "team_score": 66
+ },
+ {
+  "date": "2026-12-15",
+  "list": "catalysts",
+  "symbol": "SGHT",
+  "entry": 13.74,
+  "score": 54,
+  "team": {
+   "chart": 1,
+   "scout": 0,
+   "insider": 0
+  },
+  "team_score": 60
+ },
+ {
+  "date": "2026-12-15",
+  "list": "catalysts",
+  "symbol": "LFTO",
+  "entry": 28.7,
+  "score": 51,
+  "team": {
+   "chart": 2,
+   "scout": 2,
+   "insider": -1
+  },
+  "team_score": 68
+ },
+ {
+  "date": "2026-12-15",
+  "list": "catalysts",
+  "symbol": "XNDU",
+  "entry": 2.805,
+  "score": 51,
+  "team": {
+   "chart": -1,
+   "scout": -2,
+   "insider": 0
+  },
+  "team_score": 35
+ },
+ {
+  "date": "2026-12-15",
+  "list": "catalysts",
+  "symbol": "POWW",
+  "entry": 2.8748,
+  "score": 49,
+  "team": {
+   "chart": 1,
+   "scout": 0,
+   "insider": 0
+  },
+  "team_score": 55
+ },
+ {
+  "date": "2026-12-15",
+  "list": "catalysts",
+  "symbol": "ORCL",
+  "entry": 107.78,
+  "score": 48,
+  "team": {
+   "chart": 0,
+   "scout": 1,
+   "insider": 0
+  },
+  "team_score": 53
+ },
+ {
+  "date": "2026-12-15",
+  "list": "catalysts",
+  "symbol": "SWBI",
+  "entry": 17.6,
+  "score": 47,
+  "team": {
+   "chart": 2,
+   "scout": 1,
+   "insider": 0
+  },
+  "team_score": 64
+ },
+ {
+  "date": "2026-12-15",
+  "list": "catalysts",
+  "symbol": "TMCI",
+  "entry": 5.535,
+  "score": 47,
+  "team": {
+   "chart": 1,
+   "scout": 0,
+   "insider": 0
+  },
+  "team_score": 53
+ },
+ {
+  "date": "2026-12-15",
+  "list": "catalysts",
+  "symbol": "HSAI",
+  "entry": 14.57,
+  "score": 47,
+  "team": {
+   "chart": 0,
+   "scout": 0,
+   "insider": 0
+  },
+  "team_score": 47
+ },
+ {
+  "date": "2026-12-15",
+  "list": "catalysts",
+  "symbol": "ZIP",
+  "entry": 6.91,
+  "score": 46,
+  "team": {
+   "chart": 2,
+   "scout": 0,
+   "insider": 0
+  },
+  "team_score": 58
+ },
+ {
+  "date": "2026-12-15",
+  "list": "catalysts",
+  "symbol": "ANT",
+  "entry": 129.055,
+  "score": 46,
+  "team": {
+   "scout": -2,
+   "insider": 2
+  },
+  "team_score": 46
+ },
+ {
+  "date": "2026-12-15",
+  "list": "catalysts",
+  "symbol": "MBX",
+  "entry": 81.72,
+  "score": 46,
+  "team": {
+   "chart": 0,
+   "scout": -2,
+   "insider": 0
+  },
+  "team_score": 36
+ },
+ {
+  "date": "2026-12-15",
+  "list": "catalysts",
+  "symbol": "OGN",
+  "entry": 13.94,
+  "score": 45,
+  "team": {
+   "scout": 2,
+   "insider": 0
+  },
+  "team_score": 55
+ },
+ {
+  "date": "2026-12-15",
+  "list": "catalysts",
+  "symbol": "NET",
+  "entry": 327.98,
+  "score": 45,
+  "team": {
+   "chart": 1,
+   "scout": -2,
+   "insider": -1
+  },
+  "team_score": 36
  }
 ]
