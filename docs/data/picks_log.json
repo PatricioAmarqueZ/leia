@@ -6584,5 +6584,83 @@
    "insider": 0
   },
   "team_score": 74
+ },
+ {
+  "date": "2026-12-16",
+  "list": "catalysts",
+  "symbol": "GRAL",
+  "entry": 87.0,
+  "score": 46,
+  "team": {
+   "chart": -2,
+   "scout": 2,
+   "insider": 0
+  },
+  "team_score": 44
+ },
+ {
+  "date": "2026-12-16",
+  "list": "catalysts",
+  "symbol": "ABSI",
+  "entry": 6.855,
+  "score": 44,
+  "team": {
+   "chart": 0,
+   "scout": 2,
+   "insider": 0
+  },
+  "team_score": 54
+ },
+ {
+  "date": "2026-12-16",
+  "list": "catalysts",
+  "symbol": "LSCC",
+  "entry": 157.19,
+  "score": 43,
+  "team": {
+   "chart": 1,
+   "scout": 1,
+   "insider": 0
+  },
+  "team_score": 54
+ },
+ {
+  "date": "2026-12-16",
+  "list": "catalysts",
+  "symbol": "IHS",
+  "entry": 8.62,
+  "score": 41,
+  "team": {
+   "chart": 2,
+   "scout": 2,
+   "insider": 0
+  },
+  "team_score": 63
+ },
+ {
+  "date": "2026-12-16",
+  "list": "core",
+  "symbol": "THC",
+  "entry": 282.75,
+  "score": 65,
+  "team": {
+   "chart": 1,
+   "scout": 0,
+   "insider": 0
+  },
+  "team_score": 71
+ },
+ {
+  "date": "2026-12-16",
+  "list": "core",
+  "symbol": "LSCC",
+  "entry": 157.19,
+  "score": 64,
+  "team": {
+   "chart": 1,
+   "scout": 1,
+   "insider": 0
+  },
+  "team_score": 75
  }
 ]
