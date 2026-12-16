@@ -4,19 +4,6 @@
    "cash": 0.0,
    "positions": [
     {
-     "symbol": "MANU",
-     "name": "Manchester",
-     "qty": 8.62549,
-     "entry": 24.2843,
-     "cost": 209.46,
-     "entry_date": "2026-12-09",
-     "bought_at": "2026-12-09",
-     "stop": 22.5844,
-     "target": 26.7127,
-     "score": 61,
-     "last_price": 23.14
-    },
-    {
      "symbol": "VKTX",
      "name": "Viking Therapeutics, Inc.",
      "qty": 5.224939,
@@ -27,35 +14,7 @@
      "stop": 37.6003,
      "target": 44.4734,
      "score": 76,
-     "last_price": 40.13
-    },
-    {
-     "symbol": "BRVE",
-     "name": "Braveheart Bio, Inc.",
-     "qty": 5.891894,
-     "entry": 34.2943,
-     "cost": 202.06,
-     "entry_date": "2026-12-14",
-     "bought_at": "2026-12-15",
-     "stop": 31.8937,
-     "target": 37.7237,
-     "score": 75,
-     "sector": "Healthcare",
-     "last_price": 31.93
-    },
-    {
-     "symbol": "ORKA",
-     "name": "Oruka Therapeutics, Inc.",
-     "qty": 1.845628,
-     "entry": 109.4794,
-     "cost": 202.06,
-     "entry_date": "2026-12-14",
-     "bought_at": "2026-12-15",
-     "stop": 101.8158,
-     "target": 120.4273,
-     "score": 69,
-     "sector": "Healthcare",
-     "last_price": 105.29
+     "last_price": 39.82
     },
     {
      "symbol": "DMRA",
@@ -69,7 +28,49 @@
      "target": 35.2132,
      "score": 66,
      "sector": "Healthcare",
-     "last_price": 32.39
+     "last_price": 31.7
+    },
+    {
+     "symbol": "ORKA",
+     "name": "Oruka Therapeutics, Inc.",
+     "qty": 1.639902,
+     "entry": 122.8477,
+     "cost": 201.46,
+     "entry_date": "2026-12-16",
+     "bought_at": "2026-12-16",
+     "stop": 114.2484,
+     "target": 135.1325,
+     "score": 83,
+     "sector": "Healthcare",
+     "last_price": 122.725
+    },
+    {
+     "symbol": "ALKS",
+     "name": "Alkermes plc",
+     "qty": 2.939775,
+     "entry": 68.5285,
+     "cost": 201.46,
+     "entry_date": "2026-12-16",
+     "bought_at": "2026-12-16",
+     "stop": 63.7315,
+     "target": 75.3813,
+     "score": 73,
+     "sector": "Healthcare",
+     "last_price": 68.46
+    },
+    {
+     "symbol": "CRTO",
+     "name": "Criteo S.A.",
+     "qty": 7.597472,
+     "entry": 26.5165,
+     "cost": 201.46,
+     "entry_date": "2026-12-16",
+     "bought_at": "2026-12-16",
+     "stop": 24.6603,
+     "target": 29.1681,
+     "score": 69,
+     "sector": "Communication Services",
+     "last_price": 26.49
     }
    ],
    "closed": [
@@ -202,9 +203,39 @@
      "reason": "profit target",
      "pnl": 19.23,
      "pnl_pct": 9.89
+    },
+    {
+     "symbol": "MANU",
+     "entry": 24.2843,
+     "exit": 22.5618,
+     "entry_date": "2026-12-09",
+     "exit_date": "2026-12-16",
+     "reason": "stop-loss",
+     "pnl": -14.85,
+     "pnl_pct": -7.09
+    },
+    {
+     "symbol": "BRVE",
+     "entry": 34.2943,
+     "exit": 31.8618,
+     "entry_date": "2026-12-14",
+     "exit_date": "2026-12-15",
+     "reason": "stop-loss",
+     "pnl": -14.33,
+     "pnl_pct": -7.09
+    },
+    {
+     "symbol": "ORKA",
+     "entry": 109.4794,
+     "exit": 120.3069,
+     "entry_date": "2026-12-14",
+     "exit_date": "2026-12-16",
+     "reason": "profit target",
+     "pnl": 19.98,
+     "pnl_pct": 9.89
     }
    ],
-   "last_buy_session": "2026-12-14",
+   "last_buy_session": "2026-12-16",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -222,7 +253,7 @@
      "stop": 383.7834,
      "target": 511.7112,
      "score": 73,
-     "last_price": 433.74
+     "last_price": 446.05
     },
     {
      "symbol": "SN",
@@ -235,7 +266,7 @@
      "stop": 216.5944,
      "target": 288.7925,
      "score": 69,
-     "last_price": 243.33
+     "last_price": 242.925
     },
     {
      "symbol": "CHYM",
@@ -248,7 +279,7 @@
      "stop": 30.9279,
      "target": 41.2372,
      "score": 67,
-     "last_price": 33.34
+     "last_price": 33.705
     },
     {
      "symbol": "LTH",
@@ -261,7 +292,7 @@
      "stop": 42.2432,
      "target": 56.3243,
      "score": 67,
-     "last_price": 43.29
+     "last_price": 43.27
     },
     {
      "symbol": "U",
@@ -275,7 +306,7 @@
      "target": 57.4174,
      "score": 75,
      "sector": "Technology",
-     "last_price": 47.71
+     "last_price": 46.46
     }
    ],
    "closed": [
@@ -290,7 +321,7 @@
      "pnl_pct": -10.09
     }
    ],
-   "last_buy_session": "2026-12-14",
+   "last_buy_session": "2026-12-16",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -309,11 +340,11 @@
      "target": 354.0937,
      "score": 88,
      "sector": "Energy",
-     "last_price": 290.69
+     "last_price": 292.34
     }
    ],
    "closed": [],
-   "last_buy_session": "2026-12-14",
+   "last_buy_session": "2026-12-16",
    "start_date": "2026-12-10",
    "spy_start": 703.5
   }
@@ -401,9 +432,16 @@
    "steady": 963.45,
    "team": 944.08,
    "spy": 951.58
+  },
+  {
+   "date": "2026-12-16",
+   "fast": 1011.92,
+   "steady": 966.23,
+   "team": 949.44,
+   "spy": 952.62
   }
  ],
  "start_date": "2026-12-01",
  "spy_start": 732.9199829101562,
- "spy_now": 697.4299926757812
+ "spy_now": 698.1925048828125
 }
