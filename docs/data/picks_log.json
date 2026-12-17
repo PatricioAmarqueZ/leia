@@ -7351,5 +7351,96 @@
    "insider": 0
   },
   "team_score": 75
+ },
+ {
+  "date": "2026-12-17",
+  "list": "catalysts",
+  "symbol": "CMPS",
+  "entry": 11.21,
+  "score": 62,
+  "team": {
+   "chart": -1,
+   "scout": 2,
+   "insider": 0
+  },
+  "team_score": 66
+ },
+ {
+  "date": "2026-12-17",
+  "list": "catalysts",
+  "symbol": "QMCO",
+  "entry": 18.71,
+  "score": 60,
+  "team": {
+   "chart": -1,
+   "scout": 2,
+   "insider": 0
+  },
+  "team_score": 64
+ },
+ {
+  "date": "2026-12-17",
+  "list": "catalysts",
+  "symbol": "IPSC",
+  "entry": 2.05,
+  "score": 57,
+  "team": {
+   "chart": 0,
+   "scout": 0,
+   "insider": 0
+  },
+  "team_score": 57
+ },
+ {
+  "date": "2026-12-17",
+  "list": "catalysts",
+  "symbol": "QTTB",
+  "entry": 11.49,
+  "score": 56,
+  "team": {
+   "chart": 1,
+   "scout": 0,
+   "insider": 0
+  },
+  "team_score": 62
+ },
+ {
+  "date": "2026-12-17",
+  "list": "catalysts",
+  "symbol": "IRWD",
+  "entry": 6.2,
+  "score": 54,
+  "team": {
+   "chart": 2,
+   "scout": 2,
+   "insider": 0
+  },
+  "team_score": 76
+ },
+ {
+  "date": "2026-12-17",
+  "list": "catalysts",
+  "symbol": "ATEN",
+  "entry": 40.51,
+  "score": 53,
+  "team": {
+   "chart": 2,
+   "scout": -2,
+   "insider": 0
+  },
+  "team_score": 55
+ },
+ {
+  "date": "2026-12-17",
+  "list": "core",
+  "symbol": "REGN",
+  "entry": 1023.72,
+  "score": 64,
+  "team": {
+   "chart": 1,
+   "scout": 2,
+   "insider": 0
+  },
+  "team_score": 80
  }
 ]
