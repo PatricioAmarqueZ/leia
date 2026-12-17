@@ -6896,5 +6896,44 @@
    "insider": 0
   },
   "team_score": 74
+ },
+ {
+  "date": "2026-12-16",
+  "list": "catalysts",
+  "symbol": "SHAZ",
+  "entry": 27.97,
+  "score": 52,
+  "team": {
+   "chart": 0,
+   "scout": 1,
+   "insider": 0
+  },
+  "team_score": 57
+ },
+ {
+  "date": "2026-12-16",
+  "list": "catalysts",
+  "symbol": "NHP",
+  "entry": 16.46,
+  "score": 46,
+  "team": {
+   "chart": 2,
+   "scout": -2,
+   "insider": 0
+  },
+  "team_score": 48
+ },
+ {
+  "date": "2026-12-16",
+  "list": "core",
+  "symbol": "BBIO",
+  "entry": 91.24,
+  "score": 63,
+  "team": {
+   "chart": 1,
+   "scout": 0,
+   "insider": -1
+  },
+  "team_score": 64
  }
 ]
