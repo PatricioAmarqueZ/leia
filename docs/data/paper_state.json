@@ -4,19 +4,6 @@
    "cash": 0.0,
    "positions": [
     {
-     "symbol": "VKTX",
-     "name": "Viking Therapeutics, Inc.",
-     "qty": 5.224939,
-     "entry": 40.4304,
-     "cost": 211.25,
-     "entry_date": "2026-12-10",
-     "bought_at": "2026-12-11",
-     "stop": 37.6003,
-     "target": 44.4734,
-     "score": 76,
-     "last_price": 39.15
-    },
-    {
      "symbol": "DMRA",
      "name": "Damora Therapeutics, Inc.",
      "qty": 6.311954,
@@ -28,7 +15,7 @@
      "target": 35.2132,
      "score": 66,
      "sector": "Healthcare",
-     "last_price": 31.95
+     "last_price": 32.99
     },
     {
      "symbol": "ORKA",
@@ -42,7 +29,7 @@
      "target": 135.1325,
      "score": 83,
      "sector": "Healthcare",
-     "last_price": 121.75
+     "last_price": 118.13
     },
     {
      "symbol": "ALKS",
@@ -56,7 +43,7 @@
      "target": 75.3813,
      "score": 73,
      "sector": "Healthcare",
-     "last_price": 67.91
+     "last_price": 68.7
     },
     {
      "symbol": "CRTO",
@@ -70,7 +57,21 @@
      "target": 29.1681,
      "score": 69,
      "sector": "Communication Services",
-     "last_price": 26.52
+     "last_price": 26.515
+    },
+    {
+     "symbol": "KYTX",
+     "name": "Kyverna Therapeutics, Inc.",
+     "qty": 34.372862,
+     "entry": 5.971,
+     "cost": 205.24,
+     "entry_date": "2026-12-17",
+     "bought_at": "2026-12-17",
+     "stop": 5.553,
+     "target": 6.5681,
+     "score": 70,
+     "sector": "Healthcare",
+     "last_price": 5.965
     }
    ],
    "closed": [
@@ -233,9 +234,19 @@
      "reason": "profit target",
      "pnl": 19.98,
      "pnl_pct": 9.89
+    },
+    {
+     "symbol": "VKTX",
+     "entry": 40.4304,
+     "exit": 39.2807,
+     "entry_date": "2026-12-10",
+     "exit_date": "2026-12-17",
+     "reason": "time limit",
+     "pnl": -6.01,
+     "pnl_pct": -2.84
     }
    ],
-   "last_buy_session": "2026-12-16",
+   "last_buy_session": "2026-12-17",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -253,7 +264,7 @@
      "stop": 383.7834,
      "target": 511.7112,
      "score": 73,
-     "last_price": 443.56
+     "last_price": 445.26
     },
     {
      "symbol": "SN",
@@ -266,7 +277,7 @@
      "stop": 216.5944,
      "target": 288.7925,
      "score": 69,
-     "last_price": 242.65
+     "last_price": 247.01
     },
     {
      "symbol": "CHYM",
@@ -279,7 +290,7 @@
      "stop": 30.9279,
      "target": 41.2372,
      "score": 67,
-     "last_price": 33.84
+     "last_price": 34.07
     },
     {
      "symbol": "LTH",
@@ -292,7 +303,7 @@
      "stop": 42.2432,
      "target": 56.3243,
      "score": 67,
-     "last_price": 43.23
+     "last_price": 43.37
     },
     {
      "symbol": "U",
@@ -306,7 +317,7 @@
      "target": 57.4174,
      "score": 75,
      "sector": "Technology",
-     "last_price": 46.43
+     "last_price": 46.88
     }
    ],
    "closed": [
@@ -321,7 +332,7 @@
      "pnl_pct": -10.09
     }
    ],
-   "last_buy_session": "2026-12-16",
+   "last_buy_session": "2026-12-17",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -340,11 +351,11 @@
      "target": 354.0937,
      "score": 88,
      "sector": "Energy",
-     "last_price": 290.5
+     "last_price": 297.64
     }
    ],
    "closed": [],
-   "last_buy_session": "2026-12-16",
+   "last_buy_session": "2026-12-17",
    "start_date": "2026-12-10",
    "spy_start": 703.5
   }
@@ -439,9 +450,16 @@
    "steady": 965.33,
    "team": 943.46,
    "spy": 939.49
+  },
+  {
+   "date": "2026-12-17",
+   "fast": 1010.4,
+   "steady": 973.38,
+   "team": 966.65,
+   "spy": 975.6
   }
  ],
  "start_date": "2026-12-01",
  "spy_start": 732.9199829101562,
- "spy_now": 688.5700073242188
+ "spy_now": 715.0399780273438
 }
