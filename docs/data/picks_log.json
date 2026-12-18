@@ -7858,5 +7858,160 @@
    "insider": -1
   },
   "team_score": 72
+ },
+ {
+  "date": "2026-12-18",
+  "list": "catalysts",
+  "symbol": "BGIN",
+  "entry": 6.93,
+  "score": 68,
+  "team": {
+   "chart": 1,
+   "scout": 0,
+   "insider": 0
+  },
+  "team_score": 74
+ },
+ {
+  "date": "2026-12-18",
+  "list": "catalysts",
+  "symbol": "ANT",
+  "entry": 155.07,
+  "score": 68,
+  "team": {
+   "scout": -2,
+   "insider": 2
+  },
+  "team_score": 68
+ },
+ {
+  "date": "2026-12-18",
+  "list": "catalysts",
+  "symbol": "PSQL",
+  "entry": 7.41,
+  "score": 62,
+  "team": {
+   "chart": 0,
+   "scout": 1,
+   "insider": 0
+  },
+  "team_score": 67
+ },
+ {
+  "date": "2026-12-18",
+  "list": "catalysts",
+  "symbol": "TMC",
+  "entry": 2.18,
+  "score": 61,
+  "team": {
+   "chart": 0,
+   "scout": 0,
+   "insider": 2
+  },
+  "team_score": 71
+ },
+ {
+  "date": "2026-12-18",
+  "list": "catalysts",
+  "symbol": "SWRD",
+  "entry": 2.54,
+  "score": 59,
+  "team": {
+   "chart": -1,
+   "scout": 2,
+   "insider": 0
+  },
+  "team_score": 63
+ },
+ {
+  "date": "2026-12-18",
+  "list": "catalysts",
+  "symbol": "IMMR",
+  "entry": 9.43,
+  "score": 59,
+  "team": {
+   "chart": 0,
+   "scout": 1,
+   "insider": 0
+  },
+  "team_score": 64
+ },
+ {
+  "date": "2026-12-18",
+  "list": "catalysts",
+  "symbol": "RPD",
+  "entry": 20.34,
+  "score": 59,
+  "team": {
+   "chart": 1,
+   "scout": 2,
+   "insider": 0
+  },
+  "team_score": 75
+ },
+ {
+  "date": "2026-12-18",
+  "list": "catalysts",
+  "symbol": "RGTI",
+  "entry": 13.21,
+  "score": 59,
+  "team": {
+   "chart": -1,
+   "scout": -2,
+   "insider": 0
+  },
+  "team_score": 43
+ },
+ {
+  "date": "2026-12-18",
+  "list": "catalysts",
+  "symbol": "QNT",
+  "entry": 67.7,
+  "score": 58,
+  "team": {
+   "chart": 0,
+   "scout": 0,
+   "insider": 0
+  },
+  "team_score": 58
+ },
+ {
+  "date": "2026-12-18",
+  "list": "catalysts",
+  "symbol": "CHPT",
+  "entry": 11.86,
+  "score": 57,
+  "team": {
+   "chart": -1,
+   "scout": 2,
+   "insider": 0
+  },
+  "team_score": 61
+ },
+ {
+  "date": "2026-12-18",
+  "list": "core",
+  "symbol": "APP",
+  "entry": 491.71,
+  "score": 66,
+  "team": {
+   "chart": 1,
+   "scout": 2,
+   "insider": 0
+  },
+  "team_score": 82
+ },
+ {
+  "date": "2026-12-18",
+  "list": "core",
+  "symbol": "REGN",
+  "entry": 1029.9,
+  "score": 65,
+  "team": {
+   "chart": 1,
+   "scout": 2,
+   "insider": 0
+  },
+  "team_score": 81
  }
 ]
