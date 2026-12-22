@@ -4,20 +4,6 @@
    "cash": 0.0,
    "positions": [
     {
-     "symbol": "DMRA",
-     "name": "Damora Therapeutics, Inc.",
-     "qty": 6.311954,
-     "entry": 32.012,
-     "cost": 202.06,
-     "entry_date": "2026-12-14",
-     "bought_at": "2026-12-15",
-     "stop": 29.7711,
-     "target": 35.2132,
-     "score": 66,
-     "sector": "Healthcare",
-     "last_price": 33.27
-    },
-    {
      "symbol": "ORKA",
      "name": "Oruka Therapeutics, Inc.",
      "qty": 1.639902,
@@ -29,7 +15,7 @@
      "target": 135.1325,
      "score": 83,
      "sector": "Healthcare",
-     "last_price": 119.61
+     "last_price": 118.08
     },
     {
      "symbol": "ALKS",
@@ -43,7 +29,7 @@
      "target": 75.3813,
      "score": 73,
      "sector": "Healthcare",
-     "last_price": 69.58
+     "last_price": 66.6
     },
     {
      "symbol": "CRTO",
@@ -57,21 +43,35 @@
      "target": 29.1681,
      "score": 69,
      "sector": "Communication Services",
-     "last_price": 26.45
+     "last_price": 26.49
     },
     {
-     "symbol": "KYTX",
-     "name": "Kyverna Therapeutics, Inc.",
-     "qty": 34.372862,
-     "entry": 5.971,
-     "cost": 205.24,
-     "entry_date": "2026-12-17",
-     "bought_at": "2026-12-17",
-     "stop": 5.553,
-     "target": 6.5681,
-     "score": 70,
-     "sector": "Healthcare",
-     "last_price": 5.86
+     "symbol": "CARS",
+     "name": "Cars.com Inc.",
+     "qty": 11.863795,
+     "entry": 16.9469,
+     "cost": 201.05,
+     "entry_date": "2026-12-21",
+     "bought_at": "2026-12-22",
+     "stop": 15.7606,
+     "target": 18.6416,
+     "score": 74,
+     "sector": "Communication Services",
+     "last_price": 16.93
+    },
+    {
+     "symbol": "LYNX",
+     "name": "Lyntris Inc.",
+     "qty": 11.483936,
+     "entry": 17.5075,
+     "cost": 201.05,
+     "entry_date": "2026-12-21",
+     "bought_at": "2026-12-22",
+     "stop": 16.282,
+     "target": 19.2582,
+     "score": 73,
+     "sector": "Industrials",
+     "last_price": 17.49
     }
    ],
    "closed": [
@@ -244,9 +244,29 @@
      "reason": "time limit",
      "pnl": -6.01,
      "pnl_pct": -2.84
+    },
+    {
+     "symbol": "DMRA",
+     "entry": 32.012,
+     "exit": 33.4965,
+     "entry_date": "2026-12-14",
+     "exit_date": "2026-12-21",
+     "reason": "time limit",
+     "pnl": 9.37,
+     "pnl_pct": 4.64
+    },
+    {
+     "symbol": "KYTX",
+     "entry": 5.971,
+     "exit": 5.5474,
+     "entry_date": "2026-12-17",
+     "exit_date": "2026-12-21",
+     "reason": "stop-loss",
+     "pnl": -14.56,
+     "pnl_pct": -7.09
     }
    ],
-   "last_buy_session": "2026-12-18",
+   "last_buy_session": "2026-12-21",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -264,7 +284,7 @@
      "stop": 383.7834,
      "target": 511.7112,
      "score": 73,
-     "last_price": 447.92
+     "last_price": 447.76
     },
     {
      "symbol": "SN",
@@ -277,7 +297,7 @@
      "stop": 216.5944,
      "target": 288.7925,
      "score": 69,
-     "last_price": 253.02
+     "last_price": 253.36
     },
     {
      "symbol": "CHYM",
@@ -290,7 +310,7 @@
      "stop": 30.9279,
      "target": 41.2372,
      "score": 67,
-     "last_price": 33.98
+     "last_price": 33.24
     },
     {
      "symbol": "LTH",
@@ -303,7 +323,7 @@
      "stop": 42.2432,
      "target": 56.3243,
      "score": 67,
-     "last_price": 43.96
+     "last_price": 43.48
     },
     {
      "symbol": "U",
@@ -317,7 +337,7 @@
      "target": 57.4174,
      "score": 75,
      "sector": "Technology",
-     "last_price": 49.94
+     "last_price": 54.13
     }
    ],
    "closed": [
@@ -332,7 +352,7 @@
      "pnl_pct": -10.09
     }
    ],
-   "last_buy_session": "2026-12-18",
+   "last_buy_session": "2026-12-21",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -351,11 +371,11 @@
      "target": 354.0937,
      "score": 88,
      "sector": "Energy",
-     "last_price": 305.66
+     "last_price": 308.51
     }
    ],
    "closed": [],
-   "last_buy_session": "2026-12-18",
+   "last_buy_session": "2026-12-21",
    "start_date": "2026-12-10",
    "spy_start": 703.5
   }
@@ -464,9 +484,16 @@
    "steady": 993.11,
    "team": 992.7,
    "spy": 992.45
+  },
+  {
+   "date": "2026-12-21",
+   "fast": 992.39,
+   "steady": 1002.72,
+   "team": 1001.96,
+   "spy": 998.04
   }
  ],
  "start_date": "2026-12-01",
  "spy_start": 732.9199829101562,
- "spy_now": 727.3900146484375
+ "spy_now": 731.47998046875
 }
