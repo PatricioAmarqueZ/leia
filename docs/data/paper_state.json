@@ -15,7 +15,7 @@
      "target": 135.1325,
      "score": 83,
      "sector": "Healthcare",
-     "last_price": 118.08
+     "last_price": 118.975
     },
     {
      "symbol": "ALKS",
@@ -29,7 +29,7 @@
      "target": 75.3813,
      "score": 73,
      "sector": "Healthcare",
-     "last_price": 66.6
+     "last_price": 65.81
     },
     {
      "symbol": "CRTO",
@@ -43,7 +43,7 @@
      "target": 29.1681,
      "score": 69,
      "sector": "Communication Services",
-     "last_price": 26.49
+     "last_price": 26.53
     },
     {
      "symbol": "CARS",
@@ -57,7 +57,7 @@
      "target": 18.6416,
      "score": 74,
      "sector": "Communication Services",
-     "last_price": 16.93
+     "last_price": 16.985
     },
     {
      "symbol": "LYNX",
@@ -71,7 +71,7 @@
      "target": 19.2582,
      "score": 73,
      "sector": "Industrials",
-     "last_price": 17.49
+     "last_price": 16.7008
     }
    ],
    "closed": [
@@ -266,7 +266,7 @@
      "pnl_pct": -7.09
     }
    ],
-   "last_buy_session": "2026-12-21",
+   "last_buy_session": "2026-12-22",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -284,7 +284,7 @@
      "stop": 383.7834,
      "target": 511.7112,
      "score": 73,
-     "last_price": 447.76
+     "last_price": 450.91
     },
     {
      "symbol": "SN",
@@ -297,7 +297,7 @@
      "stop": 216.5944,
      "target": 288.7925,
      "score": 69,
-     "last_price": 253.36
+     "last_price": 249.735
     },
     {
      "symbol": "CHYM",
@@ -310,7 +310,7 @@
      "stop": 30.9279,
      "target": 41.2372,
      "score": 67,
-     "last_price": 33.24
+     "last_price": 32.83
     },
     {
      "symbol": "LTH",
@@ -323,7 +323,7 @@
      "stop": 42.2432,
      "target": 56.3243,
      "score": 67,
-     "last_price": 43.48
+     "last_price": 43.315
     },
     {
      "symbol": "U",
@@ -337,7 +337,7 @@
      "target": 57.4174,
      "score": 75,
      "sector": "Technology",
-     "last_price": 54.13
+     "last_price": 51.71
     }
    ],
    "closed": [
@@ -352,7 +352,7 @@
      "pnl_pct": -10.09
     }
    ],
-   "last_buy_session": "2026-12-21",
+   "last_buy_session": "2026-12-22",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -371,11 +371,11 @@
      "target": 354.0937,
      "score": 88,
      "sector": "Energy",
-     "last_price": 308.51
+     "last_price": 311.77
     }
    ],
    "closed": [],
-   "last_buy_session": "2026-12-21",
+   "last_buy_session": "2026-12-22",
    "start_date": "2026-12-10",
    "spy_start": 703.5
   }
@@ -491,9 +491,16 @@
    "steady": 1002.72,
    "team": 1001.96,
    "spy": 998.04
+  },
+  {
+   "date": "2026-12-22",
+   "fast": 983.43,
+   "steady": 989.0,
+   "team": 1012.54,
+   "spy": 990.45
   }
  ],
  "start_date": "2026-12-01",
  "spy_start": 732.9199829101562,
- "spy_now": 731.47998046875
+ "spy_now": 725.9199829101562
 }
