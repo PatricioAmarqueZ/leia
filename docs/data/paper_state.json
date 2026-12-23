@@ -266,7 +266,7 @@
      "pnl_pct": -7.09
     }
    ],
-   "last_buy_session": "2026-12-22",
+   "last_buy_session": "2026-12-21",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -352,7 +352,7 @@
      "pnl_pct": -10.09
     }
    ],
-   "last_buy_session": "2026-12-22",
+   "last_buy_session": "2026-12-21",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -375,9 +375,167 @@
     }
    ],
    "closed": [],
-   "last_buy_session": "2026-12-22",
+   "last_buy_session": "2026-12-21",
    "start_date": "2026-12-10",
    "spy_start": 703.5
+  },
+  "patient": {
+   "cash": 0.0,
+   "positions": [
+    {
+     "symbol": "MP",
+     "name": "MP Materials Corp.",
+     "qty": 4.893466,
+     "entry": 40.8708,
+     "cost": 200.0,
+     "entry_date": "2026-12-21",
+     "bought_at": "2026-12-23",
+     "stop": 36.7837,
+     "target": null,
+     "score": 60,
+     "sector": "Basic Materials",
+     "last_price": 40.83
+    },
+    {
+     "symbol": "OOMA",
+     "name": "Ooma, Inc.",
+     "qty": 7.756219,
+     "entry": 25.7858,
+     "cost": 200.0,
+     "entry_date": "2026-12-21",
+     "bought_at": "2026-12-23",
+     "stop": 23.2072,
+     "target": null,
+     "score": 52,
+     "sector": "Technology",
+     "last_price": 25.76
+    },
+    {
+     "symbol": "NXDR",
+     "name": "Nextdoor Holdings, Inc.",
+     "qty": 69.616794,
+     "entry": 2.8729,
+     "cost": 200.0,
+     "entry_date": "2026-12-21",
+     "bought_at": "2026-12-23",
+     "stop": 2.5856,
+     "target": null,
+     "score": 52,
+     "sector": "Communication Services",
+     "last_price": 2.87
+    },
+    {
+     "symbol": "BAND",
+     "name": "Bandwidth Inc.",
+     "qty": 4.221428,
+     "entry": 47.3773,
+     "cost": 200.0,
+     "entry_date": "2026-12-21",
+     "bought_at": "2026-12-23",
+     "stop": 42.6396,
+     "target": null,
+     "score": 51,
+     "sector": "Technology",
+     "last_price": 47.33
+    },
+    {
+     "symbol": "GTN",
+     "name": "Gray Media, Inc.",
+     "qty": 24.943845,
+     "entry": 8.018,
+     "cost": 200.0,
+     "entry_date": "2026-12-21",
+     "bought_at": "2026-12-23",
+     "stop": 7.2162,
+     "target": null,
+     "score": 50,
+     "sector": "Communication Services",
+     "last_price": 8.01
+    }
+   ],
+   "closed": [],
+   "last_buy_session": "2026-12-21",
+   "start_date": "2026-12-21",
+   "spy_start": 731.47998046875
+  },
+  "random": {
+   "cash": 0.0,
+   "positions": [
+    {
+     "symbol": "BAH",
+     "name": "Booz Allen Hamilton Holding Cor",
+     "qty": 1.854122,
+     "entry": 107.8678,
+     "cost": 200.0,
+     "entry_date": "2026-12-21",
+     "bought_at": "2026-12-23",
+     "stop": 100.317,
+     "target": 118.6545,
+     "score": null,
+     "sector": null,
+     "last_price": 107.76
+    },
+    {
+     "symbol": "STEP",
+     "name": "StepStone Group Inc.",
+     "qty": 4.903072,
+     "entry": 40.7907,
+     "cost": 200.0,
+     "entry_date": "2026-12-21",
+     "bought_at": "2026-12-23",
+     "stop": 37.9354,
+     "target": 44.8698,
+     "score": null,
+     "sector": null,
+     "last_price": 40.75
+    },
+    {
+     "symbol": "AGNC",
+     "name": "AGNC Investment Corp.",
+     "qty": 24.425452,
+     "entry": 8.1882,
+     "cost": 200.0,
+     "entry_date": "2026-12-21",
+     "bought_at": "2026-12-23",
+     "stop": 7.615,
+     "target": 9.007,
+     "score": null,
+     "sector": null,
+     "last_price": 8.18
+    },
+    {
+     "symbol": "BRX",
+     "name": "Brixmor Property Group Inc.",
+     "qty": 6.777483,
+     "entry": 29.5095,
+     "cost": 200.0,
+     "entry_date": "2026-12-21",
+     "bought_at": "2026-12-23",
+     "stop": 27.4438,
+     "target": 32.4604,
+     "score": null,
+     "sector": null,
+     "last_price": 29.48
+    },
+    {
+     "symbol": "IOVA",
+     "name": "Iovance Biotherapeutics, Inc.",
+     "qty": 32.487837,
+     "entry": 6.1561,
+     "cost": 200.0,
+     "entry_date": "2026-12-21",
+     "bought_at": "2026-12-23",
+     "stop": 5.7252,
+     "target": 6.7718,
+     "score": null,
+     "sector": null,
+     "last_price": 6.15
+    }
+   ],
+   "closed": [],
+   "last_buy_session": "2026-12-21",
+   "start_date": "2026-12-21",
+   "spy_start": 731.47998046875
   }
  },
  "history": [
@@ -486,21 +644,23 @@
    "spy": 992.45
   },
   {
-   "date": "2026-12-21",
-   "fast": 992.39,
-   "steady": 1002.72,
-   "team": 1001.96,
-   "spy": 998.04
-  },
-  {
    "date": "2026-12-22",
    "fast": 983.66,
    "steady": 977.47,
    "team": 1014.3,
    "spy": 994.24
+  },
+  {
+   "date": "2026-12-21",
+   "fast": 983.66,
+   "steady": 977.47,
+   "team": 1014.3,
+   "patient": 999.0,
+   "random": 999.0,
+   "spy": 998.04
   }
  ],
  "start_date": "2026-12-01",
  "spy_start": 732.9199829101562,
- "spy_now": 728.7000122070312
+ "spy_now": 731.47998046875
 }
