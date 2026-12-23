@@ -130,6 +130,15 @@ td{padding:8px 10px;border-bottom:1px solid var(--line)} td.n{font-family:var(--
 .recap .tile small{display:block;color:var(--ink2);font-size:12.5px;margin-top:6px;line-height:1.4}
 .stale{border:1px solid var(--warn);color:var(--warn);padding:10px 14px;margin-top:12px;font-size:13.5px;display:none}
 .empty{color:var(--ink2);padding:8px 0}
+.check{list-style:none;margin:0;padding:0}
+.check li{display:grid;grid-template-columns:22px 1fr;gap:4px 10px;padding:10px 0;border-top:1px solid var(--line)}
+.check li:first-child{border-top:0}
+.check .ic{font-family:var(--mono);font-weight:700;text-align:center}
+.check .pass .ic{color:var(--up)} .check .fail .ic{color:var(--down)} .check .waiting .ic{color:var(--ink3)}
+.check .t{color:var(--ink)} .check .dt{grid-column:2;color:var(--ink2);font-size:13px}
+.bar{grid-column:2;height:4px;background:var(--line);margin-top:4px} .bar i{display:block;height:100%;background:var(--cy)}
+.verdict-line{font-size:15px;color:var(--ink);margin:0 0 6px}
+tr.live td{color:var(--cy)}
 .bots{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
 .bot .v{font-family:var(--mono);font-size:26px;margin-top:6px}
 .bot small{display:block;color:var(--ink2);font-size:12.5px;line-height:1.45;margin-top:6px}
@@ -184,6 +193,23 @@ footer{margin-top:36px;color:var(--ink3);font-size:12.5px;line-height:1.5;border
         <div class="panel" id="teamTop"></div>
       </div>
     </div>
+  </section>
+
+  <section id="readySec" hidden>
+    <h2>Ready for real money?</h2>
+    <p class="sub">Goals written down in advance, so the decision rests on evidence instead of a good or bad week. Meeting every goal is not a guarantee, and the choice is always yours.</p>
+    <div class="panel"><p class="verdict-line" id="readyHead"></p><ul class="check" id="readyList"></ul></div>
+  </section>
+
+  <section id="btSec" hidden>
+    <h2>Backtest: Leia's rules on the past 2 years</h2>
+    <p class="sub" id="btSub"></p>
+    <div class="two">
+      <div class="panel" id="btVerdict"></div>
+      <div class="panel" id="btFwd"></div>
+    </div>
+    <div class="two" id="btRules" style="margin-top:14px"></div>
+    <details class="trades" style="margin-top:10px"><summary>What the backtest can't tell you</summary><ul id="btLimits" style="color:var(--ink2);font-size:13px"></ul></details>
   </section>
 
   <section id="botSec" hidden>
@@ -408,6 +434,8 @@ const SERIES = [
   {key: 'fast', label: 'Fast bot', color: '#4de8ff', dash: ''},
   {key: 'steady', label: 'Steady bot', color: '#c4a1ff', dash: ''},
   {key: 'team', label: 'Team bot', color: '#ffd36b', dash: ''},
+  {key: 'patient', label: 'Patient bot', color: '#7dffb0', dash: ''},
+  {key: 'random', label: 'Random bot', color: '#ff8fa3', dash: '2 4'},
   {key: 'spy', label: 'S&P 500', color: '#8aa0b6', dash: '6 5'},
 ];
 const money = v => v == null ? '–' : '$' + v.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
@@ -461,14 +489,14 @@ function bots(pp){
     const b = pp.bots[sr.key]; if (!b) continue;
     const vs = b.spy_return_pct == null ? '' : ` · S&P ${pct(b.spy_return_pct, 1)}` + (b.start_date && b.start_date !== pp.start_date ? ` since ${b.start_date.slice(5)}` : '');
     box.append(h('div', {class: 'tile bot'},
-      h('div', {class: 'label'}, h('span', {class: 'sw', style: 'background:' + sr.color}), b.label),
+      h('div', {class: 'label'}, h('span', {class: 'sw', style: 'background:' + sr.color}), b.label, b.test ? h('span', {class: 'tag', style: 'margin-left:8px'}, sr.key === 'random' ? 'control' : 'test') : null),
       h('div', {class: 'v'}, money(b.equity), ' ', h('span', {class: cls(b.return_pct), style: 'font-size:14px'}, pct(b.return_pct, 1))),
       h('small', {}, `${b.trades} closed trade${b.trades === 1 ? '' : 's'}` + (b.win_rate == null ? '' : ` · ${b.win_rate.toFixed(0)}% winners`) + vs),
       h('small', {}, b.about)));
     const pos = b.positions.length ? h('table', {},
       h('thead', {}, h('tr', {}, h('th', {}, 'Holding'), h('th', {class: 'n'}, 'Bought'), h('th', {class: 'n'}, 'Now'), h('th', {class: 'n'}, 'Change'), h('th', {class: 'n'}, 'Sells at'))),
       h('tbody', {}, b.positions.map(p => h('tr', {}, h('td', {class: 'mono'}, p.symbol), h('td', {class: 'n'}, '$' + p.entry.toFixed(2)), h('td', {class: 'n'}, '$' + p.last.toFixed(2)),
-        h('td', {class: 'n ' + cls(p.pct)}, pct(p.pct, 1)), h('td', {class: 'n', style: 'color:var(--ink3)'}, `$${p.stop.toFixed(2)} / $${p.target.toFixed(2)}`)))))
+        h('td', {class: 'n ' + cls(p.pct)}, pct(p.pct, 1)), h('td', {class: 'n', style: 'color:var(--ink3)'}, `$${p.stop.toFixed(2)} / ` + (p.target == null ? 'no target' : `$${p.target.toFixed(2)}`))))))
       : h('p', {class: 'empty'}, 'All cash right now.');
     const done = b.recent.length ? h('details', {class: 'trades'}, h('summary', {}, `Last ${b.recent.length} closed trades`), h('table', {},
       h('thead', {}, h('tr', {}, h('th', {}, 'Stock'), h('th', {}, 'Why sold'), h('th', {class: 'n'}, 'Result'), h('th', {class: 'n'}, 'Profit'))),
@@ -478,6 +506,47 @@ function bots(pp){
     tables.append(h('div', {}, h('h2', {style: 'margin-top:20px'}, b.label + ' holdings'), h('div', {class: 'panel'}, pos, done)));
   }
   eqChart(pp.history);
+}
+
+function ready(r){
+  const sec = $('readySec');
+  if (!r || !r.items) { sec.hidden = true; return; }
+  sec.hidden = false;
+  $('readyHead').textContent = r.headline + (r.lead_bot ? ` Judging the ${r.lead_bot}, the strongest practice bot right now.` : '');
+  const icon = {pass: '✓', fail: '✗', waiting: '…'};
+  $('readyList').replaceChildren(...r.items.map(i => h('li', {class: i.status},
+    h('span', {class: 'ic', 'aria-label': i.status}, icon[i.status] || '?'), h('span', {class: 't'}, i.title),
+    h('span', {class: 'dt'}, i.detail),
+    i.status === 'waiting' && i.progress != null ? h('span', {class: 'bar'}, h('i', {style: `width:${Math.round(i.progress * 100)}%`})) : null)));
+}
+
+function backtest(bt){
+  const sec = $('btSec');
+  if (!bt || !bt.bots) { sec.hidden = true; return; }
+  sec.hidden = false;
+  $('btSub').textContent = `${bt.stocks.toLocaleString()} stocks, ${bt.period.start} to ${bt.period.end} (${bt.period.scan_days} trading days). Each day it reruns Leia's scoring on that day's prices only, buys at the next morning's open, and compares her picks with random stocks. Holding the S&P 500 returned ${pct(bt.spy_return_pct, 1)} over the same time. Last run ${bt.generated_at.slice(0, 10)}.`;
+  const names = {catalysts: 'Short-term picks', core: 'Steady picks'};
+  const v = bt.verdict || {};
+  $('btVerdict').replaceChildren(h('div', {class: 'label'}, 'Verdict'), ...Object.keys(names).filter(k => v[k]).map(k => h('div', {style: 'margin-top:10px'},
+    h('p', {class: 'verdict-line'}, `${names[k]} beat random stocks in ${v[k].beat_random} of ${v[k].rule_sets} rule sets`),
+    h('small', {style: 'color:var(--ink2)'}, `Typical result ${pct(v[k].median_return_pct, 0)} vs ${pct(v[k].median_random_pct, 0)} for random stocks. Today's live rules (${v[k].live.label}): ${pct(v[k].live.return_pct, 0)}, worst drop ${v[k].live.max_drop_pct.toFixed(0)}%. Best rules: ${v[k].best.label}, ${pct(v[k].best.return_pct, 0)}.`))));
+  const f = bt.forward || {}, rows = [['catalysts_top5', 'Top 5 short-term'], ['catalysts', 'All 20 short-term'], ['core_top5', 'Top 5 steady'], ['core', 'All 12 steady'], ['every_stock', 'Average stock'], ['every_big_stock', 'Average big stock']];
+  const hz = ['1d', '5d', '10d', '20d'];
+  $('btFwd').replaceChildren(h('div', {class: 'label'}, 'Average result per pick'), h('table', {style: 'margin-top:8px'},
+    h('thead', {}, h('tr', {}, h('th', {}, 'Held for'), ...hz.map(x => h('th', {class: 'n'}, x.replace('d', ' day' + (x === '1d' ? '' : 's')))))),
+    h('tbody', {}, rows.filter(([k]) => f[k]).map(([k, lab]) => h('tr', {}, h('td', {}, lab), ...hz.map(x => { const c = f[k][x]; return h('td', {class: 'n ' + (c ? cls(c.avg) : '')}, c ? pct(c.avg, 2) : '–'); }))))),
+    h('small', {style: 'color:var(--ink3)'}, `Based on ${((f.catalysts || {})['5d'] || {}).n?.toLocaleString() || 0} short-term picks.`));
+  const box = $('btRules'); box.textContent = '';
+  for (const k of Object.keys(names)) {
+    const list = bt.bots[k]; if (!list) continue;
+    const show = list.slice(0, 6); const live = list.find(r => r.live_rules); if (live && !show.includes(live)) show.push(live);
+    box.append(h('div', {class: 'panel'}, h('div', {class: 'label'}, `${names[k]}: best bot rules`), h('table', {style: 'margin-top:8px'},
+      h('thead', {}, h('tr', {}, h('th', {}, 'Rules'), h('th', {class: 'n'}, 'Return'), h('th', {class: 'n'}, 'Random'), h('th', {class: 'n'}, 'Worst drop'), h('th', {class: 'n'}, 'Wins'))),
+      h('tbody', {}, show.map(r => h('tr', {class: r.live_rules ? 'live' : ''}, h('td', {}, r.label + (r.live_rules ? ' (live now)' : '')),
+        h('td', {class: 'n ' + cls(r.return_pct)}, pct(r.return_pct, 0)), h('td', {class: 'n'}, pct(r.random_return_pct, 0)),
+        h('td', {class: 'n down'}, r.max_drop_pct.toFixed(0) + '%'), h('td', {class: 'n'}, r.win_rate == null ? '–' : r.win_rate.toFixed(0) + '%')))))));
+  }
+  $('btLimits').replaceChildren(...(bt.limits || []).map(x => h('li', {}, x)));
 }
 
 let FILTER = 'all';
@@ -526,6 +595,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catc
 async function load(){
   try {
     const [d, sc] = await Promise.all([fetch('data/latest.json', {cache: 'no-store'}).then(r => r.json()), fetch('data/scorecard.json', {cache: 'no-store'}).then(r => r.json()).catch(() => ({}))]);
+    fetch('data/backtest.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(backtest).catch(() => backtest(null));
     DIGEST = d;
     $('greeting').textContent = d.greeting; $('summary').textContent = d.summary;
     $('stamp').textContent = 'Scan ' + new Date(d.generated_at).toLocaleString('en-GB', {day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit'});
@@ -535,7 +605,7 @@ async function load(){
     strip.append(h('div', {class: 'tile'}, h('div', {class: 'label'}, 'Stocks scanned'), h('div', {class: 'v'}, d.universe_size.toLocaleString())));
     strip.append(h('div', {class: 'tile'}, h('div', {class: 'label'}, 'Market'), h('div', {class: 'v'}, ({PRE: 'Pre-market', REGULAR: 'Open', POST: 'After hours'})[d.market_state] || 'Closed')));
     $('catalysts').replaceChildren(...d.catalysts.map(card)); $('core').replaceChildren(...d.core.map(card));
-    applyFilter(); recap(d.since_last); freshness(d); team(d.team); bots(d.paper);
+    applyFilter(); recap(d.since_last); freshness(d); team(d.team); ready(d.readiness); bots(d.paper);
     scorecard(sc); earnings(d.earnings); $('disc').textContent = d.disclaimer + ' Data: Yahoo Finance (delayed, unofficial).';
   } catch (e) { $('err').textContent = 'Leia could not load the latest scan: ' + e.message; }
 }

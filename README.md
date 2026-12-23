@@ -42,3 +42,15 @@ The dashboard's data is plain JSON at stable URLs under your Pages site:
 | Boss | Runs them all, checks each finished with fresh data, writes the daily team report |
 
 All rule-based and free. Nothing trades real money.
+
+## Getting real feedback
+
+- **Backtest** (`python -m leia.backtest`, also every Sunday in the cloud): replays Leia's own scoring on two years
+  of prices for every stock, buying at the next day's open, and compares her picks and 27+12 bot rule sets with
+  random stocks. Price and volume only, and today's stock list (survivorship bias), so the random comparison is the
+  fair test. Results: `docs/data/backtest.json` and the dashboard's Backtest section.
+- **Test bots**: the Patient bot (Fast bot's picks, held 20 days, -10% stop, no target) and the Random bot
+  (random stocks, Fast bot rules) run beside the others, so rules and luck are graded live.
+- **Readiness checklist** (`leia/readiness.py`): seven goals written down in advance (backtest beats random,
+  live picks beat the S&P after 20 days, 50+ trades, 60+ trading days, beats the S&P and the Random bot,
+  worst drop under 15%, still ahead without the 2 best trades). Evidence, not a guarantee; the decision is yours.

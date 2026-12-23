@@ -1,0 +1,27 @@
+name: Leia weekly backtest
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 14 * * 0"   # Sundays, while markets are closed
+permissions:
+  contents: write
+concurrency: leia-scan
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt numpy
+      - run: python -m leia.backtest
+      - name: Save backtest
+        run: |
+          git config user.name "leia-bot"
+          git config user.email "leia-bot@users.noreply.github.com"
+          git add docs/data/backtest.json
+          git diff --cached --quiet || git commit -m "Leia backtest $(date -u +%F)"
+          git pull --rebase -q && git push

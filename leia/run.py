@@ -11,6 +11,7 @@ from pathlib import Path
 
 from . import notify, paper, persona, scorecard, signals, sources
 from .agents import boss
+from . import readiness
 
 N_CATALYST, N_CORE = 20, 12
 
@@ -178,6 +179,11 @@ def main():
         digest["paper"] = clean(paper.step(out / "paper_state.json", digest, snaps, hist.get("SPY"), buy_day))
     except Exception as e:  # noqa: BLE001 - the practice bot must never stop the daily scan
         print(f"[leia] practice bot skipped: {e!r}")
+    try:
+        digest["readiness"] = clean(readiness.check(digest.get("paper"), graded_sc,
+                                                    load_json(out / "backtest.json", None)))
+    except Exception as e:  # noqa: BLE001
+        print(f"[leia] readiness skipped: {e!r}")
     (out / "latest.json").write_text(json.dumps(digest, indent=1))
     (out / "history" / f"{date}.json").write_text(json.dumps(digest))
 

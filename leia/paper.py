@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import random
 from pathlib import Path
 
 import pandas as pd
@@ -32,6 +33,13 @@ SLEEVES = {
     "team": {"label": "Team bot", "list": "team_buys", "slots": 5, "stop": 0.08, "target": 0.15, "hold": 10,
              "about": "Buys what the agent team agrees on, within the Risk Manager's limits. "
                       "Sells at -8%, +15%, or after 10 trading days."},
+    # Test bots: same money, different rules, so the rules themselves get graded.
+    "patient": {"label": "Patient bot", "list": "catalysts", "slots": 5, "stop": 0.10, "target": None, "hold": 20,
+                "test": True,
+                "about": "Test: the Fast bot's picks, held longer. Sells at -10% or after 20 trading days, no profit target."},
+    "random": {"label": "Random bot", "list": None, "slots": 5, "stop": 0.07, "target": 0.10, "hold": 5,
+               "test": True,
+               "about": "Control: picks 5 random stocks with the Fast bot's rules. If Leia can't beat this, her picks are luck."},
 }
 
 
@@ -80,7 +88,7 @@ def _manage(sl, rules, bars_by_sym, prices, today, session):
                     _sell(sl, pos, min(pos["stop"], bar["Open"]), d, "stop-loss")
                     done = True
                     break
-                if bar["High"] >= pos["target"]:
+                if pos.get("target") and bar["High"] >= pos["target"]:
                     _sell(sl, pos, max(pos["target"], bar["Open"]), d, "profit target")
                     done = True
                     break
@@ -109,10 +117,17 @@ def _buy(sl, rules, picks, prices, today, session):
         sl["positions"].append({
             "symbol": p["symbol"], "name": p.get("name"), "qty": round(qty, 6), "entry": round(price, 4),
             "cost": round(budget, 2), "entry_date": session, "bought_at": today,
-            "stop": round(price * (1 - rules["stop"]), 4), "target": round(price * (1 + rules["target"]), 4),
+            "stop": round(price * (1 - rules["stop"]), 4),
+            "target": round(price * (1 + rules["target"]), 4) if rules["target"] else None,
             "score": p.get("score"), "sector": p.get("sector"), "last_price": prices[p["symbol"]],
         })
     sl["last_buy_session"] = session
+
+
+def _random_picks(snaps, session, n=15):
+    """A repeatable random draw (seeded by the trading day) from the same liquid universe Leia scans."""
+    pool = sorted(s for s, v in snaps.items() if v.get("price") and (v.get("market_cap") or 0) >= 300e6)
+    return [{"symbol": s, "name": snaps[s].get("name")} for s in random.Random(session).sample(pool, min(n, len(pool)))]
 
 
 def _equity(sl):
@@ -132,7 +147,8 @@ def step(path, digest, snaps, spy_closes, session):
     for key, rules in SLEEVES.items():
         sl = st["sleeves"][key]
         _manage(sl, rules, bars_by_sym, prices, today, session)
-        _buy(sl, rules, digest.get(rules["list"]) or [], prices, today, session)
+        picks = digest.get(rules["list"]) or [] if rules["list"] else _random_picks(snaps, session)
+        _buy(sl, rules, picks, prices, today, session)
 
     spy_now = float(spy_closes.iloc[-1]) if spy_closes is not None and len(spy_closes) else None
     st.setdefault("start_date", session)
@@ -161,15 +177,24 @@ def summary(st):
         eq = _equity(sl)
         closed = sl["closed"]
         wins = sum(t["pnl"] > 0 for t in closed)
+        curve = [h[key] for h in st["history"] if h.get(key) is not None] + [eq]
+        peak, drop = START_CASH, 0.0
+        for v in curve:
+            peak = max(peak, v)
+            drop = min(drop, (v - peak) / peak * 100)
+        best2 = sum(sorted((t["pnl"] for t in closed), reverse=True)[:2])
         out["bots"][key] = {
-            "label": rules["label"], "about": rules["about"], "equity": round(eq, 2), "cash": round(sl["cash"], 2),
+            "label": rules["label"], "about": rules["about"], "test": bool(rules.get("test")), "equity": round(eq, 2), "cash": round(sl["cash"], 2),
             "return_pct": round((eq / START_CASH - 1) * 100, 2),
             "spy_return_pct": round((spy_now / sl["spy_start"] - 1) * 100, 2) if spy_now and sl.get("spy_start") else None,
             "start_date": sl.get("start_date"),
+            "max_drop_pct": round(drop, 2),
+            "without_best_2_pct": round((eq - max(best2, 0) - START_CASH) / START_CASH * 100, 2),
+            "trading_days": len(curve) - 1,
             "trades": len(closed), "win_rate": round(100 * wins / len(closed), 1) if closed else None,
             "positions": [{"symbol": p["symbol"], "entry": p["entry"], "last": round(p.get("last_price") or p["entry"], 4),
                            "pct": round(((p.get("last_price") or p["entry"]) / p["entry"] - 1) * 100, 2),
-                           "stop": p["stop"], "target": p["target"], "since": p["entry_date"]} for p in sl["positions"]],
+                           "stop": p["stop"], "target": p.get("target"), "since": p["entry_date"]} for p in sl["positions"]],
             "recent": list(reversed(closed[-8:])),
         }
     return out
@@ -178,6 +203,6 @@ def summary(st):
 def push_line(s):
     if not s or not s.get("bots"):
         return None
-    bits = [f"{b['label']} ${b['equity']:,.0f} ({b['return_pct']:+.1f}%)" for b in s["bots"].values()]
+    bits = [f"{b['label']} ${b['equity']:,.0f} ({b['return_pct']:+.1f}%)" for b in s["bots"].values() if not b.get("test")]
     spy = next(iter(s["bots"].values())).get("spy_return_pct")
     return "Practice: " + ", ".join(bits) + (f" vs S&P {spy:+.1f}%" if spy is not None else "")
