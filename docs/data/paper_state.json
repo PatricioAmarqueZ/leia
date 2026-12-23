@@ -15,7 +15,7 @@
      "target": 135.1325,
      "score": 83,
      "sector": "Healthcare",
-     "last_price": 118.975
+     "last_price": 120.4
     },
     {
      "symbol": "ALKS",
@@ -29,7 +29,7 @@
      "target": 75.3813,
      "score": 73,
      "sector": "Healthcare",
-     "last_price": 65.81
+     "last_price": 65.4
     },
     {
      "symbol": "CRTO",
@@ -43,7 +43,7 @@
      "target": 29.1681,
      "score": 69,
      "sector": "Communication Services",
-     "last_price": 26.53
+     "last_price": 26.68
     },
     {
      "symbol": "CARS",
@@ -57,7 +57,7 @@
      "target": 18.6416,
      "score": 74,
      "sector": "Communication Services",
-     "last_price": 16.985
+     "last_price": 16.93
     },
     {
      "symbol": "LYNX",
@@ -71,7 +71,7 @@
      "target": 19.2582,
      "score": 73,
      "sector": "Industrials",
-     "last_price": 16.7008
+     "last_price": 16.58
     }
    ],
    "closed": [
@@ -284,7 +284,7 @@
      "stop": 383.7834,
      "target": 511.7112,
      "score": 73,
-     "last_price": 450.91
+     "last_price": 449.27
     },
     {
      "symbol": "SN",
@@ -297,7 +297,7 @@
      "stop": 216.5944,
      "target": 288.7925,
      "score": 69,
-     "last_price": 249.735
+     "last_price": 235.76
     },
     {
      "symbol": "CHYM",
@@ -310,7 +310,7 @@
      "stop": 30.9279,
      "target": 41.2372,
      "score": 67,
-     "last_price": 32.83
+     "last_price": 33.27
     },
     {
      "symbol": "LTH",
@@ -323,7 +323,7 @@
      "stop": 42.2432,
      "target": 56.3243,
      "score": 67,
-     "last_price": 43.315
+     "last_price": 43.1
     },
     {
      "symbol": "U",
@@ -337,7 +337,7 @@
      "target": 57.4174,
      "score": 75,
      "sector": "Technology",
-     "last_price": 51.71
+     "last_price": 51.5
     }
    ],
    "closed": [
@@ -371,7 +371,7 @@
      "target": 354.0937,
      "score": 88,
      "sector": "Energy",
-     "last_price": 311.77
+     "last_price": 312.31
     }
    ],
    "closed": [],
@@ -494,13 +494,13 @@
   },
   {
    "date": "2026-12-22",
-   "fast": 983.43,
-   "steady": 989.0,
-   "team": 1012.54,
-   "spy": 990.45
+   "fast": 983.66,
+   "steady": 977.47,
+   "team": 1014.3,
+   "spy": 994.24
   }
  ],
  "start_date": "2026-12-01",
  "spy_start": 732.9199829101562,
- "spy_now": 725.9199829101562
+ "spy_now": 728.7000122070312
 }
