@@ -1,50 +1,8 @@
 {
  "sleeves": {
   "fast": {
-   "cash": 0.0,
+   "cash": 595.8680618155998,
    "positions": [
-    {
-     "symbol": "ORKA",
-     "name": "Oruka Therapeutics, Inc.",
-     "qty": 1.639902,
-     "entry": 122.8477,
-     "cost": 201.46,
-     "entry_date": "2026-12-16",
-     "bought_at": "2026-12-16",
-     "stop": 114.2484,
-     "target": 135.1325,
-     "score": 83,
-     "sector": "Healthcare",
-     "last_price": 118.47
-    },
-    {
-     "symbol": "ALKS",
-     "name": "Alkermes plc",
-     "qty": 2.939775,
-     "entry": 68.5285,
-     "cost": 201.46,
-     "entry_date": "2026-12-16",
-     "bought_at": "2026-12-16",
-     "stop": 63.7315,
-     "target": 75.3813,
-     "score": 73,
-     "sector": "Healthcare",
-     "last_price": 65.5875
-    },
-    {
-     "symbol": "CRTO",
-     "name": "Criteo S.A.",
-     "qty": 7.597472,
-     "entry": 26.5165,
-     "cost": 201.46,
-     "entry_date": "2026-12-16",
-     "bought_at": "2026-12-16",
-     "stop": 24.6603,
-     "target": 29.1681,
-     "score": 69,
-     "sector": "Communication Services",
-     "last_price": 26.53
-    },
     {
      "symbol": "CARS",
      "name": "Cars.com Inc.",
@@ -57,7 +15,7 @@
      "target": 18.6416,
      "score": 74,
      "sector": "Communication Services",
-     "last_price": 16.995
+     "last_price": 17.0
     },
     {
      "symbol": "UUUU",
@@ -71,7 +29,7 @@
      "target": 7.5701,
      "score": 68,
      "sector": "Energy",
-     "last_price": 6.875
+     "last_price": 6.55
     }
    ],
    "closed": [
@@ -274,6 +232,36 @@
      "reason": "stop-loss",
      "pnl": -14.26,
      "pnl_pct": -7.09
+    },
+    {
+     "symbol": "ORKA",
+     "entry": 122.8477,
+     "exit": 121.5284,
+     "entry_date": "2026-12-16",
+     "exit_date": "2026-12-23",
+     "reason": "time limit",
+     "pnl": -2.17,
+     "pnl_pct": -1.07
+    },
+    {
+     "symbol": "ALKS",
+     "entry": 68.5285,
+     "exit": 66.2237,
+     "entry_date": "2026-12-16",
+     "exit_date": "2026-12-23",
+     "reason": "time limit",
+     "pnl": -6.78,
+     "pnl_pct": -3.36
+    },
+    {
+     "symbol": "CRTO",
+     "entry": 26.5165,
+     "exit": 26.5734,
+     "entry_date": "2026-12-16",
+     "exit_date": "2026-12-23",
+     "reason": "time limit",
+     "pnl": 0.43,
+     "pnl_pct": 0.21
     }
    ],
    "last_buy_session": "2026-12-23",
@@ -294,7 +282,7 @@
      "stop": 383.7834,
      "target": 511.7112,
      "score": 73,
-     "last_price": 447.9
+     "last_price": 450.14
     },
     {
      "symbol": "SN",
@@ -307,7 +295,7 @@
      "stop": 216.5944,
      "target": 288.7925,
      "score": 69,
-     "last_price": 240.845
+     "last_price": 244.66
     },
     {
      "symbol": "CHYM",
@@ -320,7 +308,7 @@
      "stop": 30.9279,
      "target": 41.2372,
      "score": 67,
-     "last_price": 33.725
+     "last_price": 33.925
     },
     {
      "symbol": "LTH",
@@ -333,7 +321,7 @@
      "stop": 42.2432,
      "target": 56.3243,
      "score": 67,
-     "last_price": 43.68
+     "last_price": 43.62
     },
     {
      "symbol": "U",
@@ -347,7 +335,7 @@
      "target": 57.4174,
      "score": 75,
      "sector": "Technology",
-     "last_price": 51.59
+     "last_price": 51.38
     }
    ],
    "closed": [
@@ -381,7 +369,7 @@
      "target": 354.0937,
      "score": 88,
      "sector": "Energy",
-     "last_price": 312.02
+     "last_price": 311.17
     }
    ],
    "closed": [],
@@ -390,7 +378,7 @@
    "spy_start": 703.5
   },
   "patient": {
-   "cash": 0.0,
+   "cash": 173.83326004579726,
    "positions": [
     {
      "symbol": "MP",
@@ -404,7 +392,7 @@
      "target": null,
      "score": 60,
      "sector": "Basic Materials",
-     "last_price": 45.0835
+     "last_price": 40.08
     },
     {
      "symbol": "OOMA",
@@ -418,7 +406,7 @@
      "target": null,
      "score": 52,
      "sector": "Technology",
-     "last_price": 25.83
+     "last_price": 25.7
     },
     {
      "symbol": "NXDR",
@@ -432,21 +420,7 @@
      "target": null,
      "score": 52,
      "sector": "Communication Services",
-     "last_price": 2.71
-    },
-    {
-     "symbol": "BAND",
-     "name": "Bandwidth Inc.",
-     "qty": 4.221428,
-     "entry": 47.3773,
-     "cost": 200.0,
-     "entry_date": "2026-12-21",
-     "bought_at": "2026-12-23",
-     "stop": 42.6396,
-     "target": null,
-     "score": 51,
-     "sector": "Technology",
-     "last_price": 43.82
+     "last_price": 2.65
     },
     {
      "symbol": "GTN",
@@ -460,10 +434,21 @@
      "target": null,
      "score": 50,
      "sector": "Communication Services",
-     "last_price": 7.97
+     "last_price": 7.77
     }
    ],
-   "closed": [],
+   "closed": [
+    {
+     "symbol": "BAND",
+     "entry": 47.3773,
+     "exit": 41.1788,
+     "entry_date": "2026-12-21",
+     "exit_date": "2026-12-22",
+     "reason": "stop-loss",
+     "pnl": -26.17,
+     "pnl_pct": -13.08
+    }
+   ],
    "last_buy_session": "2026-12-23",
    "start_date": "2026-12-21",
    "spy_start": 731.47998046875
@@ -483,7 +468,7 @@
      "target": 118.6545,
      "score": null,
      "sector": null,
-     "last_price": 107.695
+     "last_price": 106.32
     },
     {
      "symbol": "STEP",
@@ -497,7 +482,7 @@
      "target": 44.8698,
      "score": null,
      "sector": null,
-     "last_price": 40.75
+     "last_price": 41.32
     },
     {
      "symbol": "AGNC",
@@ -511,7 +496,7 @@
      "target": 9.007,
      "score": null,
      "sector": null,
-     "last_price": 8.1505
+     "last_price": 8.11
     },
     {
      "symbol": "BRX",
@@ -525,7 +510,7 @@
      "target": 32.4604,
      "score": null,
      "sector": null,
-     "last_price": 29.68
+     "last_price": 29.62
     },
     {
      "symbol": "IOVA",
@@ -539,7 +524,7 @@
      "target": 6.7718,
      "score": null,
      "sector": null,
-     "last_price": 6.16
+     "last_price": 6.26
     }
    ],
    "closed": [],
@@ -671,15 +656,15 @@
   },
   {
    "date": "2026-12-23",
-   "fast": 976.89,
-   "steady": 986.51,
-   "team": 1013.36,
-   "patient": 993.4,
-   "random": 999.84,
-   "spy": 997.94
+   "fast": 975.34,
+   "steady": 990.85,
+   "team": 1010.6,
+   "patient": 947.6,
+   "random": 1001.94,
+   "spy": 1002.07
   }
  ],
  "start_date": "2026-12-01",
  "spy_start": 732.9199829101562,
- "spy_now": 731.4099731445312
+ "spy_now": 734.4400024414062
 }

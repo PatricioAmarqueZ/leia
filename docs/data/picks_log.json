@@ -9597,5 +9597,83 @@
    "insider": 0
   },
   "team_score": 76
+ },
+ {
+  "date": "2026-12-23",
+  "list": "catalysts",
+  "symbol": "ELMT",
+  "entry": 24.77,
+  "score": 54,
+  "team": {
+   "chart": 0,
+   "scout": 0,
+   "insider": -1
+  },
+  "team_score": 49
+ },
+ {
+  "date": "2026-12-23",
+  "list": "catalysts",
+  "symbol": "CSCO",
+  "entry": 131.09,
+  "score": 45,
+  "team": {
+   "chart": 1,
+   "scout": 1,
+   "insider": 0
+  },
+  "team_score": 59
+ },
+ {
+  "date": "2026-12-23",
+  "list": "catalysts",
+  "symbol": "FRMI",
+  "entry": 2.24,
+  "score": 45,
+  "team": {
+   "chart": 0,
+   "scout": 0,
+   "insider": 2
+  },
+  "team_score": 55
+ },
+ {
+  "date": "2026-12-23",
+  "list": "catalysts",
+  "symbol": "IAM",
+  "entry": 22.12,
+  "score": 45,
+  "team": {
+   "chart": 0,
+   "scout": 2,
+   "insider": 0
+  },
+  "team_score": 60
+ },
+ {
+  "date": "2026-12-23",
+  "list": "catalysts",
+  "symbol": "EMBJ",
+  "entry": 20.5,
+  "score": 44,
+  "team": {
+   "chart": 0,
+   "scout": 1,
+   "insider": 0
+  },
+  "team_score": 52
+ },
+ {
+  "date": "2026-12-23",
+  "list": "catalysts",
+  "symbol": "RELY",
+  "entry": 27.39,
+  "score": 43,
+  "team": {
+   "chart": 1,
+   "scout": 1,
+   "insider": 2
+  },
+  "team_score": 67
  }
 ]
