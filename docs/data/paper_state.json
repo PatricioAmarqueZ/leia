@@ -316,7 +316,7 @@
      "pnl_pct": -10.0
     }
    ],
-   "last_buy_session": "2026-12-24",
+   "last_buy_session": "2026-12-25",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -402,7 +402,7 @@
      "pnl_pct": -10.09
     }
    ],
-   "last_buy_session": "2026-12-24",
+   "last_buy_session": "2026-12-25",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -449,7 +449,7 @@
      "target": 1332.4158,
      "score": 92,
      "sector": "Healthcare",
-     "last_price": 1157.275
+     "last_price": 1157.28
     },
     {
      "symbol": "CPAY",
@@ -492,7 +492,7 @@
      "pnl_pct": 2.59
     }
    ],
-   "last_buy_session": "2026-12-24",
+   "last_buy_session": "2026-12-25",
    "start_date": "2026-12-10",
    "spy_start": 703.5
   },
@@ -582,7 +582,7 @@
      "pnl_pct": -13.08
     }
    ],
-   "last_buy_session": "2026-12-24",
+   "last_buy_session": "2026-12-25",
    "start_date": "2026-12-21",
    "spy_start": 731.47998046875
   },
@@ -661,7 +661,7 @@
     }
    ],
    "closed": [],
-   "last_buy_session": "2026-12-24",
+   "last_buy_session": "2026-12-25",
    "start_date": "2026-12-21",
    "spy_start": 731.47998046875
   }
@@ -798,6 +798,15 @@
   },
   {
    "date": "2026-12-24",
+   "fast": 968.51,
+   "steady": 1002.83,
+   "team": 1025.58,
+   "patient": 962.33,
+   "random": 1011.76,
+   "spy": 1009.97
+  },
+  {
+   "date": "2026-12-25",
    "fast": 968.51,
    "steady": 1002.83,
    "team": 1025.58,

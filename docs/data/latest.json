@@ -1,11 +1,11 @@
 {
  "assistant": "Leia",
- "generated_at": "2026-12-24T19:42:08.765945-05:00",
- "date": "2026-12-24",
- "market_state": "POST",
- "universe_size": 2818,
+ "generated_at": "2026-12-25T19:32:40.972426-05:00",
+ "date": "2026-12-25",
+ "market_state": "CLOSED",
+ "universe_size": 2793,
  "greeting": "Good evening. Leia here. Markets are closed, so this is your look ahead.",
- "summary": "I've been through 2,818 stocks. 20 short-term setups made the cut, led by AGLT with a score of 65. For steadier holds, WMG tops the list.",
+ "summary": "I've been through 2,793 stocks. 20 short-term setups made the cut, led by AGLT with a score of 65. For steadier holds, WMG tops the list.",
  "market": {
   "S&P 500": {
    "price": 740.23,
@@ -29,14 +29,14 @@
    "price": 17.86,
    "move_pct": 23.34,
    "move_label": "day + after-hours",
-   "rel_volume": 3.13,
+   "rel_volume": 3.0,
    "market_cap": 4323725312.0,
    "score": 65,
    "confidence": "Medium",
    "risk": "Very high",
    "reasons": [
     "Up 23.3% day + after-hours",
-    "Trading 3.1x its normal volume, so real money is behind the move",
+    "Trading 3.0x its normal volume, so real money is behind the move",
     "Uptrend intact: above both its 50-day and 200-day averages",
     "Momentum: up 175% over the past month"
    ],
@@ -94,17 +94,17 @@
    ],
    "news": [
     {
+     "title": "Santa Delivers Big Gains for Agility Robotics (AGLT) Investors",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/santa-delivers-big-gains-agility-115202489.html",
+     "publisher": "Insider Monkey"
+    },
+    {
      "title": "Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing",
      "url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-moves-digit-051120928.html",
      "publisher": "Simply Wall St."
-    },
-    {
-     "title": "1 New Under-the-Radar Humanoid Robot Stock Just Blew Past Wall Street\u2019s Price Targets",
-     "url": "https://247wallst.com/investing/2026/12/22/1-new-under-the-radar-humanoid-robot-stock-just-blew-past-wall-streets-price-targets/",
-     "publisher": "24/7 Wall St."
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=AGLT",
    "team": {
     "chart": {
@@ -121,8 +121,16 @@
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 0,
+     "score": 1,
      "catalysts": [
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "Agility Robotics collaborates with Manhattan Associates, cuts staff",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR0FPc0JZa2RGWXdBeVlsNjBYdWRMNWVkVXFmRGhoX1JMRW95SnNveUpSSzlYc3BSbmp2T0o0RlVWYTRjYU92S1JUb2QxVW5PVGJ1d0E2TE1kV1I1NE1taEFfVklTYlZnOWlFeWxwUEN5RWZDUDRQNWN2ZzNwZnB2eHZlQzROODdVY3VVVFB2RVNUc3QtQXp3cw?oc=5",
+       "publisher": "The Robot Report",
+       "date": "2026-12-21"
+      },
       {
        "kind": "SEC filing",
        "weight": 0,
@@ -132,7 +140,7 @@
        "date": "2026-12-16"
       }
      ],
-     "headlines": 2,
+     "headlines": 27,
      "filings": 1
     },
     "insider": {
@@ -145,8 +153,8 @@
      "source": "SEC"
     }
    },
-   "team_score": 65,
-   "team_verdict": "Worth a look"
+   "team_score": 72,
+   "team_verdict": "Strong"
   },
   {
    "symbol": "CMRC",
@@ -156,14 +164,14 @@
    "price": 4.16,
    "move_pct": 26.6,
    "move_label": "day + after-hours",
-   "rel_volume": 45.81,
+   "rel_volume": 26.66,
    "market_cap": 346747104.0,
    "score": 58,
    "confidence": "Medium",
    "risk": "Very high",
    "reasons": [
     "Up 26.6% day + after-hours",
-    "Trading 45.8x its normal volume, so real money is behind the move",
+    "Trading 26.7x its normal volume, so real money is behind the move",
     "Uptrend intact: above both its 50-day and 200-day averages",
     "Momentum: up 24% over the past month"
    ],
@@ -213,17 +221,17 @@
    ],
    "news": [
     {
+     "title": "Commerce.com (CMRC) Stock Sees Fair Value Cut As Analysts Align With Take Private Deal",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/commerce-com-cmrc-stock-sees-001144974.html",
+     "publisher": "Simply Wall St."
+    },
+    {
      "title": "Shopify is Overvalued at 11.37X P/S: Buy, Sell or Hold the Stock?",
      "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-overvalued-11-37x-p-173000498.html",
      "publisher": "Zacks"
-    },
-    {
-     "title": "Shopify Drops 11% in a Year: Buy, Sell or Hold the Stock?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-drops-11-buy-sell-174100619.html",
-     "publisher": "Zacks"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CMRC",
    "team": {
     "chart": {
@@ -239,18 +247,42 @@
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 1,
+     "score": 2,
      "catalysts": [
       {
-       "kind": "SEC filing",
-       "weight": 1,
-       "title": "Signed a major agreement (8-K item 1.01)",
-       "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm",
-       "publisher": "SEC EDGAR",
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Why Commerce.com (CMRC) Stock Is Soaring Today: Agreed Buyout at $4.15",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWmZPLVNVbjh0ZGpZVzhKbms1TnBCX2dyRkdCVjNrSnZCcF9iWVNHdW9qWmZpc1BxempGS0g0alZWbGlZR3VhaTNtMTdlekd4ZXU2azd6Ri1KY2xOX1dod0Y5aFB2UWgzRTZtcDd0QTF6QkE5QlpRdFhUWlBzbGJBOXRRYVI2V2x5Ym41SVM3c050NGR1RTNqZ3VJZDBkaU51V2h1V3p3?oc=5",
+       "publisher": "GuruFocus",
+       "date": "2026-12-24"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Haveli Investments to acquire Commerce.com in a USD 380 million deal",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWWFjaXJIZEl3RFJ5UzUzQTJYeU0wX1BELWlZQThCcUM4Um1YYWRTR2JhdExNNWVud0o4cExsUWVxczVYb2dWX3FaaHZ6bk5RclFUZGdwREZ0eGJ2V05sQmgxNUJMYjFGbm0tWTIwa1laVmRfZWFjTUZ4czNPUndrZ1JYbzF3YVYtZllvTDRNbmlJVEZiN0R4SV9aT28wb2xQMEtXNGttNkZjMEpfdGhXc2lISUFfZkpBTHh0TTFTTFJvd0RPNF9GNXI4MA?oc=5",
+       "publisher": "The Paypers",
+       "date": "2026-12-24"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Haveli Investments to acquire Commerce.com for $380M",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWjdyYURGWFFaYk1OaGRVN25VSVlCeFVGelEzVXRzRzBwbno5VjBpdHh0MVlWYUpMSkVFZWJIQ2ZBQUsxaGVKQmgtUktTdHB5UGlRckc3bTdVVDUyWWotZzhpZHBsa1lHM1ZxMnB1b0tYYkF6WGJoYk9ENTJQdU80NFpsTnluR2VTRml4ODZGREtvX1o5ODFVWko3Q25RdjhuVFJzLXFOaTBQMy10bXhDUG15Ujc?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-23"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Commerce.com to Be Acquired by Haveli-Backed Buyer for $4.15 Per Share",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPelh4UUN4OFVIYW8ycUo4eFhfemVYRFBZQkp5Vno0TDQzYTViZFY0eWhncW1SWHJNX2JYMVRhM3dib2RuNXRuUkpiVGtkN3BjS0d4Z3l5Ry01SmlRYk1Cemc0RmpNM0RHRktiakcxbXBIdWFSck9HTjB3Qk5ZWDAxRkdmTmNvaEhLdHY5U1dyRmFnRW9Vc2RGVGJQaHZlLW5nX0M2ZmtzcDZZeVVwOHdvbWNsbWxyY21hUGI4TExlaXhFMmZtLURoeGpKcw?oc=5",
+       "publisher": "TradingView",
        "date": "2026-12-23"
       }
      ],
-     "headlines": 2,
+     "headlines": 27,
      "filings": 1
     },
     "insider": {
@@ -263,8 +295,8 @@
      "source": "SEC"
     }
    },
-   "team_score": 66,
-   "team_verdict": "Worth a look"
+   "team_score": 73,
+   "team_verdict": "Strong"
   },
   {
    "symbol": "RPD",
@@ -350,7 +382,7 @@
      "publisher": "Simply Wall St."
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=RPD",
    "team": {
     "chart": {
@@ -367,9 +399,18 @@
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 0,
-     "catalysts": [],
-     "headlines": 2,
+     "score": 1,
+     "catalysts": [
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "Rapid7 Collaborates With NVIDIA to Bring AI Security Testing Capability to Metasploit",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONFEtajlpMWZVQ0Q1ODN6aDRsazVKSGZzTU8wbVlaa1NwNVRnblRRbG9obGxvVVVldmJGdzRma2lyMXFBR3o1Qmk2MmNWa2NId2NzTzRiV1hqUjMzS2hwUjVDZ0ZZVjlob3I0NDRsSGZfeVNSdVNGbmhmQ3FGbWNtc25rc0QxR3RVNGxFQjlPQXkxUkpuY1Z5SmVQd2RKSXljcHRqU1RYWjhBSDJGbmtoNTlqNFZQdw?oc=5",
+       "publisher": "Moomoo",
+       "date": "2026-12-16"
+      }
+     ],
+     "headlines": 27,
      "filings": 0
     },
     "insider": {
@@ -382,8 +423,8 @@
      "source": "SEC"
     }
    },
-   "team_score": 66,
-   "team_verdict": "Worth a look"
+   "team_score": 73,
+   "team_verdict": "Strong"
   },
   {
    "symbol": "XIFR",
@@ -393,14 +434,14 @@
    "price": 10.78,
    "move_pct": 95.64,
    "move_label": "today",
-   "rel_volume": 13.81,
+   "rel_volume": 11.38,
    "market_cap": 1016260672.0,
    "score": 55,
    "confidence": "Medium",
    "risk": "Very high",
    "reasons": [
     "Up 95.6% today",
-    "Trading 13.8x its normal volume, so real money is behind the move",
+    "Trading 11.4x its normal volume, so real money is behind the move",
     "Uptrend intact: above both its 50-day and 200-day averages",
     "Momentum: up 68% over the past month"
    ],
@@ -419,7 +460,7 @@
     "bull": 11.3,
     "analysts": 9,
     "rating": "hold",
-    "rating_mean": 3.1429
+    "rating_mean": 3.0833
    },
    "daily_swing": 21.73,
    "ret_5d": 101.1194,
@@ -460,17 +501,17 @@
    ],
    "news": [
     {
-     "title": "NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal",
-     "url": "https://finance.yahoo.com/energy/articles/nextera-energy-nee-keep-30-201737777.html",
-     "publisher": "Simply Wall St."
+     "title": "NextEra Is the Quiet Winner in Ares\u2019 $11-a-Unit XPLR Buyout",
+     "url": "https://www.tikr.com/blog/nextera-is-the-quiet-winner-in-ares-11-a-unit-xplr-buyout?ref=yahoofinance&tlnk=yf-261225-pmhm7792",
+     "publisher": "TIKR"
     },
     {
-     "title": "Sector Update: Financial Stocks Rise in Afternoon Trading",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-afternoon-174238033.html",
-     "publisher": "MT Newswires"
+     "title": "Why NextEra Energy Could Make Sense To Own Through 3 ETFs",
+     "url": "https://finance.yahoo.com/energy/articles/why-nextera-energy-could-sense-121013550.html",
+     "publisher": "Simply Wall St."
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=XIFR",
    "team": {
     "chart": {
@@ -487,9 +528,42 @@
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 0,
-     "catalysts": [],
-     "headlines": 2,
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "XPLR Infrastructure, LP (XIFR) Agrees to $11.00 Cash Buyout, About 100% Premium",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOREw2a0VUc3VGTFF1SkdPdVJ1M1JGWEhtR1JKV0hSWWMtLVZxZ1huY3ZLcWc4N0RTMXhGN2J5YlN5YVpJcXNMeDNGVG9BQkUyUlBWX2ZOYVA4b21xWHVkX3hIYkFTOVlmX2NmU2tlbWM5WlFBV3pwdGpwc0YwN25QTFRoYlNZRnlLdWUtTGhrNjBRcDhWT1JFSjg3M00zMmlvZmZSbmZva2I1cjFVTUJ6MVRiRE81UF9hNkZLal9VaEpnRXF0UTloa0E5VndkT2pP?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-24"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Why Is XPLR Infrastructure (XIFR) Stock Up in Premarket Trading Today? Ares Buyout",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOU5MMjA1cE81OFhjYTh5cjdOM2dmTF8zWXlCbGVhYW9xREgyNlMtVVpZNGNlWGt4R09GSkFmMmphWEoyNUFPbGNZWWJSNnJLX0VQMmpaMWlwUVlJLWpMb0ZkN0Y0UzRybndrQm40T2lvaTNlREdLbG1ySjJkWk1OUDVmc05XQ0p5OW5KNVRKUzlROFpDNEF5cjNlOGdrUGY2Ti1ueDlqRUJkMDEwbkZDRF9MRVNvSk9zNkE?oc=5",
+       "publisher": "GuruFocus",
+       "date": "2026-12-24"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "XIFR Stock Nearly Doubles In Value On Ares\u2019 Acquisition Deal \u2014 Retail Calls Offer A \u2018Steal\u2019",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX2U2S0tFVkxhbDZscWJYcnlyQmJqeUk1OVoyVmEzZWJrSTZPWjlCU0EtaFlEY1F1QVFtMmZkekFrLUlrczA1OWVBTmVmbXVRTnVxMjRPVy1HWFF0TkljY2Q5N2hCa21nRjRZQ2VQX3M4cy1KdGRpUF9qU09POXZpQ0F5RkRYSjhUbGlfTEw0OFRpN2YyMlpaTWVXbWg?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-24"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "XPLR Infrastructure Signs $11-per-Unit Buyout Deal With Ares",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVnhWVjRXdHV1Ui10Uy13VjBlYy1vVDlEUm9NQV9vQm1nTnRQVzZWeGw0amZXUFRtWFdLZFkzTE42Y2h4R1VWb3owSVhvVm9ORS1aejZURWJoUjBqQ21mek1HZTQ2Ync3VkcwRzhNTHhKaW1QYmprRmxic2xTd1NvZUNDcnNkTDNRRVoySVR0SGdwdmMzYm1OcUVobjYyc3FSZmt5WHp0cGd2LTd3SGJBcU9qM2pVOVdEcUZJNjNtMmI?oc=5",
+       "publisher": "StockTitan",
+       "date": "2026-12-24"
+      }
+     ],
+     "headlines": 19,
      "filings": 0
     },
     "insider": {
@@ -502,8 +576,8 @@
      "source": "SEC"
     }
    },
-   "team_score": 47,
-   "team_verdict": "Weak"
+   "team_score": 62,
+   "team_verdict": "Worth a look"
   },
   {
    "symbol": "LYCA",
@@ -513,7 +587,7 @@
    "price": 46.81,
    "move_pct": 12.31,
    "move_label": "day + after-hours",
-   "rel_volume": 0.21,
+   "rel_volume": 0.22,
    "market_cap": 2701111808.0,
    "score": 50,
    "confidence": "Medium",
@@ -587,7 +661,7 @@
      "publisher": "Investor's Business Daily"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=LYCA",
    "team": {
     "chart": {
@@ -602,9 +676,18 @@
      "room_to_resistance_pct": 0.0
     },
     "scout": {
-     "score": 0,
-     "catalysts": [],
-     "headlines": 2,
+     "score": 1,
+     "catalysts": [
+      {
+       "kind": "Trial results",
+       "weight": 1,
+       "title": "Lycia Therapeutics (NASDAQ:LYCA) Stock Jumps 10% as IgE Degrader Posts 96% Reduction in Phase 1",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUnpSZEdYbkl6a1JUdlE5aVI0QlBUZDFHVmNKMWtrYlJ0NGVLYzJrWmNqMkNYUm0tYzdoUHJSd0FsTFBvRC02djNPRk9IMGJnbWVlODk0SjlkbUtveWVKdHRJeXd6a09zZ25aZ0t2dEpBMS0yZzJpNDVjcURGN21admVrVmhjbVFTSzBYeHo2aXpmMDJWUzZmMjhrLUFhUFlSQkhLTVJycnFHcnBocG1WTlJ0ODNpWC1JWS1Jb0VJQ3d6eDdh?oc=5",
+       "publisher": "kalkine.com",
+       "date": "2026-12-24"
+      }
+     ],
+     "headlines": 15,
      "filings": 0
     },
     "insider": {
@@ -617,7 +700,7 @@
      "source": "SEC"
     }
    },
-   "team_score": 55,
+   "team_score": 62,
    "team_verdict": "Worth a look"
   },
   {
@@ -628,14 +711,14 @@
    "price": 41.56,
    "move_pct": 7.13,
    "move_label": "day + after-hours",
-   "rel_volume": 3.09,
+   "rel_volume": 2.97,
    "market_cap": 7408817152.0,
-   "score": 50,
-   "confidence": "Medium",
+   "score": 49,
+   "confidence": "Speculative",
    "risk": "Very high",
    "reasons": [
     "Up 7.1% day + after-hours",
-    "Trading 3.1x its normal volume, so real money is behind the move",
+    "Trading 3.0x its normal volume, so real money is behind the move",
     "Momentum: up 18% over the past month",
     "16 analysts see 51% upside on average (target $62.94)",
     "22% of the float is sold short: fuel for a squeeze if it keeps rising"
@@ -695,17 +778,17 @@
    ],
    "news": [
     {
-     "title": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply",
-     "url": "https://finance.yahoo.com/markets/article/rare-earths-stocks-sink-as-us-china-agree-to-extend-trade-truce-135143195.html",
-     "publisher": "Yahoo Finance"
+     "title": "USA Rare Earth Rose 5% on Christmas Eve Despite a U.S.-China Truce Extension That Sank Rare-Earth Stocks Overnight",
+     "url": "https://247wallst.com/investing/2026/12/25/usa-rare-earth-rose-5-on-christmas-eve-despite-a-u-s-china-truce-extension-that-sank-rare-earth-stocks-overnight/",
+     "publisher": "24/7 Wall St."
     },
     {
-     "title": "USA Rare Earth Soars 6% on Chip Bill Pledge: Trump Says \u201cI\u2019m Going to Sign It\u201d",
-     "url": "https://www.tikr.com/blog/usa-rare-earth-soars-6-on-chip-bill-pledge-trump-says-im-going-to-sign-it?ref=yahoofinance&tlnk=yf-261224-c72jqfp2",
+     "title": "MP Materials Sank on the China Truce. Trump\u2019s Pledge to Sign the Chip Bill Could Reverse That",
+     "url": "https://www.tikr.com/blog/mp-materials-sank-on-the-china-truce-trumps-pledge-to-sign-the-chip-bill-could-reverse-that?ref=yahoofinance&tlnk=yf-261225-gccwrmf2",
      "publisher": "TIKR"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=MP",
    "team": {
     "chart": {
@@ -720,8 +803,16 @@
      "room_to_resistance_pct": 16.8
     },
     "scout": {
-     "score": 0,
+     "score": 1,
      "catalysts": [
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "MP Materials: Buy Rare Earth Weakness (Rating Upgrade) (NYSE:MP)",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQWVJWnhRYWZFODljODFkakRIRTZ2Qlh0NFFpdFlYUGdzY29ZVEpSUDl0NUpaTmFDX0QyV2UwUTlsU3NGdGdoYkVtT2VxcWJZbzhZby1FTHdjNmc1ejdhMVdVSHNUa2RIeHRQMldYZzhRU2F3OFdXN2hoTEJPVE00ZGNRTF8tMlp3ZFhxVGN3?oc=5",
+       "publisher": "Seeking Alpha",
+       "date": "2026-12-19"
+      },
       {
        "kind": "SEC filing",
        "weight": 0,
@@ -731,7 +822,7 @@
        "date": "2026-12-17"
       }
      ],
-     "headlines": 2,
+     "headlines": 27,
      "filings": 1
     },
     "insider": {
@@ -744,7 +835,7 @@
      "source": "SEC"
     }
    },
-   "team_score": 55,
+   "team_score": 62,
    "team_verdict": "Worth a look"
   },
   {
@@ -827,7 +918,7 @@
      "publisher": "Beet.TV"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=MGNI",
    "team": {
     "chart": {
@@ -843,9 +934,18 @@
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 0,
-     "catalysts": [],
-     "headlines": 2,
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Magnite Acquires Yospace, DAI Technology to Service CTV Advertising From Demand to Delivery",
+       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbFp1X3VMRTNmNUJuajVxWXVmMXN1azVzX05Nenl3NTVMWVlRclNFb0Z4cmpLaXMwUE92Q2NRM1FmWnVvTUxLb1FramJZWTRCWXlaZ0ZqaDNfLWNsLVZ3bWh5MFprRWNJa0tULTlkWTc1cmluclp0cTd4bnBYSEtDWWRhZVl5NU90a0s1anB3bkJfeG5JUWh6Sk0tVi1Ca2FHNEt1NjBYVkJUOGoxc2xpa1NNb01DNzVXaUlPbTRqdTFRbzB6dUZFVi1iTWV5RWxBMFVFQm95bVNBOGo3bDhZY3J1MTZFWGxvTGhVT3ZKRzdyenJHelBDNg?oc=5",
+       "publisher": "Streaming Media",
+       "date": "2026-12-21"
+      }
+     ],
+     "headlines": 27,
      "filings": 0
     },
     "insider": {
@@ -858,8 +958,8 @@
      "source": "SEC"
     }
    },
-   "team_score": 60,
-   "team_verdict": "Worth a look"
+   "team_score": 75,
+   "team_verdict": "Strong"
   },
   {
    "symbol": "SWRD",
@@ -935,7 +1035,7 @@
      "publisher": "Investing.com"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=SWRD",
    "team": {
     "chart": {
@@ -950,7 +1050,7 @@
      "room_to_resistance_pct": 16.5
     },
     "scout": {
-     "score": -2,
+     "score": -1,
      "catalysts": [
       {
        "kind": "Share offering",
@@ -959,26 +1059,10 @@
        "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000423/0001663577-26-000423-index.htm",
        "publisher": "SEC EDGAR",
        "date": "2026-12-21"
-      },
-      {
-       "kind": "Share offering",
-       "weight": -1,
-       "title": "Filed to sell new shares (424B3): can dilute holders",
-       "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000420/0001663577-26-000420-index.htm",
-       "publisher": "SEC EDGAR",
-       "date": "2026-12-15"
-      },
-      {
-       "kind": "Share offering",
-       "weight": -1,
-       "title": "Filed to sell new shares (424B3): can dilute holders",
-       "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000418/0001663577-26-000418-index.htm",
-       "publisher": "SEC EDGAR",
-       "date": "2026-12-15"
       }
      ],
-     "headlines": 2,
-     "filings": 3
+     "headlines": 11,
+     "filings": 1
     },
     "insider": {
      "buys": 0,
@@ -990,8 +1074,8 @@
      "source": "SEC"
     }
    },
-   "team_score": 21,
-   "team_verdict": "Skip"
+   "team_score": 29,
+   "team_verdict": "Weak"
   },
   {
    "symbol": "PUBM",
@@ -1076,7 +1160,7 @@
      "publisher": "Simply Wall St."
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=PUBM",
    "team": {
     "chart": {
@@ -1092,9 +1176,18 @@
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 0,
-     "catalysts": [],
-     "headlines": 2,
+     "score": 1,
+     "catalysts": [
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "B. Riley Securities maintains PubMatic at Buy, raises price target to $28 from $24",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUTRoLVRuM3gwbUdsLU1hZFlNLVB4R2FiRVNWWTF1Vl9CX0t1cVpyR3pOUzg0REZoOVoxOXdSRzNLb1RscDdZQVV4MVNBY2dJbnl3QmZVd25wb3dPT2ZETV9pbXZmTXRfT3FVM1ZIY0c4N2VaOEloX3NBSTBrRmpZLThLc29BczZfSzI2T241QjNvMUFQZDZsR3lKNGpONVRxenFDczJ5ejUxZUt5d1Zac1pxd2U4V3l3dF92Vk5abktNRlptZjctTUlxVk1LZDVqT3NoS05aOA?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-18"
+      }
+     ],
+     "headlines": 26,
      "filings": 0
     },
     "insider": {
@@ -1107,7 +1200,7 @@
      "source": "SEC"
     }
    },
-   "team_score": 57,
+   "team_score": 65,
    "team_verdict": "Worth a look"
   },
   {
@@ -1193,7 +1286,7 @@
      "publisher": "Insider Monkey"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=NTSK",
    "team": {
     "chart": {
@@ -1209,9 +1302,42 @@
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 0,
-     "catalysts": [],
-     "headlines": 2,
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Why Is Netskope (NTSK) Stock Up Today? Wells Fargo Raises Price Target",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM0dzZkFZazdjS05zVkQtMVUyTGRXNlhLaUZiTHVpMnR0VEtaNllwZ3h2TGx3S2VrOElkWFVmMzRmeHZScGJ0cm1uNGo3YkdzQ3JCWllOVVZRamZGakpJa19OajFkQkJzRFN2RFpRVDF6TmlZd1JmUmVtMG8xZVRWaHJBSk9TbGtib2U0MC1CS0t6MjBOM19FekZPNFY2VHB3Y1pYV3lsQlVoQQ?oc=5",
+       "publisher": "GuruFocus",
+       "date": "2026-12-18"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "J.P. Morgan Maintains Netskope(NTSK.US) With Buy Rating, Raises Target Price to $41",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRjBzSWNzS0IwYVdoVkJ1eFZ0Z3VkbE50MFlkMHczM0NXU2U2bnRYaHoyYlZRc1p2eHJEQnU5MVZvMTFqR0dWam1TOTNGZEdqX3lxYjVIVVFKX25nbjZaNWFjdklKQjYwdEgtNm11d0NwNU5Da2dyLXNBMUxfWi1MTk5qXzg0aEhOTFNaUEJUSzNMY09TcVdQNmtiQmlLekF6THpwb1Iwd0xVLUZ1blE?oc=5",
+       "publisher": "Moomoo",
+       "date": "2026-12-16"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Wells Fargo maintains Netskope at Overweight, raises price target to $40 from $34",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTGt1WTFNYXd4RElCMEgySFpoM05QVWdoLTVLNG1xMU05TkJCbGU1R0RDbE5ndk5FMTY0eEpOQ05SNjZYS2pUMkxYcTZtc19sc2UwcUhoeTE2eFFyLW9nSDlnWjM2N0szMlk1TEhSU1hydUt1YjAtRmU4Vl9scHBjeHF4Ukx2djd1UFJOLTR3eE15TGtVWE9aSHhidmllWHFMOHB1ajNvNkFWZFhYbTR3NlVaR29uOGF4eTlHNkZwYlN3czlfUWhPN0E4bXN2TS1HclNLalBuTQ?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-18"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Netskope Stock Jumps 9% as Wells Fargo Raises Target, Adding to a Powerful Post-Earnings Rally This Month",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcFhyS0t4aHh4QkwyOWl4S3ppZnVvRFM0ZUY2MmUwZXBWOU8za0N6aXFmNTZzNW5NUUxPOHliMVpVeU1iLTNpdHJXbWFhNXJxMnQ2UmtfXzZnNm1xZWw3Q3h5cWJsOXlyVC1KcVVHLWh0Uzd5M3pYc1pGYUNBTGQ2bTJBc1R6YmM?oc=5",
+       "publisher": "International Business Times Australia",
+       "date": "2026-12-18"
+      }
+     ],
+     "headlines": 27,
      "filings": 0
     },
     "insider": {
@@ -1224,8 +1350,8 @@
      "source": "SEC"
     }
    },
-   "team_score": 59,
-   "team_verdict": "Worth a look"
+   "team_score": 74,
+   "team_verdict": "Strong"
   },
   {
    "symbol": "CSCO",
@@ -1298,17 +1424,17 @@
    ],
    "news": [
     {
-     "title": "Wow, it's the Dow back above 50K \u2014 what investors should glean from this rally",
-     "url": "https://finance.yahoo.com/video/wow-its-the-dow-back-above-50k--what-investors-should-glean-from-this-rally-143953135.html",
-     "publisher": "Yahoo Finance Video"
+     "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
+     "url": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/",
+     "publisher": "24/7 Wall St."
     },
     {
-     "title": "Former CFTC Chair: Nothing you do with money is private anymore",
-     "url": "https://finance.yahoo.com/video/former-cftc-chair-nothing-money-110000149.html",
-     "publisher": "Yahoo Finance Video"
+     "title": "Cisco (CSCO) Commits CAD 9 Million To Agentic AI Research Consortium",
+     "url": "https://finance.yahoo.com/technology/ai/articles/cisco-csco-commits-cad-9-180626002.html",
+     "publisher": "Simply Wall St."
     }
    ],
-   "streak": 1,
+   "streak": 2,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CSCO",
    "team": {
     "chart": {
@@ -1327,7 +1453,7 @@
     "scout": {
      "score": 0,
      "catalysts": [],
-     "headlines": 2,
+     "headlines": 27,
      "filings": 0
     },
     "insider": {
@@ -1412,17 +1538,17 @@
    ],
    "news": [
     {
-     "title": "Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%",
-     "url": "https://247wallst.com/investing/2026/12/24/cisco-stock-has-surged-73-in-2026-but-its-dividend-grew-just-2-4/",
-     "publisher": "24/7 Wall St."
+     "title": "Arista Networks (ANET) Just Gave Investors Something To Think About",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-just-gave-180643989.html",
+     "publisher": "Simply Wall St."
     },
     {
-     "title": "CIBR, HACK, BUG Hit Record Highs As Cybersecurity Rally Gains Steam \u2014 FTNT, PANW Scale New Peaks",
-     "url": "https://stocktwits.com/news-articles/markets/equity/cibr-hack-bug-hit-record-highs-as-cybersecurity-rally-gains-steam-ftnt-panw-scale-new-peaks/cNdlGNvRaJN",
-     "publisher": "Stocktwits"
+     "title": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect",
+     "url": "https://247wallst.com/investing/2026/12/25/an-nvidia-director-sold-1-39-billion-of-stock-in-2026-and-his-timing-was-nearly-perfect/",
+     "publisher": "24/7 Wall St."
     }
    ],
-   "streak": 5,
+   "streak": 6,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ANET",
    "team": {
     "chart": {
@@ -1439,9 +1565,26 @@
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 0,
-     "catalysts": [],
-     "headlines": 2,
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Arista Networks Inc. stock outperforms competitors on strong trading day",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUWJ6a0MyaHNZTlYxZHdsQTR0M0ZCSmRrb09icGtzbU9fbnM3TUljU0xKb3BoQ2J0RlVUMm8tckxHUUZpcmhRbnBoTFVpSkhNY0wxTlo3ZzVQYW91ZzE4NjVxc2VQSndDakVEay1kbHdHTFVQYVZNSktiODZaVzd4UW9TTEQ1RUlVU0R0SHpWLVBpcWtZeUJITXRpcWhBQTdjMFBSeW1wbHRtTW9pRW4zUjlPclVycTFlRHJFQ1RsNk1sUHRabVBZdFlDMA?oc=5",
+       "publisher": "MarketWatch",
+       "date": "2026-12-23"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Arista Networks Inc. stock outperforms competitors despite losses on the day",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT2NZUjJIQ0kwRXdUWkVnczk4aENKSVdHZ2w0a29IUXBlUzdLYjdTbURaOE5aZm9GN2dwMlpjTkZMOG03SnhSdWtUR0E1Z01YRjhleXFDYl9XTWx6UF9lTHJ3bzJZM0RZMEFEODNTOVFOZThLdWg0bjRRQ2pQZGRrYlpRNmFlaE5KZnA0OS1ocmx0ZVFLalJuZ2dORllOd1NfM05BdFlRQTByMHdHTC1ZRkNHUERqeFlxejQ4SjBGaE83ZjcxOXpKMThuY2ZYeTBW?oc=5",
+       "publisher": "MarketWatch",
+       "date": "2026-12-22"
+      }
+     ],
+     "headlines": 27,
      "filings": 0
     },
     "insider": {
@@ -1454,8 +1597,8 @@
      "source": "SEC"
     }
    },
-   "team_score": 47,
-   "team_verdict": "Weak"
+   "team_score": 62,
+   "team_verdict": "Worth a look"
   },
   {
    "symbol": "USAR",
@@ -1465,14 +1608,14 @@
    "price": 6.095,
    "move_pct": 10.39,
    "move_label": "day + after-hours",
-   "rel_volume": 2.55,
+   "rel_volume": 2.47,
    "market_cap": 2287575040.0,
    "score": 42,
    "confidence": "Speculative",
    "risk": "Very high",
    "reasons": [
     "Up 10.4% day + after-hours",
-    "Trading 2.6x its normal volume, so real money is behind the move",
+    "Trading 2.5x its normal volume, so real money is behind the move",
     "7 analysts see 234% upside on average (target $20.34)",
     "19% of the float is sold short: fuel for a squeeze if it keeps rising"
    ],
@@ -1531,17 +1674,17 @@
    ],
    "news": [
     {
-     "title": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply",
-     "url": "https://finance.yahoo.com/markets/article/rare-earths-stocks-sink-as-us-china-agree-to-extend-trade-truce-135143195.html",
-     "publisher": "Yahoo Finance"
+     "title": "USA Rare Earth Rose 5% on Christmas Eve Despite a U.S.-China Truce Extension That Sank Rare-Earth Stocks Overnight",
+     "url": "https://247wallst.com/investing/2026/12/25/usa-rare-earth-rose-5-on-christmas-eve-despite-a-u-s-china-truce-extension-that-sank-rare-earth-stocks-overnight/",
+     "publisher": "24/7 Wall St."
     },
     {
-     "title": "Why USA Rare Earth Stock Rose Today After Initially Being Down Big",
-     "url": "https://www.fool.com/investing/2026/12/24/why-usa-rare-earth-stock-rose-today-after-initially-being-down-big/",
+     "title": "USA Rare Earth Stock Is Down 42% in 2026. Bargain or Trap?",
+     "url": "https://www.fool.com/investing/2026/12/25/usa-rare-earth-is-down-42-in-2026-bargain-or-trap/",
      "publisher": "Motley Fool"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=USAR",
    "team": {
     "chart": {
@@ -1556,9 +1699,18 @@
      "room_to_resistance_pct": 131.0
     },
     "scout": {
-     "score": 0,
-     "catalysts": [],
-     "headlines": 2,
+     "score": -2,
+     "catalysts": [
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "White & Case advises USA Rare Earth on US$300 registered direct offering",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd3hwYlN1cUJNU0JCWHFQWkplQXNNd2xaMmhLR2xpdFRyZm5Jai1lVkFCdjFyejV6MUk2VzJGa3FGOUZtRzVENFBnSlZPSUl4QU4tVERwM05tQTlpYU4tSDRBQVkxWTlpbkROaVFaQ1BjeDQ2XzZRa2pxd2o2b19oZ1hDX0FwVDgzMHlfVGxwMTN1TlpCcVVOX2JVT19DWVFjLXQtUk9zVUo0RnpaalNSQw?oc=5",
+       "publisher": "White & Case LLP",
+       "date": "2026-12-16"
+      }
+     ],
+     "headlines": 27,
      "filings": 0
     },
     "insider": {
@@ -1571,8 +1723,8 @@
      "source": "SEC"
     }
    },
-   "team_score": 39,
-   "team_verdict": "Weak"
+   "team_score": 24,
+   "team_verdict": "Skip"
   },
   {
    "symbol": "SEPN",
@@ -1582,7 +1734,7 @@
    "price": 55.0,
    "move_pct": 1.61,
    "move_label": "today",
-   "rel_volume": 0.28,
+   "rel_volume": 0.29,
    "market_cap": 2615207424.0,
    "score": 41,
    "confidence": "Speculative",
@@ -1654,7 +1806,7 @@
      "publisher": "Simply Wall St."
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=SEPN",
    "team": {
     "chart": {
@@ -1670,9 +1822,18 @@
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 0,
-     "catalysts": [],
-     "headlines": 2,
+     "score": 1,
+     "catalysts": [
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "J.P. Morgan Maintains Septerna(SEPN.US) With Buy Rating, Raises Target Price to $55",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMHZGdW5ES2RzTWhGR0habGhBQ2dBVDkwRGFicnIwM0czOWVINkZiY2JjT0VBOHZnNFM2V21DaGFyeVZGcExma1NkbzRydDloeWdVMGd5SUppTl9oU1JSM1h3cnI1cDF2Wmd2UUNSWjFRV1JqZFI1dklmZGtTdndsR2FuTldVWjg0eDFwNWlGWklKNTMwdmhzTXEzcTYtby1iMTZ3bDlPTjNwUGVZQUE?oc=5",
+       "publisher": "Moomoo",
+       "date": "2026-12-17"
+      }
+     ],
+     "headlines": 9,
      "filings": 0
     },
     "insider": {
@@ -1685,7 +1846,7 @@
      "source": "SEC"
     }
    },
-   "team_score": 54,
+   "team_score": 62,
    "team_verdict": "Worth a look"
   },
   {
@@ -1770,7 +1931,7 @@
      "publisher": "Trefis"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=RBRK",
    "team": {
     "chart": {
@@ -1787,9 +1948,42 @@
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 0,
-     "catalysts": [],
-     "headlines": 2,
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Deutsche Bank Maintains Rubrik(RBRK.US) With Buy Rating, Raises Target Price to $120",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOTVXdUFBdGxjN3RlakNiVDNCQ0RiQ2RsTTFpSjhRY0d0SGVNY3Rhb3NJS0dRckcxQU9HVUlBRVc4MjhhVWhIUkI0blpaRTN6anJiSXVTYzRvYV84SGRzZ1FIZmNncTRZN3NRbnppYnRsQzJIeWhObl9STnYyT1VOOUJWTWZPMk1FSHdGMC1uYkVtRl9VQjJ6QklqQ3pfZlA5Z3o3ME1HSktWOTlNUHN6ZA?oc=5",
+       "publisher": "Moomoo",
+       "date": "2026-12-17"
+      },
+      {
+       "kind": "Launch",
+       "weight": 1,
+       "title": "Rubrik (RBRK) Virtual Vault Launch Keeps Valuation Questions In Play",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV2FXdW5IYTVyZGt3Zy04SVhUQmJ6OTBiWTd1QzhNLV84ajFObVMzdlVlcUhoRlNpYVMzRExWQmdBTWxwaktmRnQwbFNoR3FOSFVxQTQ4QjdmZmVsMEgtbVNqdGpXTTVERHlwQ2szblpCNTE1R3E4dzAwRWh3cGd6YXU5QUJsQWNlelhfSUZkR0Q1TXpURmJ5bmRBdUlrUQ?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-20"
+      },
+      {
+       "kind": "Launch",
+       "weight": 1,
+       "title": "Rubrik (RBRK) Launched Rubrik Virtual Vault For Software Defined Environments",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM1N0SVFfSWtWMmkxdmlZUGl5ZHVrQWpKUFVzTlFpVGVJaW1KMWRpeW9VTHhNcHo5dE92RGQycXJSZUQ2bWg3UmZrMWYyZWx1T3ROVHVRWmpTQTRzZDBrc0Y0cXdhb3FPX3VmU2hWcEtPZnRveFdWOFFISGFCZnZUYTgyVFdQY3FWOVVRcWdLMXVFbC1QMXVZQ1NEWTc?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-19"
+      },
+      {
+       "kind": "Launch",
+       "weight": 1,
+       "title": "Rubrik (RBRK) Launched Virtual Vault, Is The Upside Already Priced In?",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOHFfOVpvcEtSbnl4WVQzRG5ZVWZxZ1BMYWNabGZ3Qks0OGxTYVAyUmx0bnNCbEV6NkFIUGFab0hSSU1UWE1LT1BBWFRyOEptVXRMX0d5M2FsVUExR1VDQWpneG5ES3ZNWTR1ekhMTVBSd0l5Q1FxeXg1Tko4a3BrMkJBa0c0MXdqUzEwTHM0SlBoMjJZZXd3OWJBR1AweHpxZXBqZ3Fjb3JMb2RsQzFTdkFORTZCZUYtcllicmlWOUPSAcYBQVVfeXFMT3ZuTk9WdktnbTJyWG52aGdzcFFQOUZNZkVnY25fbVhReUZ2VkhmTmVVN2tybEtXQ1J6dVZ1WWZ6XzNBbEpuUzJaYnhzOXM4QUY1Qk9ZMklmNUt1Qm43d0cwcGhDb2tPZzE4bXZ6YnRkSndNakhjVHp5Z2hCdVlzWER2UEhrcHlqZ2xSNGJoZHR3TEk3UGZWOFFXTktYNGZwcE9nN3prRnpfakJ2MEozODBYTjFmODRoblk0eHk4ODhYQWw0UXhB?oc=5",
+       "publisher": "Simply Wall St",
+       "date": "2026-12-21"
+      }
+     ],
+     "headlines": 27,
      "filings": 0
     },
     "insider": {
@@ -1802,8 +1996,8 @@
      "source": "SEC"
     }
    },
-   "team_score": 46,
-   "team_verdict": "Weak"
+   "team_score": 61,
+   "team_verdict": "Worth a look"
   },
   {
    "symbol": "AHR",
@@ -1887,7 +2081,7 @@
      "publisher": "Zacks"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=AHR",
    "team": {
     "chart": {
@@ -1907,12 +2101,28 @@
      "score": 1,
      "catalysts": [
       {
+       "kind": "Downgrade",
+       "weight": -1,
+       "title": "American Healthcare REIT: Excellent Growth Prospects, But Wait For A Dip (Downgrade) (AHR)",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTGM5eS1IbXVRR1JfMHJ1dUJYdUs0eEJ2WXE5dXdwNGNBMF9lUTRrdVVwSldPelZrZTRLVUIzejMyLVhyRFhMcmkwbU51WDB0aFBUa201RDNDdlF6ZmdPSkt5TW0zWGlZT1lweUhqSFozdXRxZlNWdWpsaG9ZSE4ydThhQkdOZ2V5bXJyZUFzb0FTYnhxWEFoMVR5dXJTdWJPRmdSYVVNNFdYc0ZmZksxNQ?oc=5",
+       "publisher": "Seeking Alpha",
+       "date": "2026-12-17"
+      },
+      {
        "kind": "Upgrade",
        "weight": 1,
        "title": "All You Need to Know About American Healthcare REIT (AHR) Rating Upgrade to Strong Buy",
-       "url": "https://finance.yahoo.com/healthcare/articles/know-american-healthcare-reit-ahr-160003692.html",
-       "publisher": "Zacks",
-       "date": null
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUjhxcGx3WFRqbTQ3NlVlbVNxd3BVa1hMTDJrdy0tS2c5eGJIZFluME1jeERKbmVTdWNlRTBzZVlRSXNiaHQwQXE4TDFCYVlTMFFtWnpUZVhJdF9rV1J0Y3J4MEFTOTJzWlczUGVlMXQ4enBNX2tTeUtKbDctRENLbVRMcDViWFl0ZWhOZVJEMm9yc25Kcy1LRnZ3?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-24"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "American Healthcare REIT (NYSE:AHR) Distribution of USD 0.25 Goes Ex on December 31 After a Guidance Upgrade",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWUJQYkp0ZGRFMFBMVlgxQS1Xb1preDY4ak93R0lKTjRaVkhPX1BUeG5NYUQwdEtVMkROd21ScmpZaW9OVlZfa3V6U0VJS2k5d2x5UHFjWmZSM3BZZ3FpVDBTZHc2UDFDcHlZamJQcGZkOFZTQWVOajVWdXZ3UGZmRmp1a3hod3FkV241QnRmZldLNnFMa1pONHZrRmFJdnR3aF9IRDR2UU1WTmtDM2tZWlN2a2FPZUhESDYyb0FYblpoRW9PS1hha3lBM2RvUWNJWllJZS1FLWg1RVlNeUtabU1B?oc=5",
+       "publisher": "Kalkine",
+       "date": "2026-12-24"
       },
       {
        "kind": "SEC filing",
@@ -1923,7 +2133,7 @@
        "date": "2026-12-18"
       }
      ],
-     "headlines": 2,
+     "headlines": 21,
      "filings": 1
     },
     "insider": {
@@ -2011,17 +2221,17 @@
    ],
    "news": [
     {
-     "title": "Palo Alto Networks (PANW) Stock Gets Fair Value Bump On AI Security Demand",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-stock-231505075.html",
-     "publisher": "Simply Wall St."
+     "title": "Sales, Earnings Gains Push Palo Alto Shares Higher \u2013 Up 170% YTD",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sales-earnings-gains-push-palo-175738260.html",
+     "publisher": "FX Empire"
     },
     {
-     "title": "Yorkville Ives Spots a $1 Trillion Opening for Palo Alto Networks",
-     "url": "https://finance.yahoo.com/technology/ai/articles/yorkville-ives-spots-1-trillion-173756003.html",
-     "publisher": "GuruFocus.com"
+     "title": "Fortinet Stock Is Up 70% From Its Post-Crash Low. Time to Take Profits Above $200?",
+     "url": "https://247wallst.com/investing/2026/12/25/fortinet-stock-is-up-70-from-its-post-crash-low-time-to-take-profits-above-200/",
+     "publisher": "24/7 Wall St."
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=PANW",
    "team": {
     "chart": {
@@ -2037,9 +2247,42 @@
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 0,
-     "catalysts": [],
-     "headlines": 2,
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOXYwV3RRdlVQb2x0RTNGX2RNUFlhNmJzeWdsVVVxa3Y5MmFqYkhBMmh2aG9TX2QzTkFsR0pXUE16V2ZBOG1rOVdST3EyaE1fLUo2MmNkR056bElPOEdGVHFMRWQydjlicThLR1BYVGR1ejJWQnhlRm1HeTcyR25uSkdSZ3FtOUZ0aGM2c0FKMnhiUE1na3c0c21xaTBjYjU2N0p1eXJHVTdJSHIzd2hzV0w3Yy1VeXczdEZtNE5XRXRNUXY2OGlFX1M0SkpPSXB0RW92ZlI2RTJIOVUxZTM0?oc=5",
+       "publisher": "Palo Alto Networks",
+       "date": "2026-12-23"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Behind Palo Alto Networks\u2019 Clutch Acquisition for Shadow AI",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNnVnRFl6dzZPNWFmVUhFV1ZWdnJJM3JldkNCUl95Q3Y1RnE1SHVFRGxCZHJXaFlxR1lucXpZM1RvcE41bGUxTFVCcGx6bnQ0blRJNG4xdl9lNHlSTHBKM2duR1NMbGhJVWtsaXlWN09vd2Jsc2NGNjdEUXlad0Vad0E4YjdCSlU2cTJoVjByc0FOSVk?oc=5",
+       "publisher": "Cyber Magazine",
+       "date": "2026-12-18"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTmxDYnQ3YV93SzRvNlRZSksyeGJacVRMSWlfTlFNYXNHSEczNW5NNmI2ZUFNMWJGSWU5UXpfUmhMcnBic0tHOXFGR1NHX3U0Wm9lU29RdVVNTWZmeWNxSzZaVlFYOUdtbXR6X0lJdDdhdEtzR3dnNWRKSnY0eEY3ZFhDTjNKOEloLUctenZxbjMwWXh1SkR1T0p5SGNGdXBCajNsbE0zM1JYanZqa2c?oc=5",
+       "publisher": "TechCrunch",
+       "date": "2026-12-23"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Palo Alto Networks to acquire Terra Security (PANW)",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTG5QOU5aanBFUWRlSF9sVGJNOS0wc2JhbWx2NmNPZ0poQ0JER1NxZVRVU0l3ZXZPbV91azZpbFFxaS1nTldvcjNoQ1hHbjFvNm1oZEsxNnpkLUpiU3A5X1ZTdndNZW41MU9pWjZYWUtmeUNQSHZkVDhuMUlMQmtyX3YzZWlzbWNzeEE?oc=5",
+       "publisher": "Seeking Alpha",
+       "date": "2026-12-23"
+      }
+     ],
+     "headlines": 27,
      "filings": 0
     },
     "insider": {
@@ -2052,7 +2295,7 @@
      "source": "SEC"
     }
    },
-   "team_score": 53,
+   "team_score": 68,
    "team_verdict": "Worth a look"
   },
   {
@@ -2135,7 +2378,7 @@
      "publisher": "Simply Wall St."
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=PACS",
    "team": {
     "chart": {
@@ -2151,9 +2394,18 @@
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 0,
-     "catalysts": [],
-     "headlines": 2,
+     "score": 1,
+     "catalysts": [
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "JP Morgan maintains PACS Group at Overweight, raises price target to $62 from $58",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQm1kZnIteENIa0V4bHVpaUtpNnFHS21ibTFwb25IeXlfQWhiMlg4bTZ6eGRhQ3BKS3U0UG5BcDkzaGZhOG05NDJZNVViWVdJSzRneERhaFI0bTdNZDZ1QXdIcXZ4bmFqUkdCYzdYTGdVQmgteTJMSzJXUGxRRVc5NThZaHVRSFZDcHZma2RzWVFMZEFiNG9INDd4UUNVdXkwZ0I2bTNpLVZ1Yl9QUEp1RXJkTm1wRXVBZUlMdnp0bUxObldTb2RnS1ZuMWcwYmctWHo4UmNFQQ?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-16"
+      }
+     ],
+     "headlines": 27,
      "filings": 0
     },
     "insider": {
@@ -2166,7 +2418,7 @@
      "source": "SEC"
     }
    },
-   "team_score": 53,
+   "team_score": 61,
    "team_verdict": "Worth a look"
   },
   {
@@ -2251,7 +2503,7 @@
      "publisher": "Motley Fool"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=S",
    "team": {
     "chart": {
@@ -2267,8 +2519,24 @@
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 0,
+     "score": 2,
      "catalysts": [
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "SentinelOne Stock Has The Bull Case Changed After Cybersecurity Takeover Talk",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDI0VGk5WElPTTFvNzQ0RXVmc0RwRGlORDR3NWZ6cU1jczNGdzJRZm4tWElncnk0R212RzBTNE5aUzdPbnBSbnBMRUx1TXk1REQtZEJBSUUwcDdVNHYtN2NaNHdzTjU1UEVYUzJlS2ZaX0xueHFOa1dDVE1TVl9iOFgzd0FOMmIzVFJnN3Q4bllPSHVhV2RYMkNoMW12YWJucnc?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-20"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Wells Fargo maintains SentinelOne at Equal-Weight, raises price target to $33 from $28",
+       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNDhCb1RYVzdON3hvS2l2bFQweFd0eEhpMEc0LUFGcUMyLW80TnBWX3pkc0N6SUdlQldndmk5WUVrVkdHYUpBZzFnekdMOGE0djlNb1VXVE9FclhmT1U5aUxIZGE4Z0JLVFozWDJrZkM0Nk5xaG1FOFdCanhJSENTLW5CalVvU1dxZnZJUy1ZLUh5dDdQNlFJMzJIblN6VkpnV1FQTHhxQ0hXZVFTWVFtM1hIdlhjNDFxZ1F3a2t3Q19lRnEtRGVsdGNPdFc0b1dENm5GNEhOUHludTA4Q1E?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-18"
+      },
       {
        "kind": "SEC filing",
        "weight": 0,
@@ -2278,7 +2546,7 @@
        "date": "2026-12-18"
       }
      ],
-     "headlines": 2,
+     "headlines": 27,
      "filings": 1
     },
     "insider": {
@@ -2291,89 +2559,94 @@
      "source": "SEC"
     }
    },
-   "team_score": 53,
+   "team_score": 68,
    "team_verdict": "Worth a look"
   },
   {
-   "symbol": "BEP",
-   "name": "Brookfield Renewable Partners L",
-   "sector": "Utilities",
-   "industry": "Utilities - Renewable",
-   "price": 34.61,
-   "move_pct": -3.59,
-   "move_label": "today",
-   "rel_volume": 7.47,
-   "market_cap": 23660402688.0,
+   "symbol": "GDYN",
+   "name": "Grid Dynamics Holdings, Inc.",
+   "sector": "Technology",
+   "industry": "Information Technology Services",
+   "price": 15.37,
+   "move_pct": 7.41,
+   "move_label": "day + after-hours",
+   "rel_volume": 0.27,
+   "market_cap": 1235299968.0,
    "score": 39,
    "confidence": "Speculative",
-   "risk": "Moderate",
+   "risk": "High",
    "reasons": [
-    "Trading 7.5x its normal volume, so real money is behind the move",
-    "Uptrend intact: above both its 50-day and 200-day averages"
+    "Up 7.4% day + after-hours",
+    "Within 3.9% of its 52-week high",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "Momentum: up 9% over the past month"
    ],
-   "risks": [],
+   "risks": [
+    "Already 7% above the average analyst target",
+    "Small cap ($1.2B): moves fast both ways and can be thinly traded"
+   ],
    "projection": {
-    "target_low": 20.0,
-    "target_mean": 35.7553,
-    "target_high": 49.0,
-    "bear": -42.2,
-    "base": 3.3,
-    "bull": 41.6,
-    "analysts": 15,
+    "target_low": 10.0,
+    "target_mean": 14.3333,
+    "target_high": 18.0,
+    "bear": -34.9,
+    "base": -6.7,
+    "bull": 17.1,
+    "analysts": 6,
     "rating": "buy",
-    "rating_mean": 2.1667
+    "rating_mean": 1.5714
    },
-   "daily_swing": 2.29,
-   "ret_5d": -0.3455,
-   "ret_20d": 14.9673,
-   "ret_60d": 24.4049,
+   "daily_swing": 2.27,
+   "ret_5d": 3.5714,
+   "ret_20d": 8.8527,
+   "ret_60d": 95.0508,
    "earnings": null,
    "spark": [
-    29.24,
-    29.64,
-    29.62,
-    29.77,
-    30.19,
-    29.67,
-    28.79,
-    29.32,
-    29.91,
-    30.1,
-    30.99,
-    32.5,
-    33.35,
-    34.12,
-    34.45,
-    34.1,
-    34.13,
-    33.94,
-    34.12,
-    33.44,
-    33.53,
-    35.0,
-    34.81,
-    34.47,
-    34.73,
-    36.37,
-    36.29,
-    36.46,
-    35.9,
-    34.61
+    13.38,
+    13.21,
+    13.59,
+    13.68,
+    13.01,
+    12.49,
+    12.66,
+    13.46,
+    13.88,
+    14.12,
+    14.42,
+    14.47,
+    14.08,
+    14.6,
+    14.72,
+    14.8,
+    14.88,
+    14.67,
+    14.57,
+    14.89,
+    14.54,
+    14.75,
+    14.71,
+    14.33,
+    14.84,
+    15.59,
+    15.81,
+    15.65,
+    15.15,
+    15.37
    ],
    "news": [
     {
-     "title": "3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain",
-     "url": "https://www.fool.com/investing/2026/12/24/3-renewable-energy-stocks-built-for-a-world-of-ai-power-demand-and-grid-strain/",
-     "publisher": "Motley Fool"
+     "title": "3 Stocks Riding The AI Productivity Shift In Office Based Services",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-riding-ai-productivity-231608024.html",
+     "publisher": "Simply Wall St."
     },
     {
-     "title": "Should You Ignore the AI Power Hype? Why Brookfield Renewable May Be the Better Way to Play It.",
-     "url": "https://www.fool.com/investing/2026/12/23/should-you-ignore-the-ai-power-hype-why-brookfield-renewable-may-be-the-better-way-to-play-it/",
-     "publisher": "Motley Fool"
+     "title": "Zacks Investment Ideas feature highlights: Crane, Grid Dynamics and Wolverine",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-064600885.html",
+     "publisher": "Zacks"
     }
    ],
    "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=BEP",
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=GDYN",
    "team": {
     "chart": {
      "view": "bullish",
@@ -2381,29 +2654,38 @@
      "notes": [
       "Uptrend: price is above its 20-day and 50-day averages"
      ],
-     "rsi": 57.0,
-     "support": 30.1,
-     "resistance": 36.46,
-     "room_to_resistance_pct": 5.3
+     "rsi": 62.3,
+     "support": 14.08,
+     "resistance": 15.81,
+     "room_to_resistance_pct": 2.9
     },
     "scout": {
-     "score": 0,
-     "catalysts": [],
-     "headlines": 2,
+     "score": 1,
+     "catalysts": [
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Needham maintains Grid Dynamics Holdings at Buy, raises price target to $18 from $15",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNc1oyU0pnYS1KMEFvd2VWWGwxWnM4VzlZaFpxXzI1T3JNUnlIX3hxbHNFRG5IbGxvWlNBUGRwalRUTFFvMTNLc19pMG14RXUxaFlLZ1RsSXdndjZtZFNsN0ljNC1vRWRVMFhCWUFNMDE2RXJ6YkpyMHFhamxMbkI3T0VJSDI0OWx5TmgwY1cxZHBFeERabUNvMy1lTnJWZEg1VlczbHNsZjB2MHc5MDR5aTFGYklxT1JUS0V4VDg2Z1g3bklCdjdpNzIxOVpoZU4yYWJnUnpsSmhNdnM?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-18"
+      }
+     ],
+     "headlines": 27,
      "filings": 0
     },
     "insider": {
      "buys": 0,
      "buy_value": 0,
-     "sells": 0,
-     "sell_value": 0,
+     "sells": 8,
+     "sell_value": 2567489,
      "score": 0,
      "note": null,
      "source": "SEC"
     }
    },
-   "team_score": 47,
-   "team_verdict": "Weak"
+   "team_score": 54,
+   "team_verdict": "Worth a look"
   }
  ],
  "core": [
@@ -2488,7 +2770,7 @@
      "publisher": "TIKR"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=WMG",
    "team": {
     "chart": {
@@ -2504,18 +2786,42 @@
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 0,
+     "score": -2,
      "catalysts": [
       {
-       "kind": "SEC filing",
-       "weight": 0,
-       "title": "Leadership change (8-K item 5.02)",
-       "url": "https://www.sec.gov/Archives/edgar/data/1319161/000119312526503305/0001193125-26-503305-index.htm",
-       "publisher": "SEC EDGAR",
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Warner Music Italy Acquires Physical Distribution Rights for Adriano Celentano\u2019s Iconic Catalogue",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSzJDcTVLS2piUy0xQU5BNUJGaTg5WnNxU2FQZFNYWGUtX25tRDB6RlZibGxzN3cwdjJmWUxfbGptckZYWnlaWmdPaEszeTFpWlNJVGpsUFVQWTM1QmpJcno3azZZeFhfZFNISVpsT09qUk1yNGRtemUtQnNsanBsY3puSHlfZVplZlFPdXZKT3dKeXFQZU13SVVCcmgxU3o0Y1g5cXVIM0dLeVlUcHNXV1lBdk9yaGowZFViRUowcmZ0bjNtN1VXM2VONmNaNzg5QlE?oc=5",
+       "publisher": "CelebrityAccess",
        "date": "2026-12-18"
+      },
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "AFM Looks to Expand Its AI Lawsuit Against UMG and WMG",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTjQzWUhPLUhBbXloMVVoMlV2MWVKeXVod1EtdWFmdENRVHpHT25kcXlUVW1OSkNGNVd5RG5fSW9Zc1dIZE1TMjE1QmhobmtKMElfZ2U2X25xZ2lJWWF6eVZKVmVSUFU2azlVT1VJZFRYTk5icWxidkdDRmVDWkRTekNsa3I2ZzRRbTVlOA?oc=5",
+       "publisher": "Digital Music News",
+       "date": "2026-12-18"
+      },
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "Warner Music Broadens Designer Shoe Warehouse Copyright Lawsuit",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR3NQTzZzM2hjRU9mUDBuM3BJZ3NmQ1NuRUFQYUxibU1BcHZ2bGp6VU9PTmw4bHU1U1FlQ1cxYVFNZDVtNGJvTW1zenRtMktSQzdIYkZVTmhkRTF5SjA5aC16N1o2RnVSb09sVEhpSGxmdHZPUk9jZThkNUd1MWk0QllzYWhKVEQ5cms3a0hjN0lCUlJmdTJuSXc2ZUxKUQ?oc=5",
+       "publisher": "InterSpace Music Distribution",
+       "date": "2026-12-23"
+      },
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "US musicians\u2019 union moves to expand AI lawsuit against Universal and Warner, citing Universal\u2019s Spotify and TYGER deals",
+       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMFZGTEJfR2VQSU4zd1hZcVJCVjlQRzNwbU9IdE0yQkJrc1RBQWVCM1RGSUVWOWFwV184Ykw5dUE3V0dTOVJtNlJUQnMtcVRfeGV0dkRObE5zRmIxZU9LODlPS2l5UjZVRV9JZURsX25oMnNuZlFzLU45UDEtN3ZfUjFPbDVmQTFWN0pkMHdFd2htZkhRSkNTQlctcXRaeEd1RkxlQ2M1RXZYYWxna2RLS2VCYlZrbS1GOE9oUXlEOHRZWW9WZlRFYUdqR1RuTTJPN3M1dHdMVmpNUHJ2MEJlQm9QZHhnSEdZYS1hZA?oc=5",
+       "publisher": "Music Business Worldwide",
+       "date": "2026-12-23"
       }
      ],
-     "headlines": 2,
+     "headlines": 27,
      "filings": 1
     },
     "insider": {
@@ -2528,8 +2834,8 @@
      "source": "SEC"
     }
    },
-   "team_score": 91,
-   "team_verdict": "Strong"
+   "team_score": 76,
+   "team_verdict": "Skip"
   },
   {
    "symbol": "U",
@@ -2539,7 +2845,7 @@
    "price": 53.49,
    "move_pct": 4.11,
    "move_label": "today",
-   "rel_volume": 0.42,
+   "rel_volume": 0.43,
    "market_cap": 23740397568.0,
    "score": 72,
    "confidence": "High",
@@ -2627,9 +2933,26 @@
      "room_to_resistance_pct": 1.2
     },
     "scout": {
-     "score": 0,
-     "catalysts": [],
-     "headlines": 2,
+     "score": 1,
+     "catalysts": [
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "FutureCrest Acquisition Corp. Units, each consisting of one Class A ordinary share and one-quarter of one redeemable warrant (FCRS.U) Stock Price and Data",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oMWNKZVF1VmZXR1JEQWtUWGd3aVJqWkJGWDFIVzBlbnJ6MWo3SlRGMTNyRnptdk1fTWdIdzQxVVd4aVBZVV9yR3ZrbE9xX0JnQzBER016cWFmWm50cTM5dk1abFZ2VTUzRlNR?oc=5",
+       "publisher": "Business Insider",
+       "date": "2026-12-24"
+      },
+      {
+       "kind": "Downgrade",
+       "weight": -1,
+       "title": "Unity Software Inc. (U) Advances But Underperforms Market: Key Facts",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR0hvUGJtYVlCTFBvc1EtUXZyV1R5QlluQjlJSHN3YWR2Tmlxa1pPeGdCZnY3WkppYm5XdUhrajd1SEVRR1BfWWJjLTFBd1NPSHJfYWlWQXE4TU9Sd21WZ3U2bmswU19XVkcySF8tZDhsOXhuRjN6R1l2b1I5Y29BVGZYQTZzU0dnS1F3MF9OODVuei1rWENicUF3?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-17"
+      }
+     ],
+     "headlines": 27,
      "filings": 0
     },
     "insider": {
@@ -2642,7 +2965,7 @@
      "source": "SEC"
     }
    },
-   "team_score": 77,
+   "team_score": 85,
    "team_verdict": "Strong"
   },
   {
@@ -2726,7 +3049,7 @@
      "publisher": "Trefis"
     }
    ],
-   "streak": 2,
+   "streak": 3,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=FOXA",
    "team": {
     "chart": {
@@ -2742,8 +3065,32 @@
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 0,
+     "score": 2,
      "catalysts": [
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "Roku\u2019s home screen is recommending Fox apps following acquisition",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSTVsVXdNWjBUV3ZubXB1dy1NVzAydlktT2ZqNXd5OWJqblN6bjd0d2gyVkFJU3BvSDFQTUJteEVOdFRCNjhuQV9LU0pybHdRMnJvdWcwNl9LT1N1TGZOV255aWpyYzRiTE1kelZvbU5aZk9Ka2g4UDRRei13d091bE91ZHZzYXliRXR4TEYzazBIekVqRERIdDZKYk1fYlpNMDhUSlRXbWY?oc=5",
+       "publisher": "Ars Technica",
+       "date": "2026-12-23"
+      },
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "Federal judge tosses lawsuit seeking to block Trump's Miami presidential library",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ3dUd3h1VmNBUG9DWVpManE4Z01tckRVaU9POXhuNXIwckIxWTJhM0xBYkpORW1tSXdORG1NZm5na2hhako5UFRnRV9xMkkyY05rd2Z6VFJMRS15VER2b2pZZWYwMzRvLTFVVVhWMDV4VEFmMWNxQ0gyV05mdWJCSndxZTNDaW1oUVU00gGQAUFVX3lxTE53QjF4OTRMQm9PY0Q2ZnRhTTRialVlN0JaYk5SQnpXeWFKajFKMC0wenRQUThXZmFHLWR2WV9XTDN1TVpIN3VTeFl1Qmo4bnMtelBBQWx4U3QzSFdGdjk1NUY4aW9PYXFQeHhEQ2h1dHVOQ1ZlZEx3QkM4SjhRSElYX3cycVh3bDlqUzZkWDRXWQ?oc=5",
+       "publisher": "Fox News",
+       "date": "2026-12-24"
+      },
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "WIS parent company acquires WACH FOX",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04RS1tTE81bXNrcHFhMHpVZ0ZVZDVTRFVSVWlQbkRiMi1GS1ExUVJsQl9iV0g2cDZEZThhWTN1aWtTVVJvbDFCVW04Q3FnT1g0MkRPMlhTUWRJYjA5WVpXSkdNV3dSWVRaRVpMSzVQSURVdWhIQWJTMHl30gGOAUFVX3lxTE9BVloxdlgxRlFDWjdfb0lRa0RXd1RucERHTGJwQ2xhZEx5RkFMaTFsMGFYQUZvbHpRYm94RG1PakVXaWcyRFFCZlJ1UE83aXlhUHRQakZaZ2cxMXdyMUNpNjdMTEc1UXFfRElLUEJmaVdxSWI2ZWV3UU9RNTdtSENxTUxQWVQtVng0a0NnN0E?oc=5",
+       "publisher": "WIS News 10",
+       "date": "2026-12-17"
+      },
       {
        "kind": "SEC filing",
        "weight": 0,
@@ -2753,7 +3100,7 @@
        "date": "2026-12-16"
       }
      ],
-     "headlines": 2,
+     "headlines": 27,
      "filings": 1
     },
     "insider": {
@@ -2766,7 +3113,7 @@
      "source": "SEC"
     }
    },
-   "team_score": 88,
+   "team_score": 100,
    "team_verdict": "Strong"
   },
   {
@@ -2774,11 +3121,11 @@
    "name": "argenx SE",
    "sector": "Healthcare",
    "industry": "Biotechnology",
-   "price": 1157.275,
+   "price": 1157.28,
    "move_pct": 0.2,
    "move_label": "today",
-   "rel_volume": 0.2,
-   "market_cap": 72776482816.0,
+   "rel_volume": 0.21,
+   "market_cap": 72776794112.0,
    "score": 71,
    "confidence": "High",
    "risk": "High",
@@ -2865,9 +3212,34 @@
      "room_to_resistance_pct": 3.3
     },
     "scout": {
-     "score": 0,
-     "catalysts": [],
-     "headlines": 2,
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "argenx Completes Acquisition of Unnatural Products, Inc.",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ0FTRUt4RndKRzRod1RyVXZPX0JjcGpBVEFSZ3dnWEZ5aEtMcVJsRXo4ZERRLWJERXROSHNjeEE1MzUtSWo0dHFER3pYN1RpSDBuYlJCZ294WVQwMklwb3hUWG5yZTZQS0VBWU5venRWRlNCdERlOFhfM0hUUk5VeUN5TklTbDAyRVMw?oc=5",
+       "publisher": "Nasdaq",
+       "date": "2026-12-16"
+      },
+      {
+       "kind": "FDA / approval",
+       "weight": 2,
+       "title": "argenx stock wins FDA approval for VYVGART",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN3hFMHhtZTRTTGZZOVB2QUVQcTNPMThiMk1CdnFKT2lCejFvazRUcFVZME1qcUFxZE5maUo3bGJUZlVXSG9aMDRSSmphVy04N2p2MnY0d2dfbGZXZnZmUjdVOW9VSXBGQm1rd0RLSTBic2xTc1VSbnFadVJaQjRyb3B1THpKSEZjTlZrQmFyM1Vjb3lWMzNUQkRFY3ZGbklqcUZ5Y0VNUHQ?oc=5",
+       "publisher": "AD HOC NEWS",
+       "date": "2026-12-24"
+      },
+      {
+       "kind": "Trial results",
+       "weight": 1,
+       "title": "Argenx reports positive Phase 3 data for efgartigimod in myositis",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5",
+       "publisher": "scanx.trade",
+       "date": "2026-12-19"
+      }
+     ],
+     "headlines": 10,
      "filings": 0
     },
     "insider": {
@@ -2880,7 +3252,7 @@
      "source": "SEC"
     }
    },
-   "team_score": 79,
+   "team_score": 94,
    "team_verdict": "Strong"
   },
   {
@@ -2954,14 +3326,14 @@
    ],
    "news": [
     {
+     "title": "BMRRY or SN: Which Is the Better Value Stock Right Now?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bmrry-sn-better-value-stock-154003904.html",
+     "publisher": "Zacks"
+    },
+    {
      "title": "SharkNinja sell-off over FDA mask inquiry presents buying opportunity, says Jefferies",
      "url": "https://www.proactiveinvestors.com/companies/news/1104092/sharkninja-sell-off-over-fda-mask-inquiry-presents-buying-opportunity-says-jefferies-1104092.html",
      "publisher": "Proactive"
-    },
-    {
-     "title": "SharkNinja (SN) Could Be 5% Below Fair Value As Index Exit Raises Questions",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/sharkninja-sn-could-5-below-071249810.html",
-     "publisher": "Simply Wall St."
     }
    ],
    "streak": 10,
@@ -2984,13 +3356,37 @@
       {
        "kind": "FDA / approval",
        "weight": 2,
-       "title": "SharkNinja sell-off over FDA mask inquiry presents buying opportunity, says Jefferies",
-       "url": "https://www.proactiveinvestors.com/companies/news/1104092/sharkninja-sell-off-over-fda-mask-inquiry-presents-buying-opportunity-says-jefferies-1104092.html",
-       "publisher": "Proactive",
-       "date": null
+       "title": "SharkNinja LED Masks Face FDA Evaluation Over Safety Concerns",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUnM0aHNUZFJxaGx1Mk8tRDdHQmJTYkRwZUxSSy1HLVNiVHVqRUZrb2tCYko0TDlsenZmOTQ4clZUTzhOdGQwZ0ctZmVMZTRITXJuZ1VlSmw4cFpzcE8zU2RmWHNXRVh3dHN3eXFlZFpwZGJsU0hGLUxlN043eDA2MV9YVVkwSk9wQ2FqUnBfWTNpQXJjTmRvQ2NWa1g0RE1Vdm42SlVqUDlDZF9R?oc=5",
+       "publisher": "WSJ",
+       "date": "2026-12-22"
+      },
+      {
+       "kind": "FDA / approval",
+       "weight": 2,
+       "title": "SharkNinja Sinks After FDA Reviews LED Masks for Burns, Blisters",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR0hhUGc2ZGNmbDJjbjZVTGlpTEI5aTZYc1FISmxaVlVvSHRuVWZla09CZ2dmeWhjY1Q2ZzVpQ1VfMnFRaFdDUjNOUEVYVnJnZ21tVHZWbXdzVGdZUzNDTldvQzhYTGRjQmZrSUdacE5SQnB2akpnTXBYR3JZVW9zdGhuQkVzRDJxd2YxM0dyR0R4a2VmRFdvYlRvdmg4M1JaU1RXLWRLcnFKaE5aLVdtTTV0Zms?oc=5",
+       "publisher": "Bloomberg.com",
+       "date": "2026-12-22"
+      },
+      {
+       "kind": "FDA / approval",
+       "weight": 2,
+       "title": "SharkNinja shares buckle as FDA opens inquiry into CryoGlow masks (SN)",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN2gyMmpiVGFNYlRVQkxMSzJZYmxoRGhvVjlURHN5Q1ByY1I2ODkxaFRnc3Q2enotbVB3TUxBclVlYkNtSXVQZm9VblZWTnhJMlBqNFZHME9ONzNDM1FmSmR2N055UEFIME9wNnFzdV8yOUVPX0N2NXRKQnhkY2gwODFKT0pzX2luX1p0ZFp0R1BLTmFsZk1FWDZMbDNwaFpTSjBSeDZB?oc=5",
+       "publisher": "Seeking Alpha",
+       "date": "2026-12-22"
+      },
+      {
+       "kind": "FDA / approval",
+       "weight": 2,
+       "title": "SharkNinja Stock Slides on FDA Safety Concerns. It Could Be a Buying Opportunity.",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4eDh1YnVNc09TdGxQVFBXZkp3aFQwcVNVODJ3Tm5TTWN4RVZ2RjJXZ0d0b1Q2UFI2WkJaZkI0Tko0cDFxbDJmdVkwbEtDRktlanptVjB4UFBEU2VLVkxfcEhaTW5uN1QyLUhTWldnbw?oc=5",
+       "publisher": "Barron's",
+       "date": "2026-12-22"
       }
      ],
-     "headlines": 2,
+     "headlines": 27,
      "filings": 0
     },
     "insider": {
@@ -3087,7 +3483,7 @@
      "publisher": "Payments Dive"
     }
    ],
-   "streak": 5,
+   "streak": 6,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CPAY",
    "team": {
     "chart": {
@@ -3102,18 +3498,42 @@
      "room_to_resistance_pct": 0.1
     },
     "scout": {
-     "score": 0,
+     "score": 2,
      "catalysts": [
       {
-       "kind": "SEC filing",
-       "weight": 0,
-       "title": "Leadership change (8-K item 5.02)",
-       "url": "https://www.sec.gov/Archives/edgar/data/1175454/000117545426000071/0001175454-26-000071-index.htm",
-       "publisher": "SEC EDGAR",
+       "kind": "Downgrade",
+       "weight": -1,
+       "title": "Corpay Inc. stock underperforms Monday when compared to competitors",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcUxZckRhWkhDMkl3WXMxdlotM3NIUHVHM0FPaUNPSDFXMWJYQmlmVlFZTjlYUEpyOEFRbk5BNTZhZ0dkZlV2aTlKd0Q5Y2ZYNmxqeHlmQTlmZFdFMmdQMF82eVppdUhWSXpyTGhOTDRwYnM1dDdpUVZRYnNvVWU5S2dlQy01QXdIWnc5SC0zaVBZSVBWcTFoWkg1R0JaYTJtSGM2N0R5YnNJbHNISGVHTXhNcC1MSnFRaXZFaU5fZHNOUEpN?oc=5",
+       "publisher": "MarketWatch",
        "date": "2026-12-21"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Corpay Inc. stock outperforms competitors on strong trading day",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaHg0R0didGhOYjlIQVFWZ1R0cWlWMnotTWh2bDVoN0R6Z2hEbWc0cEYwRENQYXZiSjlTcTg0djM3TC0zR3BqZXFHZVlLRURRNkJCdUVFUFRpYV9tQ1B2VFZ6LURxSktOdG12Y0lhc2prZjRLSHBBclU4a3JJbXVDdE5HTi1HVFZaQzNFeE9lX1ZxTXo0eF9TN0lxRXhiNWFEeUc0SV9OU3NRbFh4N1E4ZjN6NVRHamZUUnBDaUJhNXhyb2t5QnlOaTVlSy1SdXAtd0s0UmpOMA?oc=5",
+       "publisher": "MarketWatch",
+       "date": "2026-12-22"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Is Corpay Stock Outperforming the Dow?",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMkIybWdTb0tVbV90QW5WYkgyU3hQazc2U19MellUZUF5X2d5TlhCZlJ6VThURnBiTU85bnpvUGpDbWlyY3lJSEYyTjFFSmI3MXR6NUZxb2cxQXpTQnYzN1NiQnQtTW5FaUZTNC1LVFloXzlQTDVjS3pXemJRNzJpOXRFcE1lb0M2NmJqOGZjWlFQSG1vNEJ4NG9ucw?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-18"
+      },
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "Corpay Cross-Border and WTA Extend Exclusive Partnership",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3BqYkhqSVNBQXBMUGlsaE5iUDNfQkVtWTVuRGhlUnBURlNqUUxCVVc4VU11N0phZFFPWUFieVZVaXZJNjdEZlhsampwQkhZdVJUSy0yTUVSMHk5dno1SGJMcHVwYXhjelpGUlpqc2NkOVhSczl0dlUzUFdHam1NN19NTDh2TDBJRGNLYzRqMlZScTNBSUhLenRENHBnd2hQRHJSUVVDWElhTlpYSW1NMTVROA?oc=5",
+       "publisher": "Business Wire",
+       "date": "2026-12-16"
       }
      ],
-     "headlines": 2,
+     "headlines": 27,
      "filings": 1
     },
     "insider": {
@@ -3126,7 +3546,7 @@
      "source": "SEC"
     }
    },
-   "team_score": 75,
+   "team_score": 90,
    "team_verdict": "Strong"
   },
   {
@@ -3200,17 +3620,17 @@
    ],
    "news": [
     {
-     "title": "Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%",
-     "url": "https://247wallst.com/investing/2026/12/24/cisco-stock-has-surged-73-in-2026-but-its-dividend-grew-just-2-4/",
-     "publisher": "24/7 Wall St."
+     "title": "Arista Networks (ANET) Just Gave Investors Something To Think About",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-just-gave-180643989.html",
+     "publisher": "Simply Wall St."
     },
     {
-     "title": "CIBR, HACK, BUG Hit Record Highs As Cybersecurity Rally Gains Steam \u2014 FTNT, PANW Scale New Peaks",
-     "url": "https://stocktwits.com/news-articles/markets/equity/cibr-hack-bug-hit-record-highs-as-cybersecurity-rally-gains-steam-ftnt-panw-scale-new-peaks/cNdlGNvRaJN",
-     "publisher": "Stocktwits"
+     "title": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect",
+     "url": "https://247wallst.com/investing/2026/12/25/an-nvidia-director-sold-1-39-billion-of-stock-in-2026-and-his-timing-was-nearly-perfect/",
+     "publisher": "24/7 Wall St."
     }
    ],
-   "streak": 5,
+   "streak": 6,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ANET",
    "team": {
     "chart": {
@@ -3227,9 +3647,26 @@
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 0,
-     "catalysts": [],
-     "headlines": 2,
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Arista Networks Inc. stock outperforms competitors on strong trading day",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUWJ6a0MyaHNZTlYxZHdsQTR0M0ZCSmRrb09icGtzbU9fbnM3TUljU0xKb3BoQ2J0RlVUMm8tckxHUUZpcmhRbnBoTFVpSkhNY0wxTlo3ZzVQYW91ZzE4NjVxc2VQSndDakVEay1kbHdHTFVQYVZNSktiODZaVzd4UW9TTEQ1RUlVU0R0SHpWLVBpcWtZeUJITXRpcWhBQTdjMFBSeW1wbHRtTW9pRW4zUjlPclVycTFlRHJFQ1RsNk1sUHRabVBZdFlDMA?oc=5",
+       "publisher": "MarketWatch",
+       "date": "2026-12-23"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Arista Networks Inc. stock outperforms competitors despite losses on the day",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT2NZUjJIQ0kwRXdUWkVnczk4aENKSVdHZ2w0a29IUXBlUzdLYjdTbURaOE5aZm9GN2dwMlpjTkZMOG03SnhSdWtUR0E1Z01YRjhleXFDYl9XTWx6UF9lTHJ3bzJZM0RZMEFEODNTOVFOZThLdWg0bjRRQ2pQZGRrYlpRNmFlaE5KZnA0OS1ocmx0ZVFLalJuZ2dORllOd1NfM05BdFlRQTByMHdHTC1ZRkNHUERqeFlxejQ4SjBGaE83ZjcxOXpKMThuY2ZYeTBW?oc=5",
+       "publisher": "MarketWatch",
+       "date": "2026-12-22"
+      }
+     ],
+     "headlines": 27,
      "filings": 0
     },
     "insider": {
@@ -3242,7 +3679,7 @@
      "source": "SEC"
     }
    },
-   "team_score": 73,
+   "team_score": 88,
    "team_verdict": "Strong"
   },
   {
@@ -3253,7 +3690,7 @@
    "price": 136.27,
    "move_pct": 0.99,
    "move_label": "today",
-   "rel_volume": 0.33,
+   "rel_volume": 0.34,
    "market_cap": 232753217536.0,
    "score": 68,
    "confidence": "Medium",
@@ -3328,7 +3765,7 @@
      "publisher": "24/7 Wall St."
     }
    ],
-   "streak": 4,
+   "streak": 5,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=DIS",
    "team": {
     "chart": {
@@ -3344,9 +3781,42 @@
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 0,
-     "catalysts": [],
-     "headlines": 2,
+     "score": 1,
+     "catalysts": [
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "Miss Piggy Pez Dispenser Available at Walt Disney World",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOG4wSlItNDBQeHFJX2U0MHdnYVJaSXZoWnFxSU5iN1ZGRVFuUVhOV0d3OWdoSWJPTkRSZE5LVTNhdW9nUmlpcU5HQ0xkM3g1UlNCN2hBTk5mVzRjVUJ1aWszMV9lUlZnYWZyNDVOal9HQnYzNy1ucGJ6Y0dkSUl4NjRvWWFGa0VEdEE?oc=5",
+       "publisher": "WDW News Today",
+       "date": "2026-12-25"
+      },
+      {
+       "kind": "Launch",
+       "weight": 1,
+       "title": "'Avengers: Doomsday' Sets All-Time Domestic Opening Record, Second-Biggest Global Debut Ever",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQakY4YVRMOW42eUd1MDhSWjBvc3BwdmFFRmRwanZBNENzOGNNbE90OXdERUMtYlotcnNaT3BVUWVhRlpxNERuNDdTdC1KU3dKLXIwLUdQSG8zWGNVN2VaNTBGeE1wUjNoR1doUVROenlLOTZKd2liaGw0ZUxaYVFFR3V5S2wzNWxWSWc?oc=5",
+       "publisher": "The Walt Disney Company",
+       "date": "2026-12-20"
+      },
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "Walt Disney (DIS) Expands Shanghai Disney Resort Digital Push With New China Partnership",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNHRRT0ljY2Utc0xTbTJ1VjY5dHg0bV9WOUNiejNYYktXejY1ZmNvVkw1czVfVVlKWTlPSm9memhXanItdjAtU0RMTzF3ckRyNGdIaFRieU55NGhzUEVad2hSTVdTWFNDcE1yS0hlTG5vVmhsSzVXek0wb1VZNWYzMmJacWh0TlFlb2RRT2pjYjhGUHBHTG9SaWZOMW1Gdw?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-19"
+      },
+      {
+       "kind": "Launch",
+       "weight": 1,
+       "title": "Matching Mickey and Minnie Crewnecks Debut at Walt Disney World",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcmd5Vy1sblNwTGdmRjFwaTJPWmM0aEtlZXBDc19abDFtRVNQTnAwLVdteG1ZcnlZOU4xLV9ZSTFTT1hhS2ZjLUxrcHRUSi1fLTZDSy1pazFkY3hoMG5CMFFkOEZIcFlZUlJfeW1uZ3VfZEJCcGhFWU9XSUg3ZHlFZDVYUzBZV1FBVXJ0UFNUblg1LVZZ?oc=5",
+       "publisher": "WDW News Today",
+       "date": "2026-12-23"
+      }
+     ],
+     "headlines": 27,
      "filings": 0
     },
     "insider": {
@@ -3359,7 +3829,7 @@
      "source": "SEC"
     }
    },
-   "team_score": 84,
+   "team_score": 91,
    "team_verdict": "Strong"
   },
   {
@@ -3466,12 +3936,28 @@
        "kind": "FDA / approval",
        "weight": 2,
        "title": "BeOne Medicines Highlights Chemo-Free Lymphoma Trial Win, Eyes 2027 FDA Filing",
-       "url": "https://www.marketbeat.com/instant-alerts/event-beone-medicines-highlights-chemo-free-lymphoma-trial-win-eyes-2027-fda-filing-2026-12-20/?utm_source=yahoofinance&utm_medium=yahoofinance",
-       "publisher": "MarketBeat",
-       "date": null
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON05nQ1BqRmlTaU55MlJ2LUcySTVCMDd5enNwVWViTmtyaEs4dTYwbW91a3k2Q0JQX2cxblhYUVB0cTFtdlF3VHhfLTdhWjljdlZiU003RHNTb0RWREJ4NVJfZGFQV1M0RjMtYUhMbF94dEZHRnBzYkdfS1gwN0NvZWRRdk9XbWoxN3NpZm5RUFJTUGNJTzFtM1RSNGs4T0hpVkNoV3Q0NG9XMzJZdWxPLVhRdjRmbnJpNkVWU05YWHpEYUNUVS1SRU10YU9UcHktYkRIUA?oc=5",
+       "publisher": "NewsBreak: Local News & Alerts",
+       "date": "2026-12-20"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Wells Fargo maintains BeOne Medicines at Overweight, raises price target to $490 from $435",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT29GRHFaRlJHYkE1TDYxOThZVFNfbUd2ekdkVW5SNk1VcjBDTW03SFJxSWNPQjM5MHhlOWJSTHhuUllnaXp5NEhMUDJNMUY3R1oxTm1LcnZHY3plamhZMVE4MjVPbm14a3h3VEZYdTRQdVJfSnhKdkVFNzJPNFM2aGlUNEo4cmlHM3dNY3B5WXk5VGdra25vUGlfQ2YwOVpBVzJwSUJ1dzdKbENwbno0empmLXNOYlNRbVBfX2g3YnV2REVSVTdUdGRrcFQ3ODZCalZBbkE4QmdPeHdrX3FSbWsyRQ?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-16"
+      },
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "Imugene Enters Clinical Trial Supply Agreement With BeOne Medicines",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOazMxMnNvb3l1Z3ZWRk82R3VCLWludFlndVlMeG50R1RkRm5JSTdwMnpieFlJX2hCQ3AwTmpNOUctRHlvVldKVmwxOE80WjRmRzRwWWZnVjNnbVc0aUdwWmpaQW85T2YtaWVuYzd2TEg2QmtjRXQ3TXNjUzhLd0NDNmhkOVFLSC1lRXBvbFdyTUNJSVB3cURqNThIdDdDRG9ib0h3YVlCemZBVjZGRVZTT2tNVzJ0eExRZUZPODVOSF9hbmpwbXNSd29QbHBwSGkyVE9j?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-23"
       }
      ],
-     "headlines": 2,
+     "headlines": 14,
      "filings": 0
     },
     "insider": {
@@ -3560,17 +4046,17 @@
    ],
    "news": [
     {
-     "title": "AppLovin (APP) Outpaces Stock Market Gains: What You Should Know",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-app-outpaces-stock-market-214504153.html",
-     "publisher": "Zacks"
+     "title": "5 Stocks Jim Cramer Has Warned Are Too Expensive",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-warned-034722439.html",
+     "publisher": "Insider Monkey"
     },
     {
-     "title": "Two Stocks Make Nasdaq's 142% Rally Look Small",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/two-stocks-nasdaqs-142-rally-171125256.html",
-     "publisher": "GuruFocus.com"
+     "title": "AppLovin (APP) Could Be a Big Winner Over the Next 5 Years as Its AI Advertising Engine Gets Smarter",
+     "url": "https://finance.yahoo.com/media-advertising/articles/applovin-app-could-big-winner-021212425.html",
+     "publisher": "Insider Monkey"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=APP",
    "team": {
     "chart": {
@@ -3586,26 +4072,42 @@
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 1,
+     "score": 0,
      "catalysts": [
       {
-       "kind": "SEC filing",
-       "weight": 1,
-       "title": "Signed a major agreement (8-K item 1.01)",
-       "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm",
-       "publisher": "SEC EDGAR",
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "AppLovin To Acquire Criteo For $1.5 Billion",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOW91SkJKeWg2cm5GdnhqVW5ramlUdlgxSjloZkJla1BTcm5NM1B0QlpCeEZtbGdLWE1zWHhwWkdndjhpQjMzUWpZUFg5SjVkOUVvckdIeEFub3VvTTBxOWVQaXR6QUpyUFhMSDRBdjd1Vmx1cGpQWEwybVI1dWlsQ3NJRlBsdms?oc=5",
+       "publisher": "AdExchanger",
        "date": "2026-12-16"
       },
       {
-       "kind": "SEC filing",
-       "weight": 0,
-       "title": "Company announcement (8-K item 8.01)",
-       "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/0001751008-26-000082-index.htm",
-       "publisher": "SEC EDGAR",
+       "kind": "Takeover",
+       "weight": 2,
+       "title": "AppLovin makes formal $1.5 billion offer for Criteo after years of takeover speculation",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN1N3OEEzTndUQ3VSS1pDTFhkdFIyY3kyRjB3RmEwU1UwV3M4M2Z1cXJFRDRuWFRqLWo0OE9Ub1FZQ0N1R2ZENVJwOGxua1JHMjhTcmYyTm9sY1FCMGpvM0lON1lQX1Q3ZGRFWU1nX2d5RnJPWldQRDFSYXRsdDJHZGEyS1R2aWllWG5OSWloYVVKSE10WlhzOWpfYzcyRWh3UlR4cldvU25kMjZCYVJ5d0ZrZWhzUG9udk1vaQ?oc=5",
+       "publisher": "Digiday",
+       "date": "2026-12-16"
+      },
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "Gaming Softness and Guidance Miss Weighed on AppLovin Corp. (APP)",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2F3UjJTcUtudHNzUXY4di0zUmYzUXZJUUlPbUhpMTE5bE5yTkpzRnF2SE9QYXVNbUNyNkFNTUZGdnp2cWtIUTRZTnhERVl3N19wSUlZcy1JYVVReFQ1bWlqWUZ1a3REMlM3bEhkVkJqN2tvVWJmbUlSSzZJSl9ZUzVXeVZzR3N0anQ0c0c3YlZDTXd1OU1mT1hOVWQtRXFYNDBsSQ?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-17"
+      },
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "What Has The Market Missed In AppLovin Stock\u2019s Drop?",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa0Z3VURyVVllWlVXY3BoQjhtTzFvWmlGeGNldk1oV3dzN0h5dmJKNzBnb01leERoYnpGVWR5RTFqN2hraGhDSHpRRFlWWlpOMHRiOFVqRFVjMDVlVk13SWM5dzB2SHJBZzduNEJmN09RSHZ6czlHekxJNDd4Sm85M3Y1Y3Fpd1dkRGlxc0FHUFhKNFhiWVZqSEdzSlI1MFFRZm03cDdsSHk5akN5TXY0dQ?oc=5",
+       "publisher": "Trefis",
        "date": "2026-12-18"
       }
      ],
-     "headlines": 2,
+     "headlines": 27,
      "filings": 2
     },
     "insider": {
@@ -3618,7 +4120,7 @@
      "source": "SEC"
     }
    },
-   "team_score": 89,
+   "team_score": 82,
    "team_verdict": "Strong"
   },
   {
@@ -3694,17 +4196,17 @@
    ],
    "news": [
     {
-     "title": "What Eli Lilly's Worst Falls Did to $500,000",
-     "url": "https://www.trefis.com/stock/lly/articles/638168/what-eli-lilly-s-worst-falls-did-to-500-000/2026-12-23",
-     "publisher": "Trefis"
+     "title": "Airbnb (ABNB) Could Become More Than a Booking Platform. Here\u2019s Why Wall Street Sees Upside",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/airbnb-abnb-could-become-more-021455724.html",
+     "publisher": "Insider Monkey"
     },
     {
-     "title": "Gilead (GILD) Stock: Can Zenddmya Challenge Carvykti?",
-     "url": "https://www.trefis.com/stock/gild/articles/637870/gilead-gild-stock-can-zenddmya-challenge-carvykti/2026-12-23",
-     "publisher": "Trefis"
+     "title": "Why Regeneron (REGN)\u2019s Drug Pipeline Could Deliver Massive Returns Over the Next 5 Years",
+     "url": "https://finance.yahoo.com/healthcare/articles/why-regeneron-regn-drug-pipeline-021348846.html",
+     "publisher": "Insider Monkey"
     }
    ],
-   "streak": 1,
+   "streak": 2,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=REGN",
    "team": {
     "chart": {
@@ -3719,9 +4221,42 @@
      "room_to_resistance_pct": 1.0
     },
     "scout": {
-     "score": 0,
-     "catalysts": [],
-     "headlines": 2,
+     "score": -1,
+     "catalysts": [
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "Missed Regeneron Pharmaceuticals (REGN)'s Run? What Holders Had To Believe",
+       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQc09TQ1FjYjdORk8ybmVyRUxOUjgwaGMxRTR3YmwzYVFEdldkN2lSQmY3OWMzb3FrN0NsRTVlR25QSWg3MVlkUjlhekdTeWg3UkNyUWczQmZkZXFvNmJiS3VfSlI5cHVwdl9pYUpraFgzS1ozYy1oNW02NFdlRldRazFrczN0OGE4M0RXVUFCU0NHTWpZTEJpNEpPVHJTdnpMeGJWY2pqV2huOTFud2dIdHVtM1BYZGVWNV9DUV96WUlQaVp4UDlIWjdhdmprcm9SRlRSdjFPSnprVlBrR1RtbjB5a0hWOHpEQnoySFpOZ9IB9AFBVV95cUxQd2h3SDhUSFlNaUs1c2thcWRlLVJWM1R0aGl5bWxHTk8wU2VQSkwxaXotc3o0bDMxNW1uVU1BTWpEMEhYSlcyamxRazRQcmg0QnNFUjYweElYZVBzT2stUHlPdXlubnU1ZFptcU9qekItREVJbGM3VFZ5UUFNTXNUZklpU3hQY0xhVjViWGxtYm9aMldGYjBXVDd5UDBXdEtwQnhYQUo5aHJ6cDNoZmZGZm5TNXlxTzl0dVRLUVFwN202NlpGR2ZrclJiN0hDeXNhejdPNmoweEdlWEdhWXA3c3lzVFZGRTNRUkpfX1BTUkg0bFNJ?oc=5",
+       "publisher": "Simply Wall St",
+       "date": "2026-12-19"
+      },
+      {
+       "kind": "Trial results",
+       "weight": 1,
+       "title": "Regeneron (REGN) Stock May Be 50% Undervalued On Phase 3 PNH Trial News",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUUdCSGJSa1I2cWwzX3VJUHZHVmpnWW1aSUE5STBNUWNfSGFydHl4UWZBZFJ6eDJXdUFTTGlFQ0NuRXR3eExQdzVYMFI2VDBRRG1yaUNtbzNaekJJZlhPOFJtV1lmWmw1RUdFclhEVHduLXNWQ0N1TDZIbENlRUhEODI5U2tJZWN1c3I1Z0tHNEt2aUlYVGN3?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-22"
+      },
+      {
+       "kind": "Downgrade",
+       "weight": -1,
+       "title": "Regeneron Pharmaceuticals Inc. stock underperforms Wednesday when compared to competitors despite daily gains",
+       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPMHlCazJ1U1FFSTFhOGt6NnNrd21pcUw5ZkxhWFRpUS1pWXBzVnF2V2VteVI1MFhBUGhsMG8yNDdnUjhsclpTVTRnaGxBLWs0bGxxeHZ6QmdnalZ3cl8yWlRaVFhNT04zT3JibEltYURFakFFbzNQY3JsYTlNYnFvTDU0V3Jpa21PUF9WQ3NrdG5iWkFlczdCeHM0ZGVGVXBNbkdiLUx6ZXlaeTBYeUVGTWhoVGlpdDlBR25yYlBGaEdYYkRjUHZUMnRkdjBSNGJSVHB3aEFDQXJxc1pfNFoyb2hTNWxuWkpZaUFnOGJnVDFmdmxOcUdNZWtNdHEzM2lNSjFfcU9UeHotRXdCMXF0Yms3Q0w?oc=5",
+       "publisher": "MarketWatch",
+       "date": "2026-12-23"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "CCORF Maintains Regeneron Pharmaceuticals(REGN.US) With Buy Rating, Raises Target Price to $1,290",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONG1MdWZJYXVrekQxS0xIVE5WeTFuMGdOQjlwc3pDMENDY0laaDB1cGhjM3llWE9sNXdwS2ZVYVBvLV9rR3FSalpzNWZ5Y0kxM2tEXzdFbldmaVZFczNRQnpaQjE2SGhCcVpfQXpmTXRsSG5UWGFCVldsNE40SzFmTVVpSVFTenEtd3hnRExlS0lIRXZQbXFmMVNfZjd0X2RYUGZTVlQ0TEtNXzlrZUJDNW9RNHBDQ3IxZkZ1Mkd0Zw?oc=5",
+       "publisher": "Moomoo",
+       "date": "2026-12-23"
+      }
+     ],
+     "headlines": 26,
      "filings": 0
     },
     "insider": {
@@ -3734,8 +4269,8 @@
      "source": "SEC"
     }
    },
-   "team_score": 73,
-   "team_verdict": "Strong"
+   "team_score": 65,
+   "team_verdict": "Worth a look"
   },
   {
    "symbol": "CSCO",
@@ -3810,17 +4345,17 @@
    ],
    "news": [
     {
-     "title": "Wow, it's the Dow back above 50K \u2014 what investors should glean from this rally",
-     "url": "https://finance.yahoo.com/video/wow-its-the-dow-back-above-50k--what-investors-should-glean-from-this-rally-143953135.html",
-     "publisher": "Yahoo Finance Video"
+     "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
+     "url": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/",
+     "publisher": "24/7 Wall St."
     },
     {
-     "title": "Former CFTC Chair: Nothing you do with money is private anymore",
-     "url": "https://finance.yahoo.com/video/former-cftc-chair-nothing-money-110000149.html",
-     "publisher": "Yahoo Finance Video"
+     "title": "Cisco (CSCO) Commits CAD 9 Million To Agentic AI Research Consortium",
+     "url": "https://finance.yahoo.com/technology/ai/articles/cisco-csco-commits-cad-9-180626002.html",
+     "publisher": "Simply Wall St."
     }
    ],
-   "streak": 1,
+   "streak": 2,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CSCO",
    "team": {
     "chart": {
@@ -3839,7 +4374,7 @@
     "scout": {
      "score": 0,
      "catalysts": [],
-     "headlines": 2,
+     "headlines": 27,
      "filings": 0
     },
     "insider": {
@@ -3860,9 +4395,9 @@
   "date": "2026-12-23",
   "lists": {
    "catalysts": {
-    "avg": -0.97,
+    "avg": -0.74,
     "winners": 9,
-    "n": 20,
+    "n": 19,
     "best": {
      "symbol": "ANT",
      "change_pct": 2.71
@@ -3945,10 +4480,6 @@
       "change_pct": -3.71
      },
      {
-      "symbol": "ATEX",
-      "change_pct": -5.45
-     },
-     {
       "symbol": "ELMT",
       "change_pct": -8.07
      }
@@ -4026,7 +4557,7 @@
     "label": "Scout",
     "job": "Scans the news for upcoming launches, FDA decisions, deals and red flags",
     "ok": true,
-    "seconds": 59.7,
+    "seconds": 5.3,
     "error": null,
     "covered": 30
    },
@@ -4044,7 +4575,7 @@
     "label": "Insider Watch",
     "job": "Flags executives buying their own company's stock",
     "ok": true,
-    "seconds": 33.7,
+    "seconds": 35.6,
     "error": null,
     "covered": 30
    },
@@ -4102,9 +4633,9 @@
      "label": "Scout",
      "n_positive": 138,
      "n_rest": 94,
-     "avg_positive": -2.11,
+     "avg_positive": -2.12,
      "avg_rest": -6.78,
-     "edge": 4.67,
+     "edge": 4.66,
      "status": "graded",
      "note": "When Scout liked a pick, it beat the others by +4.7% a week later",
      "weight": 1.5
@@ -4114,8 +4645,8 @@
      "n_positive": 25,
      "n_rest": 207,
      "avg_positive": -14.6,
-     "avg_rest": -2.72,
-     "edge": -11.88,
+     "avg_rest": -2.73,
+     "edge": -11.87,
      "status": "graded",
      "note": "When Insider Watch liked a pick, it lagged the others by 11.9% a week later",
      "weight": 0.5
@@ -4144,9 +4675,16 @@
      "from_list": "steady"
     },
     {
+     "symbol": "XIFR",
+     "name": "XPLR Infrastructure, LP",
+     "score": 62,
+     "sector": "Utilities",
+     "from_list": "short-term"
+    },
+    {
      "symbol": "MP",
      "name": "MP Materials Corp.",
-     "score": 55,
+     "score": 62,
      "sector": "Basic Materials",
      "from_list": "short-term"
     },
@@ -4159,35 +4697,51 @@
     }
    ],
    "skipped_for_diversity": [
-    "WMG (already 2 in Communication Services)",
-    "APP (already 2 in Communication Services)",
     "U (already 2 in Technology)",
-    "CSCO (already 2 in Technology)",
-    "REGN (already 2 in Healthcare)"
+    "APP (already 2 in Communication Services)",
+    "MGNI (already 2 in Communication Services)",
+    "NTSK (already 2 in Technology)",
+    "CMRC (already 2 in Technology)"
    ],
    "top": [
     {
-     "symbol": "WMG",
-     "name": "Warner Music Group Corp.",
-     "team_score": 91,
-     "verdict": "Strong",
-     "leia_score": 75,
-     "from_list": "steady"
-    },
-    {
-     "symbol": "APP",
-     "name": "Applovin Corporation",
-     "team_score": 89,
-     "verdict": "Strong",
-     "leia_score": 66,
-     "from_list": "steady"
-    },
-    {
      "symbol": "FOXA",
      "name": "Fox Corporation",
-     "team_score": 88,
+     "team_score": 100,
      "verdict": "Strong",
      "leia_score": 72,
+     "from_list": "steady"
+    },
+    {
+     "symbol": "ARGX",
+     "name": "argenx SE",
+     "team_score": 94,
+     "verdict": "Strong",
+     "leia_score": 71,
+     "from_list": "steady"
+    },
+    {
+     "symbol": "DIS",
+     "name": "Walt Disney Company (The)",
+     "team_score": 91,
+     "verdict": "Strong",
+     "leia_score": 68,
+     "from_list": "steady"
+    },
+    {
+     "symbol": "CPAY",
+     "name": "Corpay, Inc.",
+     "team_score": 90,
+     "verdict": "Strong",
+     "leia_score": 70,
+     "from_list": "steady"
+    },
+    {
+     "symbol": "ANET",
+     "name": "Arista Networks, Inc.",
+     "team_score": 88,
+     "verdict": "Strong",
+     "leia_score": 68,
      "from_list": "steady"
     },
     {
@@ -4199,6 +4753,14 @@
      "from_list": "steady"
     },
     {
+     "symbol": "U",
+     "name": "Unity Software Inc.",
+     "team_score": 85,
+     "verdict": "Strong",
+     "leia_score": 72,
+     "from_list": "steady"
+    },
+    {
      "symbol": "SN",
      "name": "SharkNinja, Inc.",
      "team_score": 84,
@@ -4207,43 +4769,19 @@
      "from_list": "steady"
     },
     {
-     "symbol": "DIS",
-     "name": "Walt Disney Company (The)",
-     "team_score": 84,
+     "symbol": "APP",
+     "name": "Applovin Corporation",
+     "team_score": 82,
      "verdict": "Strong",
-     "leia_score": 68,
+     "leia_score": 66,
      "from_list": "steady"
     },
     {
-     "symbol": "ARGX",
-     "name": "argenx SE",
-     "team_score": 79,
-     "verdict": "Strong",
-     "leia_score": 71,
-     "from_list": "steady"
-    },
-    {
-     "symbol": "U",
-     "name": "Unity Software Inc.",
-     "team_score": 77,
-     "verdict": "Strong",
-     "leia_score": 72,
-     "from_list": "steady"
-    },
-    {
-     "symbol": "CPAY",
-     "name": "Corpay, Inc.",
-     "team_score": 75,
-     "verdict": "Strong",
-     "leia_score": 70,
-     "from_list": "steady"
-    },
-    {
-     "symbol": "CSCO",
-     "name": "Cisco Systems, Inc.",
-     "team_score": 73,
-     "verdict": "Strong",
-     "leia_score": 65,
+     "symbol": "WMG",
+     "name": "Warner Music Group Corp.",
+     "team_score": 76,
+     "verdict": "Skip",
+     "leia_score": 75,
      "from_list": "steady"
     }
    ]
@@ -4253,10 +4791,10 @@
    "SEC feed: on. Scout reads 8-K company filings and Insider Watch reads Form 4 trades directly from the SEC.",
    "Risk Manager: market is calm, so the Trader may make up to 5 new buys today.",
    "Chartist: 22 picks look healthy on the chart, 3 look shaky.",
-   "Scout: possible catalysts at CMRC (sec filing), AHR (upgrade), SN (fda / approval), ONC (fda / approval), APP (sec filing).",
-   "Scout red flags: SWRD (share offering).",
+   "Scout: possible catalysts at AGLT (deal / contract), CMRC (takeover), RPD (deal / contract), XIFR (takeover), LYCA (trial results).",
+   "Scout red flags: SWRD (share offering), USAR (trouble), AHR (downgrade), WMG (trouble).",
    "Insider Watch: executives bought stock at LYCA, MP, USAR.",
-   "Trader: the team's top pick is WMG (team score 91).",
+   "Trader: the team's top pick is FOXA (team score 100).",
    "Coach: When Chartist liked a pick, it beat the others by +1.2% a week later."
   ]
  },
@@ -4276,9 +4814,16 @@
    "from_list": "steady"
   },
   {
+   "symbol": "XIFR",
+   "name": "XPLR Infrastructure, LP",
+   "score": 62,
+   "sector": "Utilities",
+   "from_list": "short-term"
+  },
+  {
    "symbol": "MP",
    "name": "MP Materials Corp.",
-   "score": 55,
+   "score": 62,
    "sector": "Basic Materials",
    "from_list": "short-term"
   },
@@ -4290,7 +4835,16 @@
    "from_list": "short-term"
   }
  ],
- "earnings": [],
+ "earnings": [
+  {
+   "symbol": "DRVN",
+   "date": "2026-12-28T21:00:00+00:00",
+   "timing": "after the close",
+   "eps_est": 0.28,
+   "company": "Driven Brands Holdings Inc.",
+   "market_cap": 2009454209.2278
+  }
+ ],
  "disclaimer": "Leia ranks setups from public data; she does not predict prices and this is not financial advice. Short-term trading is risky and most picks with big upside carry matching downside.",
  "paper": {
   "start_date": "2026-12-01",
@@ -4307,7 +4861,7 @@
     "start_date": "2026-12-01",
     "max_drop_pct": -9.14,
     "without_best_2_pct": -7.47,
-    "trading_days": 20,
+    "trading_days": 21,
     "trades": 24,
     "win_rate": 37.5,
     "positions": [
@@ -4451,7 +5005,7 @@
     "start_date": "2026-12-01",
     "max_drop_pct": -7.44,
     "without_best_2_pct": 0.28,
-    "trading_days": 20,
+    "trading_days": 21,
     "trades": 1,
     "win_rate": 0.0,
     "positions": [
@@ -4525,7 +5079,7 @@
     "start_date": "2026-12-10",
     "max_drop_pct": -5.65,
     "without_best_2_pct": -0.03,
-    "trading_days": 12,
+    "trading_days": 13,
     "trades": 1,
     "win_rate": 100.0,
     "positions": [
@@ -4550,7 +5104,7 @@
      {
       "symbol": "ARGX",
       "entry": 1158.6225,
-      "last": 1157.275,
+      "last": 1157.28,
       "pct": -0.12,
       "stop": 1065.9327,
       "target": 1332.4158,
@@ -4599,7 +5153,7 @@
     "start_date": "2026-12-21",
     "max_drop_pct": -5.24,
     "without_best_2_pct": -3.77,
-    "trading_days": 3,
+    "trading_days": 4,
     "trades": 1,
     "win_rate": 0.0,
     "positions": [
@@ -4673,7 +5227,7 @@
     "start_date": "2026-12-21",
     "max_drop_pct": -0.1,
     "without_best_2_pct": 1.18,
-    "trading_days": 3,
+    "trading_days": 4,
     "trades": 0,
     "win_rate": null,
     "positions": [
@@ -4864,6 +5418,15 @@
     "patient": 962.33,
     "random": 1011.76,
     "spy": 1009.97
+   },
+   {
+    "date": "2026-12-25",
+    "fast": 968.51,
+    "steady": 1002.83,
+    "team": 1025.58,
+    "patient": 962.33,
+    "random": 1011.76,
+    "spy": 1009.97
    }
   ],
   "rules": "Buys at the price when Leia's scan ran plus 0.1% slippage; stops and targets are checked against each day's real high and low."
@@ -4895,8 +5458,8 @@
     "key": "days",
     "title": "At least 60 trading days of practice (about 3 months)",
     "status": "waiting",
-    "detail": "20 of 60 days.",
-    "progress": 0.3333
+    "detail": "21 of 60 days.",
+    "progress": 0.35
    },
    {
     "key": "beat",
