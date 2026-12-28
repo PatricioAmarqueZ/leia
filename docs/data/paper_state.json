@@ -15,21 +15,7 @@
      "target": 18.6416,
      "score": 74,
      "sector": "Communication Services",
-     "last_price": 17.01
-    },
-    {
-     "symbol": "AGLT",
-     "name": "Agility Robotics, Inc.",
-     "qty": 10.770857,
-     "entry": 17.7327,
-     "cost": 191.0,
-     "entry_date": "2026-12-24",
-     "bought_at": "2026-12-24",
-     "stop": 16.4914,
-     "target": 19.506,
-     "score": 65,
-     "sector": "Technology",
-     "last_price": 17.86
+     "last_price": 17.07
     },
     {
      "symbol": "RPD",
@@ -43,7 +29,7 @@
      "target": 23.9104,
      "score": 62,
      "sector": "Technology",
-     "last_price": 21.83
+     "last_price": 21.53
     },
     {
      "symbol": "CMRC",
@@ -57,7 +43,7 @@
      "target": 4.542,
      "score": 59,
      "sector": "Technology",
-     "last_price": 4.16
+     "last_price": 4.12
     },
     {
      "symbol": "XIFR",
@@ -71,7 +57,21 @@
      "target": 11.9139,
      "score": 55,
      "sector": "Utilities",
-     "last_price": 10.78
+     "last_price": 10.74
+    },
+    {
+     "symbol": "USAR",
+     "name": "USA Rare Earth, Inc.",
+     "qty": 25.710169,
+     "entry": 6.9019,
+     "cost": 177.45,
+     "entry_date": "2026-12-28",
+     "bought_at": "2026-12-28",
+     "stop": 6.4188,
+     "target": 7.5921,
+     "score": 59,
+     "sector": "Basic Materials",
+     "last_price": 6.895
     }
    ],
    "closed": [
@@ -314,9 +314,19 @@
      "reason": "stop-loss",
      "pnl": -18.67,
      "pnl_pct": -10.0
+    },
+    {
+     "symbol": "AGLT",
+     "entry": 17.7327,
+     "exit": 16.4749,
+     "entry_date": "2026-12-24",
+     "exit_date": "2026-12-28",
+     "reason": "stop-loss",
+     "pnl": -13.55,
+     "pnl_pct": -7.09
     }
    ],
-   "last_buy_session": "2026-12-25",
+   "last_buy_session": "2026-12-28",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -334,7 +344,7 @@
      "stop": 383.7834,
      "target": 511.7112,
      "score": 73,
-     "last_price": 452.53
+     "last_price": 446.82
     },
     {
      "symbol": "SN",
@@ -347,7 +357,7 @@
      "stop": 216.5944,
      "target": 288.7925,
      "score": 69,
-     "last_price": 245.93
+     "last_price": 248.53
     },
     {
      "symbol": "CHYM",
@@ -360,7 +370,7 @@
      "stop": 30.9279,
      "target": 41.2372,
      "score": 67,
-     "last_price": 34.005
+     "last_price": 33.66
     },
     {
      "symbol": "LTH",
@@ -373,7 +383,7 @@
      "stop": 42.2432,
      "target": 56.3243,
      "score": 67,
-     "last_price": 43.95
+     "last_price": 44.02
     },
     {
      "symbol": "U",
@@ -387,7 +397,7 @@
      "target": 57.4174,
      "score": 75,
      "sector": "Technology",
-     "last_price": 53.49
+     "last_price": 53.79
     }
    ],
    "closed": [
@@ -402,7 +412,7 @@
      "pnl_pct": -10.09
     }
    ],
-   "last_buy_session": "2026-12-25",
+   "last_buy_session": "2026-12-28",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -421,7 +431,7 @@
      "target": 85.0124,
      "score": 100,
      "sector": "Communication Services",
-     "last_price": 74.13
+     "last_price": 73.84
     },
     {
      "symbol": "DIS",
@@ -435,7 +445,7 @@
      "target": 156.66,
      "score": 96,
      "sector": "Communication Services",
-     "last_price": 136.27
+     "last_price": 135.3
     },
     {
      "symbol": "ARGX",
@@ -449,7 +459,7 @@
      "target": 1332.4158,
      "score": 92,
      "sector": "Healthcare",
-     "last_price": 1157.28
+     "last_price": 1152.58
     },
     {
      "symbol": "CPAY",
@@ -463,7 +473,7 @@
      "target": 542.4507,
      "score": 86,
      "sector": "Technology",
-     "last_price": 470.85
+     "last_price": 470.14
     },
     {
      "symbol": "ANET",
@@ -477,7 +487,7 @@
      "target": 270.1284,
      "score": 84,
      "sector": "Technology",
-     "last_price": 234.54
+     "last_price": 234.69
     }
    ],
    "closed": [
@@ -492,7 +502,7 @@
      "pnl_pct": 2.59
     }
    ],
-   "last_buy_session": "2026-12-25",
+   "last_buy_session": "2026-12-28",
    "start_date": "2026-12-10",
    "spy_start": 703.5
   },
@@ -511,7 +521,7 @@
      "target": null,
      "score": 60,
      "sector": "Basic Materials",
-     "last_price": 41.56
+     "last_price": 42.09
     },
     {
      "symbol": "OOMA",
@@ -525,7 +535,7 @@
      "target": null,
      "score": 52,
      "sector": "Technology",
-     "last_price": 25.76
+     "last_price": 25.32
     },
     {
      "symbol": "NXDR",
@@ -539,7 +549,7 @@
      "target": null,
      "score": 52,
      "sector": "Communication Services",
-     "last_price": 2.69
+     "last_price": 2.63
     },
     {
      "symbol": "GTN",
@@ -553,21 +563,21 @@
      "target": null,
      "score": 50,
      "sector": "Communication Services",
-     "last_price": 7.89
+     "last_price": 7.98
     },
     {
-     "symbol": "AGLT",
-     "name": "Agility Robotics, Inc.",
-     "qty": 9.802969,
-     "entry": 17.7327,
-     "cost": 173.83,
-     "entry_date": "2026-12-24",
-     "bought_at": "2026-12-24",
-     "stop": 15.9594,
+     "symbol": "USAR",
+     "name": "USA Rare Earth, Inc.",
+     "qty": 22.644948,
+     "entry": 6.9019,
+     "cost": 156.29,
+     "entry_date": "2026-12-28",
+     "bought_at": "2026-12-28",
+     "stop": 6.2117,
      "target": null,
-     "score": 65,
-     "sector": "Technology",
-     "last_price": 17.86
+     "score": 59,
+     "sector": "Basic Materials",
+     "last_price": 6.895
     }
    ],
    "closed": [
@@ -580,9 +590,19 @@
      "reason": "stop-loss",
      "pnl": -26.17,
      "pnl_pct": -13.08
+    },
+    {
+     "symbol": "AGLT",
+     "entry": 17.7327,
+     "exit": 15.9434,
+     "entry_date": "2026-12-24",
+     "exit_date": "2026-12-28",
+     "reason": "stop-loss",
+     "pnl": -17.54,
+     "pnl_pct": -10.09
     }
    ],
-   "last_buy_session": "2026-12-25",
+   "last_buy_session": "2026-12-28",
    "start_date": "2026-12-21",
    "spy_start": 731.47998046875
   },
@@ -601,7 +621,7 @@
      "target": 118.6545,
      "score": null,
      "sector": null,
-     "last_price": 107.17
+     "last_price": 107.92
     },
     {
      "symbol": "STEP",
@@ -615,7 +635,7 @@
      "target": 44.8698,
      "score": null,
      "sector": null,
-     "last_price": 42.24
+     "last_price": 41.99
     },
     {
      "symbol": "AGNC",
@@ -629,7 +649,7 @@
      "target": 9.007,
      "score": null,
      "sector": null,
-     "last_price": 8.24
+     "last_price": 8.13
     },
     {
      "symbol": "BRX",
@@ -643,7 +663,7 @@
      "target": 32.4604,
      "score": null,
      "sector": null,
-     "last_price": 29.75
+     "last_price": 29.99
     },
     {
      "symbol": "IOVA",
@@ -657,11 +677,11 @@
      "target": 6.7718,
      "score": null,
      "sector": null,
-     "last_price": 6.25
+     "last_price": 6.29
     }
    ],
    "closed": [],
-   "last_buy_session": "2026-12-25",
+   "last_buy_session": "2026-12-28",
    "start_date": "2026-12-21",
    "spy_start": 731.47998046875
   }
@@ -813,9 +833,18 @@
    "patient": 962.33,
    "random": 1011.76,
    "spy": 1009.97
+  },
+  {
+   "date": "2026-12-28",
+   "fast": 948.94,
+   "steady": 1001.73,
+   "team": 1022.3,
+   "patient": 940.63,
+   "random": 1012.16,
+   "spy": 1007.72
   }
  ],
  "start_date": "2026-12-01",
  "spy_start": 732.9199829101562,
- "spy_now": 740.22998046875
+ "spy_now": 738.5800170898438
 }
