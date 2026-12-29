@@ -1,11 +1,11 @@
 {
- "picks": 1144,
+ "picks": 1176,
  "lists": {
   "catalysts": {
    "same_day": {
-    "n": 750,
+    "n": 753,
     "avg": -0.05,
-    "win_rate": 31.6,
+    "win_rate": 31.5,
     "avg_vs_spy": -0.13
    },
    "1d": {
@@ -536,6 +536,51 @@
    "same_day_vs_spy": 0.22
   },
   {
+   "date": "2026-12-28",
+   "list": "catalysts",
+   "symbol": "PLAY",
+   "entry": 10.03,
+   "score": 45,
+   "team": {
+    "chart": 0,
+    "scout": 2,
+    "insider": 0
+   },
+   "team_score": 60,
+   "same_day": -0.0,
+   "same_day_vs_spy": 0.22
+  },
+  {
+   "date": "2026-12-28",
+   "list": "catalysts",
+   "symbol": "CVLT",
+   "entry": 187.38,
+   "score": 41,
+   "team": {
+    "chart": 2,
+    "scout": 1,
+    "insider": 0
+   },
+   "team_score": 65,
+   "same_day": 0.0,
+   "same_day_vs_spy": 0.22
+  },
+  {
+   "date": "2026-12-28",
+   "list": "catalysts",
+   "symbol": "RBRK",
+   "entry": 143.73,
+   "score": 41,
+   "team": {
+    "chart": 1,
+    "scout": 2,
+    "insider": -1
+   },
+   "team_score": 62,
+   "same_day": -0.0,
+   "same_day_vs_spy": 0.22
+  },
+  {
    "date": "2026-12-25",
    "list": "catalysts",
    "symbol": "AGLT",
@@ -909,51 +954,6 @@
    "team_score": 84,
    "same_day": 1.06,
    "same_day_vs_spy": 1.28
-  },
-  {
-   "date": "2026-12-25",
-   "list": "core",
-   "symbol": "CPAY",
-   "entry": 470.85,
-   "score": 70,
-   "team": {
-    "chart": 1,
-    "scout": 2,
-    "insider": -1
-   },
-   "team_score": 90,
-   "same_day": -0.15,
-   "same_day_vs_spy": 0.07
-  },
-  {
-   "date": "2026-12-25",
-   "list": "core",
-   "symbol": "ANET",
-   "entry": 234.54,
-   "score": 68,
-   "team": {
-    "chart": 1,
-    "scout": 2,
-    "insider": -1
-   },
-   "team_score": 88,
-   "same_day": 0.06,
-   "same_day_vs_spy": 0.29
-  },
-  {
-   "date": "2026-12-25",
-   "list": "core",
-   "symbol": "DIS",
-   "entry": 136.27,
-   "score": 68,
-   "team": {
-    "chart": 2,
-    "scout": 1,
-    "insider": 0
-   },
-   "team_score": 91,
-   "same_day": -0.71,
-   "same_day_vs_spy": -0.49
   }
  ]
 }

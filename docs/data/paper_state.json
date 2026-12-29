@@ -4,20 +4,6 @@
    "cash": 0.0,
    "positions": [
     {
-     "symbol": "CARS",
-     "name": "Cars.com Inc.",
-     "qty": 11.863795,
-     "entry": 16.9469,
-     "cost": 201.05,
-     "entry_date": "2026-12-21",
-     "bought_at": "2026-12-22",
-     "stop": 15.7606,
-     "target": 18.6416,
-     "score": 74,
-     "sector": "Communication Services",
-     "last_price": 17.07
-    },
-    {
      "symbol": "RPD",
      "name": "Rapid7, Inc.",
      "qty": 8.786817,
@@ -29,7 +15,7 @@
      "target": 23.9104,
      "score": 62,
      "sector": "Technology",
-     "last_price": 21.53
+     "last_price": 22.565
     },
     {
      "symbol": "CMRC",
@@ -43,7 +29,7 @@
      "target": 4.542,
      "score": 59,
      "sector": "Technology",
-     "last_price": 4.12
+     "last_price": 4.115
     },
     {
      "symbol": "XIFR",
@@ -57,21 +43,35 @@
      "target": 11.9139,
      "score": 55,
      "sector": "Utilities",
-     "last_price": 10.74
+     "last_price": 10.77
     },
     {
-     "symbol": "USAR",
-     "name": "USA Rare Earth, Inc.",
-     "qty": 25.710169,
-     "entry": 6.9019,
-     "cost": 177.45,
-     "entry_date": "2026-12-28",
-     "bought_at": "2026-12-28",
-     "stop": 6.4188,
-     "target": 7.5921,
+     "symbol": "CRML",
+     "name": "Critical Metals Corp.",
+     "qty": 48.464662,
+     "entry": 4.0941,
+     "cost": 198.42,
+     "entry_date": "2026-12-29",
+     "bought_at": "2026-12-29",
+     "stop": 3.8075,
+     "target": 4.5035,
      "score": 59,
      "sector": "Basic Materials",
-     "last_price": 6.895
+     "last_price": 4.09
+    },
+    {
+     "symbol": "QMCO",
+     "name": "Quantum Corporation",
+     "qty": 9.014119,
+     "entry": 22.012,
+     "cost": 198.42,
+     "entry_date": "2026-12-29",
+     "bought_at": "2026-12-29",
+     "stop": 20.4712,
+     "target": 24.2132,
+     "score": 50,
+     "sector": "Technology",
+     "last_price": 21.99
     }
    ],
    "closed": [
@@ -324,9 +324,29 @@
      "reason": "stop-loss",
      "pnl": -13.55,
      "pnl_pct": -7.09
+    },
+    {
+     "symbol": "CARS",
+     "entry": 16.9469,
+     "exit": 17.013,
+     "entry_date": "2026-12-21",
+     "exit_date": "2026-12-29",
+     "reason": "time limit",
+     "pnl": 0.79,
+     "pnl_pct": 0.39
+    },
+    {
+     "symbol": "USAR",
+     "entry": 6.9019,
+     "exit": 7.5845,
+     "entry_date": "2026-12-28",
+     "exit_date": "2026-12-29",
+     "reason": "profit target",
+     "pnl": 17.55,
+     "pnl_pct": 9.89
     }
    ],
-   "last_buy_session": "2026-12-28",
+   "last_buy_session": "2026-12-29",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -344,7 +364,7 @@
      "stop": 383.7834,
      "target": 511.7112,
      "score": 73,
-     "last_price": 446.82
+     "last_price": 451.21
     },
     {
      "symbol": "SN",
@@ -357,7 +377,7 @@
      "stop": 216.5944,
      "target": 288.7925,
      "score": 69,
-     "last_price": 248.53
+     "last_price": 247.5
     },
     {
      "symbol": "CHYM",
@@ -370,7 +390,7 @@
      "stop": 30.9279,
      "target": 41.2372,
      "score": 67,
-     "last_price": 33.66
+     "last_price": 32.615
     },
     {
      "symbol": "LTH",
@@ -383,7 +403,7 @@
      "stop": 42.2432,
      "target": 56.3243,
      "score": 67,
-     "last_price": 44.02
+     "last_price": 43.64
     },
     {
      "symbol": "U",
@@ -397,7 +417,7 @@
      "target": 57.4174,
      "score": 75,
      "sector": "Technology",
-     "last_price": 53.79
+     "last_price": 53.43
     }
    ],
    "closed": [
@@ -412,7 +432,7 @@
      "pnl_pct": -10.09
     }
    ],
-   "last_buy_session": "2026-12-28",
+   "last_buy_session": "2026-12-29",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -431,7 +451,7 @@
      "target": 85.0124,
      "score": 100,
      "sector": "Communication Services",
-     "last_price": 73.84
+     "last_price": 73.78
     },
     {
      "symbol": "DIS",
@@ -445,7 +465,7 @@
      "target": 156.66,
      "score": 96,
      "sector": "Communication Services",
-     "last_price": 135.3
+     "last_price": 135.1
     },
     {
      "symbol": "ARGX",
@@ -459,7 +479,7 @@
      "target": 1332.4158,
      "score": 92,
      "sector": "Healthcare",
-     "last_price": 1152.58
+     "last_price": 1152.06
     },
     {
      "symbol": "CPAY",
@@ -473,7 +493,7 @@
      "target": 542.4507,
      "score": 86,
      "sector": "Technology",
-     "last_price": 470.14
+     "last_price": 467.83
     },
     {
      "symbol": "ANET",
@@ -487,7 +507,7 @@
      "target": 270.1284,
      "score": 84,
      "sector": "Technology",
-     "last_price": 234.69
+     "last_price": 233.535
     }
    ],
    "closed": [
@@ -502,7 +522,7 @@
      "pnl_pct": 2.59
     }
    ],
-   "last_buy_session": "2026-12-28",
+   "last_buy_session": "2026-12-29",
    "start_date": "2026-12-10",
    "spy_start": 703.5
   },
@@ -521,7 +541,7 @@
      "target": null,
      "score": 60,
      "sector": "Basic Materials",
-     "last_price": 42.09
+     "last_price": 42.49
     },
     {
      "symbol": "OOMA",
@@ -535,21 +555,7 @@
      "target": null,
      "score": 52,
      "sector": "Technology",
-     "last_price": 25.32
-    },
-    {
-     "symbol": "NXDR",
-     "name": "Nextdoor Holdings, Inc.",
-     "qty": 69.616794,
-     "entry": 2.8729,
-     "cost": 200.0,
-     "entry_date": "2026-12-21",
-     "bought_at": "2026-12-23",
-     "stop": 2.5856,
-     "target": null,
-     "score": 52,
-     "sector": "Communication Services",
-     "last_price": 2.63
+     "last_price": 25.58
     },
     {
      "symbol": "GTN",
@@ -563,7 +569,7 @@
      "target": null,
      "score": 50,
      "sector": "Communication Services",
-     "last_price": 7.98
+     "last_price": 8.15
     },
     {
      "symbol": "USAR",
@@ -577,7 +583,21 @@
      "target": null,
      "score": 59,
      "sector": "Basic Materials",
-     "last_price": 6.895
+     "last_price": 7.015
+    },
+    {
+     "symbol": "CRML",
+     "name": "Critical Metals Corp.",
+     "qty": 43.922137,
+     "entry": 4.0941,
+     "cost": 179.82,
+     "entry_date": "2026-12-29",
+     "bought_at": "2026-12-29",
+     "stop": 3.6847,
+     "target": null,
+     "score": 59,
+     "sector": "Basic Materials",
+     "last_price": 4.09
     }
    ],
    "closed": [
@@ -600,9 +620,19 @@
      "reason": "stop-loss",
      "pnl": -17.54,
      "pnl_pct": -10.09
+    },
+    {
+     "symbol": "NXDR",
+     "entry": 2.8729,
+     "exit": 2.583,
+     "entry_date": "2026-12-21",
+     "exit_date": "2026-12-29",
+     "reason": "stop-loss",
+     "pnl": -20.18,
+     "pnl_pct": -10.09
     }
    ],
-   "last_buy_session": "2026-12-28",
+   "last_buy_session": "2026-12-29",
    "start_date": "2026-12-21",
    "spy_start": 731.47998046875
   },
@@ -610,78 +640,129 @@
    "cash": 0.0,
    "positions": [
     {
-     "symbol": "BAH",
-     "name": "Booz Allen Hamilton Holding Cor",
-     "qty": 1.854122,
-     "entry": 107.8678,
-     "cost": 200.0,
-     "entry_date": "2026-12-21",
-     "bought_at": "2026-12-23",
-     "stop": 100.317,
-     "target": 118.6545,
+     "symbol": "PARR",
+     "name": "Par Pacific Holdings, Inc. Comm",
+     "qty": 2.943581,
+     "entry": 68.1771,
+     "cost": 200.68,
+     "entry_date": "2026-12-29",
+     "bought_at": "2026-12-29",
+     "stop": 63.4047,
+     "target": 74.9948,
      "score": null,
      "sector": null,
-     "last_price": 107.92
+     "last_price": 68.109
+    },
+    {
+     "symbol": "CDP",
+     "name": "COPT Defense Properties",
+     "qty": 6.320441,
+     "entry": 31.7517,
+     "cost": 200.68,
+     "entry_date": "2026-12-29",
+     "bought_at": "2026-12-29",
+     "stop": 29.5291,
+     "target": 34.9269,
+     "score": null,
+     "sector": null,
+     "last_price": 31.72
+    },
+    {
+     "symbol": "MZTI",
+     "name": "The Marzetti Company",
+     "qty": 1.727123,
+     "entry": 116.1961,
+     "cost": 200.68,
+     "entry_date": "2026-12-29",
+     "bought_at": "2026-12-29",
+     "stop": 108.0624,
+     "target": 127.8157,
+     "score": null,
+     "sector": null,
+     "last_price": 116.08
+    },
+    {
+     "symbol": "MYGN",
+     "name": "Myriad Genetics, Inc.",
+     "qty": 35.080382,
+     "entry": 5.7207,
+     "cost": 200.68,
+     "entry_date": "2026-12-29",
+     "bought_at": "2026-12-29",
+     "stop": 5.3203,
+     "target": 6.2928,
+     "score": null,
+     "sector": null,
+     "last_price": 5.715
+    },
+    {
+     "symbol": "TH",
+     "name": "Target Hospitality Corp.",
+     "qty": 14.795896,
+     "entry": 13.5635,
+     "cost": 200.68,
+     "entry_date": "2026-12-29",
+     "bought_at": "2026-12-29",
+     "stop": 12.6141,
+     "target": 14.9199,
+     "score": null,
+     "sector": null,
+     "last_price": 13.55
+    }
+   ],
+   "closed": [
+    {
+     "symbol": "BAH",
+     "entry": 107.8678,
+     "exit": 108.1767,
+     "entry_date": "2026-12-21",
+     "exit_date": "2026-12-29",
+     "reason": "time limit",
+     "pnl": 0.57,
+     "pnl_pct": 0.29
     },
     {
      "symbol": "STEP",
-     "name": "StepStone Group Inc.",
-     "qty": 4.903072,
      "entry": 40.7907,
-     "cost": 200.0,
+     "exit": 41.0689,
      "entry_date": "2026-12-21",
-     "bought_at": "2026-12-23",
-     "stop": 37.9354,
-     "target": 44.8698,
-     "score": null,
-     "sector": null,
-     "last_price": 41.99
+     "exit_date": "2026-12-29",
+     "reason": "time limit",
+     "pnl": 1.36,
+     "pnl_pct": 0.68
     },
     {
      "symbol": "AGNC",
-     "name": "AGNC Investment Corp.",
-     "qty": 24.425452,
      "entry": 8.1882,
-     "cost": 200.0,
+     "exit": 8.0469,
      "entry_date": "2026-12-21",
-     "bought_at": "2026-12-23",
-     "stop": 7.615,
-     "target": 9.007,
-     "score": null,
-     "sector": null,
-     "last_price": 8.13
+     "exit_date": "2026-12-29",
+     "reason": "time limit",
+     "pnl": -3.45,
+     "pnl_pct": -1.73
     },
     {
      "symbol": "BRX",
-     "name": "Brixmor Property Group Inc.",
-     "qty": 6.777483,
      "entry": 29.5095,
-     "cost": 200.0,
+     "exit": 29.7702,
      "entry_date": "2026-12-21",
-     "bought_at": "2026-12-23",
-     "stop": 27.4438,
-     "target": 32.4604,
-     "score": null,
-     "sector": null,
-     "last_price": 29.99
+     "exit_date": "2026-12-29",
+     "reason": "time limit",
+     "pnl": 1.77,
+     "pnl_pct": 0.88
     },
     {
      "symbol": "IOVA",
-     "name": "Iovance Biotherapeutics, Inc.",
-     "qty": 32.487837,
      "entry": 6.1561,
-     "cost": 200.0,
+     "exit": 6.2537,
      "entry_date": "2026-12-21",
-     "bought_at": "2026-12-23",
-     "stop": 5.7252,
-     "target": 6.7718,
-     "score": null,
-     "sector": null,
-     "last_price": 6.29
+     "exit_date": "2026-12-29",
+     "reason": "time limit",
+     "pnl": 3.17,
+     "pnl_pct": 1.59
     }
    ],
-   "closed": [],
-   "last_buy_session": "2026-12-28",
+   "last_buy_session": "2026-12-29",
    "start_date": "2026-12-21",
    "spy_start": 731.47998046875
   }
@@ -842,9 +923,18 @@
    "patient": 940.63,
    "random": 1012.16,
    "spy": 1007.72
+  },
+  {
+   "date": "2026-12-29",
+   "fast": 974.98,
+   "steady": 993.88,
+   "team": 1019.73,
+   "patient": 948.12,
+   "random": 1002.42,
+   "spy": 1003.34
   }
  ],
  "start_date": "2026-12-01",
  "spy_start": 732.9199829101562,
- "spy_now": 738.5800170898438
+ "spy_now": 735.3699951171875
 }
