@@ -11040,5 +11040,44 @@
    "insider": -1
   },
   "team_score": 85
+ },
+ {
+  "date": "2026-12-28",
+  "list": "catalysts",
+  "symbol": "PLAY",
+  "entry": 10.03,
+  "score": 45,
+  "team": {
+   "chart": 0,
+   "scout": 2,
+   "insider": 0
+  },
+  "team_score": 60
+ },
+ {
+  "date": "2026-12-28",
+  "list": "catalysts",
+  "symbol": "CVLT",
+  "entry": 187.38,
+  "score": 41,
+  "team": {
+   "chart": 2,
+   "scout": 1,
+   "insider": 0
+  },
+  "team_score": 65
+ },
+ {
+  "date": "2026-12-28",
+  "list": "catalysts",
+  "symbol": "RBRK",
+  "entry": 143.73,
+  "score": 41,
+  "team": {
+   "chart": 1,
+   "scout": 2,
+   "insider": -1
+  },
+  "team_score": 62
  }
 ]
