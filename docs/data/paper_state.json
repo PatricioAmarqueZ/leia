@@ -15,7 +15,7 @@
      "target": 23.9104,
      "score": 62,
      "sector": "Technology",
-     "last_price": 22.565
+     "last_price": 22.76
     },
     {
      "symbol": "CMRC",
@@ -29,7 +29,7 @@
      "target": 4.542,
      "score": 59,
      "sector": "Technology",
-     "last_price": 4.115
+     "last_price": 4.12
     },
     {
      "symbol": "XIFR",
@@ -43,7 +43,7 @@
      "target": 11.9139,
      "score": 55,
      "sector": "Utilities",
-     "last_price": 10.77
+     "last_price": 10.76
     },
     {
      "symbol": "CRML",
@@ -57,7 +57,7 @@
      "target": 4.5035,
      "score": 59,
      "sector": "Basic Materials",
-     "last_price": 4.09
+     "last_price": 4.18
     },
     {
      "symbol": "QMCO",
@@ -71,7 +71,7 @@
      "target": 24.2132,
      "score": 50,
      "sector": "Technology",
-     "last_price": 21.99
+     "last_price": 22.1
     }
    ],
    "closed": [
@@ -364,7 +364,7 @@
      "stop": 383.7834,
      "target": 511.7112,
      "score": 73,
-     "last_price": 451.21
+     "last_price": 452.14
     },
     {
      "symbol": "SN",
@@ -377,7 +377,7 @@
      "stop": 216.5944,
      "target": 288.7925,
      "score": 69,
-     "last_price": 247.5
+     "last_price": 247.06
     },
     {
      "symbol": "CHYM",
@@ -390,7 +390,7 @@
      "stop": 30.9279,
      "target": 41.2372,
      "score": 67,
-     "last_price": 32.615
+     "last_price": 32.25
     },
     {
      "symbol": "LTH",
@@ -403,7 +403,7 @@
      "stop": 42.2432,
      "target": 56.3243,
      "score": 67,
-     "last_price": 43.64
+     "last_price": 43.93
     },
     {
      "symbol": "U",
@@ -417,7 +417,7 @@
      "target": 57.4174,
      "score": 75,
      "sector": "Technology",
-     "last_price": 53.43
+     "last_price": 53.56
     }
    ],
    "closed": [
@@ -451,7 +451,7 @@
      "target": 85.0124,
      "score": 100,
      "sector": "Communication Services",
-     "last_price": 73.78
+     "last_price": 74.25
     },
     {
      "symbol": "DIS",
@@ -465,7 +465,7 @@
      "target": 156.66,
      "score": 96,
      "sector": "Communication Services",
-     "last_price": 135.1
+     "last_price": 135.5
     },
     {
      "symbol": "ARGX",
@@ -479,7 +479,7 @@
      "target": 1332.4158,
      "score": 92,
      "sector": "Healthcare",
-     "last_price": 1152.06
+     "last_price": 1154.35
     },
     {
      "symbol": "CPAY",
@@ -493,7 +493,7 @@
      "target": 542.4507,
      "score": 86,
      "sector": "Technology",
-     "last_price": 467.83
+     "last_price": 468.93
     },
     {
      "symbol": "ANET",
@@ -507,7 +507,7 @@
      "target": 270.1284,
      "score": 84,
      "sector": "Technology",
-     "last_price": 233.535
+     "last_price": 232.72
     }
    ],
    "closed": [
@@ -541,7 +541,7 @@
      "target": null,
      "score": 60,
      "sector": "Basic Materials",
-     "last_price": 42.49
+     "last_price": 42.77
     },
     {
      "symbol": "OOMA",
@@ -555,7 +555,7 @@
      "target": null,
      "score": 52,
      "sector": "Technology",
-     "last_price": 25.58
+     "last_price": 25.77
     },
     {
      "symbol": "GTN",
@@ -569,7 +569,7 @@
      "target": null,
      "score": 50,
      "sector": "Communication Services",
-     "last_price": 8.15
+     "last_price": 8.43
     },
     {
      "symbol": "USAR",
@@ -583,7 +583,7 @@
      "target": null,
      "score": 59,
      "sector": "Basic Materials",
-     "last_price": 7.015
+     "last_price": 7.24
     },
     {
      "symbol": "CRML",
@@ -597,7 +597,7 @@
      "target": null,
      "score": 59,
      "sector": "Basic Materials",
-     "last_price": 4.09
+     "last_price": 4.18
     }
    ],
    "closed": [
@@ -651,7 +651,7 @@
      "target": 74.9948,
      "score": null,
      "sector": null,
-     "last_price": 68.109
+     "last_price": 67.82
     },
     {
      "symbol": "CDP",
@@ -665,7 +665,7 @@
      "target": 34.9269,
      "score": null,
      "sector": null,
-     "last_price": 31.72
+     "last_price": 31.8
     },
     {
      "symbol": "MZTI",
@@ -679,7 +679,7 @@
      "target": 127.8157,
      "score": null,
      "sector": null,
-     "last_price": 116.08
+     "last_price": 116.23
     },
     {
      "symbol": "MYGN",
@@ -693,7 +693,7 @@
      "target": 6.2928,
      "score": null,
      "sector": null,
-     "last_price": 5.715
+     "last_price": 5.69
     },
     {
      "symbol": "TH",
@@ -707,7 +707,7 @@
      "target": 14.9199,
      "score": null,
      "sector": null,
-     "last_price": 13.55
+     "last_price": 13.56
     }
    ],
    "closed": [
@@ -926,15 +926,15 @@
   },
   {
    "date": "2026-12-29",
-   "fast": 974.98,
-   "steady": 993.88,
-   "team": 1019.73,
-   "patient": 948.12,
-   "random": 1002.42,
-   "spy": 1003.34
+   "fast": 982.1,
+   "steady": 993.55,
+   "team": 1021.81,
+   "patient": 966.99,
+   "random": 1001.61,
+   "spy": 1007.72
   }
  ],
  "start_date": "2026-12-01",
  "spy_start": 732.9199829101562,
- "spy_now": 735.3699951171875
+ "spy_now": 738.5800170898438
 }
