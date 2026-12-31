@@ -15,7 +15,7 @@
      "target": 4.542,
      "score": 59,
      "sector": "Technology",
-     "last_price": 4.11
+     "last_price": 4.12
     },
     {
      "symbol": "XIFR",
@@ -43,7 +43,7 @@
      "target": 24.2132,
      "score": 50,
      "sector": "Technology",
-     "last_price": 22.96
+     "last_price": 22.5219
     },
     {
      "symbol": "AVPT",
@@ -57,7 +57,7 @@
      "target": 24.8849,
      "score": 69,
      "sector": "Technology",
-     "last_price": 22.04
+     "last_price": 21.665
     },
     {
      "symbol": "BB",
@@ -71,7 +71,7 @@
      "target": 16.0155,
      "score": 67,
      "sector": "Technology",
-     "last_price": 14.46
+     "last_price": 14.255
     }
    ],
    "closed": [
@@ -366,7 +366,7 @@
      "pnl_pct": -7.09
     }
    ],
-   "last_buy_session": "2026-12-30",
+   "last_buy_session": "2026-12-31",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -385,7 +385,7 @@
      "target": 57.4174,
      "score": 75,
      "sector": "Technology",
-     "last_price": 53.2
+     "last_price": 52.21
     },
     {
      "symbol": "ARGX",
@@ -399,7 +399,7 @@
      "target": 1387.2719,
      "score": 73,
      "sector": "Healthcare",
-     "last_price": 1154.76
+     "last_price": 1147.835
     },
     {
      "symbol": "NUE",
@@ -413,7 +413,7 @@
      "target": 335.8135,
      "score": 73,
      "sector": "Basic Materials",
-     "last_price": 278.15
+     "last_price": 273.285
     },
     {
      "symbol": "SN",
@@ -427,7 +427,7 @@
      "target": 292.5523,
      "score": 72,
      "sector": "Consumer Cyclical",
-     "last_price": 244.33
+     "last_price": 238.84
     },
     {
      "symbol": "FOXA",
@@ -441,7 +441,7 @@
      "target": 89.093,
      "score": 71,
      "sector": "Communication Services",
-     "last_price": 74.18
+     "last_price": 73.55
     }
    ],
    "closed": [
@@ -496,7 +496,7 @@
      "pnl_pct": -7.44
     }
    ],
-   "last_buy_session": "2026-12-30",
+   "last_buy_session": "2026-12-31",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -515,7 +515,7 @@
      "target": 85.0124,
      "score": 100,
      "sector": "Communication Services",
-     "last_price": 74.18
+     "last_price": 73.55
     },
     {
      "symbol": "DIS",
@@ -529,7 +529,7 @@
      "target": 156.66,
      "score": 96,
      "sector": "Communication Services",
-     "last_price": 134.86
+     "last_price": 132.37
     },
     {
      "symbol": "ARGX",
@@ -543,7 +543,7 @@
      "target": 1332.4158,
      "score": 92,
      "sector": "Healthcare",
-     "last_price": 1154.76
+     "last_price": 1147.835
     },
     {
      "symbol": "CPAY",
@@ -557,7 +557,7 @@
      "target": 542.4507,
      "score": 86,
      "sector": "Technology",
-     "last_price": 465.71
+     "last_price": 460.7375
     },
     {
      "symbol": "ANET",
@@ -571,7 +571,7 @@
      "target": 270.1284,
      "score": 84,
      "sector": "Technology",
-     "last_price": 233.24
+     "last_price": 227.69
     }
    ],
    "closed": [
@@ -586,7 +586,7 @@
      "pnl_pct": 2.59
     }
    ],
-   "last_buy_session": "2026-12-30",
+   "last_buy_session": "2026-12-31",
    "start_date": "2026-12-10",
    "spy_start": 703.5
   },
@@ -605,7 +605,7 @@
      "target": null,
      "score": 60,
      "sector": "Basic Materials",
-     "last_price": 42.05
+     "last_price": 42.17763
     },
     {
      "symbol": "OOMA",
@@ -619,7 +619,7 @@
      "target": null,
      "score": 52,
      "sector": "Technology",
-     "last_price": 25.68
+     "last_price": 25.12
     },
     {
      "symbol": "GTN",
@@ -633,21 +633,7 @@
      "target": null,
      "score": 50,
      "sector": "Communication Services",
-     "last_price": 8.2
-    },
-    {
-     "symbol": "USAR",
-     "name": "USA Rare Earth, Inc.",
-     "qty": 22.644948,
-     "entry": 6.9019,
-     "cost": 156.29,
-     "entry_date": "2026-12-28",
-     "bought_at": "2026-12-28",
-     "stop": 6.2117,
-     "target": null,
-     "score": 59,
-     "sector": "Basic Materials",
-     "last_price": 6.63
+     "last_price": 8.215
     },
     {
      "symbol": "AVPT",
@@ -661,7 +647,21 @@
      "target": null,
      "score": 69,
      "sector": "Technology",
-     "last_price": 22.04
+     "last_price": 21.665
+    },
+    {
+     "symbol": "TGB",
+     "name": "Trekor Metals Limited",
+     "qty": 19.620206,
+     "entry": 7.1622,
+     "cost": 140.52,
+     "entry_date": "2026-12-31",
+     "bought_at": "2026-12-31",
+     "stop": 6.4459,
+     "target": null,
+     "score": 52,
+     "sector": "Basic Materials",
+     "last_price": 7.155
     }
    ],
    "closed": [
@@ -704,9 +704,19 @@
      "reason": "stop-loss",
      "pnl": -18.14,
      "pnl_pct": -10.09
+    },
+    {
+     "symbol": "USAR",
+     "entry": 6.9019,
+     "exit": 6.2055,
+     "entry_date": "2026-12-28",
+     "exit_date": "2026-12-31",
+     "reason": "stop-loss",
+     "pnl": -15.77,
+     "pnl_pct": -10.09
     }
    ],
-   "last_buy_session": "2026-12-30",
+   "last_buy_session": "2026-12-31",
    "start_date": "2026-12-21",
    "spy_start": 731.47998046875
   },
@@ -725,7 +735,7 @@
      "target": 74.9948,
      "score": null,
      "sector": null,
-     "last_price": 65.69
+     "last_price": 66.72
     },
     {
      "symbol": "CDP",
@@ -739,7 +749,7 @@
      "target": 34.9269,
      "score": null,
      "sector": null,
-     "last_price": 31.21
+     "last_price": 30.79
     },
     {
      "symbol": "MZTI",
@@ -753,7 +763,7 @@
      "target": 127.8157,
      "score": null,
      "sector": null,
-     "last_price": 115.1
+     "last_price": 113.49
     },
     {
      "symbol": "MYGN",
@@ -767,7 +777,7 @@
      "target": 6.2928,
      "score": null,
      "sector": null,
-     "last_price": 5.71
+     "last_price": 5.565
     },
     {
      "symbol": "TH",
@@ -781,7 +791,7 @@
      "target": 14.9199,
      "score": null,
      "sector": null,
-     "last_price": 13.31
+     "last_price": 13.22
     }
    ],
    "closed": [
@@ -836,7 +846,7 @@
      "pnl_pct": 1.59
     }
    ],
-   "last_buy_session": "2026-12-30",
+   "last_buy_session": "2026-12-31",
    "start_date": "2026-12-21",
    "spy_start": 731.47998046875
   }
@@ -1015,9 +1025,18 @@
    "patient": 917.14,
    "random": 986.66,
    "spy": 1004.57
+  },
+  {
+   "date": "2026-12-31",
+   "fast": 965.1,
+   "steady": 975.89,
+   "team": 1006.04,
+   "patient": 901.36,
+   "random": 977.84,
+   "spy": 983.04
   }
  ],
  "start_date": "2026-12-01",
  "spy_start": 732.9199829101562,
- "spy_now": 736.27001953125
+ "spy_now": 720.489990234375
 }
