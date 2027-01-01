@@ -366,7 +366,7 @@
      "pnl_pct": -7.09
     }
    ],
-   "last_buy_session": "2026-12-31",
+   "last_buy_session": "2027-01-01",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -496,7 +496,7 @@
      "pnl_pct": -7.44
     }
    ],
-   "last_buy_session": "2026-12-31",
+   "last_buy_session": "2027-01-01",
    "start_date": "2026-12-01",
    "spy_start": 732.9199829101562
   },
@@ -586,7 +586,7 @@
      "pnl_pct": 2.59
     }
    ],
-   "last_buy_session": "2026-12-31",
+   "last_buy_session": "2027-01-01",
    "start_date": "2026-12-10",
    "spy_start": 703.5
   },
@@ -716,7 +716,7 @@
      "pnl_pct": -10.09
     }
    ],
-   "last_buy_session": "2026-12-31",
+   "last_buy_session": "2027-01-01",
    "start_date": "2026-12-21",
    "spy_start": 731.47998046875
   },
@@ -846,7 +846,7 @@
      "pnl_pct": 1.59
     }
    ],
-   "last_buy_session": "2026-12-31",
+   "last_buy_session": "2027-01-01",
    "start_date": "2026-12-21",
    "spy_start": 731.47998046875
   }
@@ -1034,9 +1034,18 @@
    "patient": 904.71,
    "random": 980.49,
    "spy": 995.48
+  },
+  {
+   "date": "2027-01-01",
+   "fast": 973.15,
+   "steady": 979.39,
+   "team": 1008.23,
+   "patient": 904.71,
+   "random": 980.49,
+   "spy": 987.02
   }
  ],
  "start_date": "2026-12-01",
  "spy_start": 732.9199829101562,
- "spy_now": 729.6099853515625
+ "spy_now": 723.4099731445312
 }

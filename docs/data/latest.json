@@ -1,19 +1,19 @@
 {
  "assistant": "Leia",
- "generated_at": "2026-12-31T20:38:01.578487-05:00",
- "date": "2026-12-31",
- "market_state": "POSTPOST",
- "universe_size": 2767,
- "greeting": "Good evening. Leia here. Markets are closed, so this is your look ahead.",
- "summary": "I've been through 2,767 stocks. 20 short-term setups made the cut, led by FNKO with a score of 50. For steadier holds, SN tops the list.",
+ "generated_at": "2027-01-01T13:54:47.396062-05:00",
+ "date": "2027-01-01",
+ "market_state": "CLOSED",
+ "universe_size": 2777,
+ "greeting": "Good afternoon. Leia here. Markets are closed, so this is your look ahead.",
+ "summary": "I've been through 2,777 stocks. 20 short-term setups made the cut, led by TGB with a score of 50. For steadier holds, SN tops the list.",
  "market": {
   "S&P 500": {
-   "price": 729.61,
-   "change_pct": -0.9
+   "price": 723.41,
+   "change_pct": -0.85
   },
   "Nasdaq 100": {
-   "price": 669.63,
-   "change_pct": -0.75
+   "price": 662.52,
+   "change_pct": -1.06
   },
   "VIX": {
    "price": 17.69,
@@ -22,6 +22,231 @@
  },
  "catalysts": [
   {
+   "symbol": "TGB",
+   "name": "Trekor Metals Limited",
+   "sector": "Basic Materials",
+   "industry": "Copper",
+   "price": 7.19,
+   "move_pct": 24.18,
+   "move_label": "today",
+   "rel_volume": 5.48,
+   "market_cap": 2637117184.0,
+   "score": 50,
+   "confidence": "Medium",
+   "risk": "Very high",
+   "reasons": [
+    "Up 24.2% today",
+    "Trading 5.5x its normal volume, so real money is behind the move",
+    "Momentum: up 11% over the past month"
+   ],
+   "risks": [
+    "Still below its 200-day average, so the longer trend is down",
+    "Little or no analyst coverage, so there is no consensus to lean on",
+    "Typically swings about 6.1% a day"
+   ],
+   "projection": null,
+   "daily_swing": 6.12,
+   "ret_5d": 16.9106,
+   "ret_20d": 11.3003,
+   "ret_60d": -18.3882,
+   "earnings": null,
+   "spark": [
+    5.56,
+    5.61,
+    5.34,
+    5.74,
+    5.44,
+    5.66,
+    6.04,
+    6.22,
+    6.41,
+    6.46,
+    6.46,
+    6.29,
+    6.26,
+    6.17,
+    6.33,
+    5.89,
+    5.97,
+    5.84,
+    5.66,
+    5.73,
+    6.07,
+    6.0,
+    6.07,
+    6.02,
+    6.15,
+    6.1,
+    6.04,
+    5.94,
+    5.79,
+    7.19
+   ],
+   "news": [
+    {
+     "title": "Trekor Metals (TSX:TKO) Stock May Be Above Fair Value Following Copper Tariff News",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/trekor-metals-tsx-tko-stock-231323021.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Trekor Metals Soars 14%, Freeport Up 9% as Trump\u2019s 15% Copper Tariff Lifts Miners",
+     "url": "https://www.tikr.com/blog/trekor-metals-soars-14-freeport-up-9-as-trumps-15-copper-tariff-lifts-miners?ref=yahoofinance&tlnk=yf-261231-j8g2jwvm",
+     "publisher": "TIKR"
+    }
+   ],
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=TGB",
+   "team": {
+    "chart": {
+     "view": "bearish",
+     "score": -1,
+     "notes": [
+      "Stretched 18% above its 20-day average"
+     ],
+     "rsi": 65.3,
+     "support": 5.66,
+     "resistance": 8.85,
+     "room_to_resistance_pct": 23.1
+    },
+    "scout": {
+     "score": 0,
+     "catalysts": [],
+     "headlines": 27,
+     "filings": 0
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 0,
+     "sell_value": 0,
+     "score": 0,
+     "note": null,
+     "source": "SEC"
+    }
+   },
+   "team_score": 41,
+   "team_verdict": "Weak"
+  },
+  {
+   "symbol": "RBRK",
+   "name": "Rubrik, Inc.",
+   "sector": "Technology",
+   "industry": "Software - Infrastructure",
+   "price": 167.97,
+   "move_pct": 2.03,
+   "move_label": "today",
+   "rel_volume": 2.03,
+   "market_cap": 35134918656.0,
+   "score": 49,
+   "confidence": "Speculative",
+   "risk": "Very high",
+   "reasons": [
+    "Up 2.0% today",
+    "Trading 2.0x its normal volume, so real money is behind the move",
+    "At or breaking through its 52-week high",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "Momentum: up 65% over the past month"
+   ],
+   "risks": [
+    "Already 25% above the average analyst target",
+    "Typically swings about 6.5% a day"
+   ],
+   "projection": {
+    "target_low": 110.0,
+    "target_mean": 125.2759,
+    "target_high": 150.0,
+    "bear": -34.5,
+    "base": -25.4,
+    "bull": -10.7,
+    "analysts": 29,
+    "rating": "strong buy",
+    "rating_mean": 1.2
+   },
+   "daily_swing": 6.45,
+   "ret_5d": 18.9168,
+   "ret_20d": 64.6603,
+   "ret_60d": 33.5215,
+   "earnings": null,
+   "spark": [
+    110.0,
+    114.56,
+    106.73,
+    113.67,
+    110.63,
+    107.97,
+    112.89,
+    116.73,
+    100.85,
+    102.01,
+    118.74,
+    122.65,
+    110.47,
+    119.79,
+    109.57,
+    105.17,
+    104.25,
+    99.55,
+    106.78,
+    113.48,
+    119.68,
+    131.25,
+    139.4,
+    140.37,
+    141.25,
+    142.82,
+    143.73,
+    149.42,
+    164.62,
+    167.97
+   ],
+   "news": [
+    {
+     "title": "Why Is Salesforce (CRM) Down 16.6% Since Last Earnings Report?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-salesforce-crm-down-16-153003892.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Rubrik Stock Nearly Quadrupled From Its Low. Time to Take Profits?",
+     "url": "https://247wallst.com/investing/2027/01/01/rubrik-stock-nearly-quadrupled-from-its-low-time-to-take-profits/",
+     "publisher": "24/7 Wall St."
+    }
+   ],
+   "streak": 6,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=RBRK",
+   "team": {
+    "chart": {
+     "view": "neutral",
+     "score": 0,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages",
+      "Breaking out above its 3-month high of $164.62",
+      "Overbought (RSI 76): up a lot, fast; pullbacks are common from here"
+     ],
+     "rsi": 75.8,
+     "support": 99.55,
+     "resistance": null,
+     "room_to_resistance_pct": null
+    },
+    "scout": {
+     "score": 0,
+     "catalysts": [],
+     "headlines": 27,
+     "filings": 0
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 33,
+     "sell_value": 5173041,
+     "score": -1,
+     "note": "Insiders sold $5,173,041 in the last 60 days (often routine, but worth knowing)",
+     "source": "SEC"
+    }
+   },
+   "team_score": 46,
+   "team_verdict": "Weak"
+  },
+  {
    "symbol": "FNKO",
    "name": "Funko, Inc.",
    "sector": "Consumer Cyclical",
@@ -29,16 +254,16 @@
    "price": 7.16,
    "move_pct": 0.0,
    "move_label": "today",
-   "rel_volume": 2.63,
+   "rel_volume": 2.59,
    "market_cap": 403469760.0,
-   "score": 50,
-   "confidence": "Medium",
+   "score": 49,
+   "confidence": "Speculative",
    "risk": "Very high",
    "reasons": [
     "Trading 2.6x its normal volume, so real money is behind the move",
     "Within 4.2% of its 52-week high",
     "Uptrend intact: above both its 50-day and 200-day averages",
-    "Momentum: up 21% over the past month",
+    "Momentum: up 19% over the past month",
     "3 analysts see 27% upside on average (target $9.08)"
    ],
    "risks": [
@@ -57,12 +282,11 @@
     "rating_mean": 1.6667
    },
    "daily_swing": 3.42,
-   "ret_5d": 2.8736,
-   "ret_20d": 20.742,
-   "ret_60d": 17.9572,
+   "ret_5d": 1.9943,
+   "ret_20d": 18.7396,
+   "ret_60d": 17.1849,
    "earnings": null,
    "spark": [
-    6.61,
     6.86,
     6.73,
     5.87,
@@ -91,6 +315,7 @@
     7.2,
     7.07,
     7.1,
+    7.16,
     7.16
    ],
    "news": [
@@ -105,7 +330,7 @@
      "publisher": "Motley Fool"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=FNKO",
    "team": {
     "chart": {
@@ -168,345 +393,8 @@
      "source": "SEC"
     }
    },
-   "team_score": 44,
+   "team_score": 43,
    "team_verdict": "Skip"
-  },
-  {
-   "symbol": "RBRK",
-   "name": "Rubrik, Inc.",
-   "sector": "Technology",
-   "industry": "Software - Infrastructure",
-   "price": 167.97,
-   "move_pct": 2.03,
-   "move_label": "today",
-   "rel_volume": 2.08,
-   "market_cap": 35134918656.0,
-   "score": 49,
-   "confidence": "Speculative",
-   "risk": "Very high",
-   "reasons": [
-    "Up 2.0% today",
-    "Trading 2.1x its normal volume, so real money is behind the move",
-    "At or breaking through its 52-week high",
-    "Uptrend intact: above both its 50-day and 200-day averages",
-    "Momentum: up 63% over the past month"
-   ],
-   "risks": [
-    "Already 25% above the average analyst target",
-    "Typically swings about 6.5% a day"
-   ],
-   "projection": {
-    "target_low": 110.0,
-    "target_mean": 125.2759,
-    "target_high": 150.0,
-    "bear": -34.5,
-    "base": -25.4,
-    "bull": -10.7,
-    "analysts": 29,
-    "rating": "strong buy",
-    "rating_mean": 1.2
-   },
-   "daily_swing": 6.46,
-   "ret_5d": 17.2758,
-   "ret_20d": 63.2325,
-   "ret_60d": 34.1865,
-   "earnings": null,
-   "spark": [
-    100.68,
-    110.0,
-    114.56,
-    106.73,
-    113.67,
-    110.63,
-    107.97,
-    112.89,
-    116.73,
-    100.85,
-    102.01,
-    118.74,
-    122.65,
-    110.47,
-    119.79,
-    109.57,
-    105.17,
-    104.25,
-    99.55,
-    106.78,
-    113.48,
-    119.68,
-    131.25,
-    139.4,
-    140.37,
-    141.25,
-    142.82,
-    143.73,
-    149.42,
-    164.62
-   ],
-   "news": [
-    {
-     "title": "The 'cyber Hunger Games' have begun: Rubrik CEO explains what's needed to survive cyber threats",
-     "url": "https://finance.yahoo.com/video/the-cyber-hunger-games-have-begun-rubrik-ceo-explains-whats-needed-to-survive-cyber-threats-213043427.html",
-     "publisher": "Yahoo Finance Video"
-    },
-    {
-     "title": "Rubrik Stock Is Cheaper Than Palo Alto On Sales",
-     "url": "https://www.trefis.com/stock/rbrk/articles/640822/rubrik-stock-is-cheaper-than-palo-alto-on-sales/2026-12-31",
-     "publisher": "Trefis"
-    }
-   ],
-   "streak": 5,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=RBRK",
-   "team": {
-    "chart": {
-     "view": "bullish",
-     "score": 1,
-     "notes": [
-      "Uptrend: price is above its 20-day and 50-day averages",
-      "Breaking out above its 3-month high of $149.42",
-      "Stretched 32% above its 20-day average"
-     ],
-     "rsi": 74.7,
-     "support": 99.55,
-     "resistance": null,
-     "room_to_resistance_pct": null
-    },
-    "scout": {
-     "score": 0,
-     "catalysts": [],
-     "headlines": 27,
-     "filings": 0
-    },
-    "insider": {
-     "buys": 0,
-     "buy_value": 0,
-     "sells": 33,
-     "sell_value": 5173041,
-     "score": -1,
-     "note": "Insiders sold $5,173,041 in the last 60 days (often routine, but worth knowing)",
-     "source": "SEC"
-    }
-   },
-   "team_score": 55,
-   "team_verdict": "Worth a look"
-  },
-  {
-   "symbol": "HBM",
-   "name": "Hudbay Minerals Inc.",
-   "sector": "Basic Materials",
-   "industry": "Copper",
-   "price": 20.44,
-   "move_pct": 13.71,
-   "move_label": "day + after-hours",
-   "rel_volume": 2.29,
-   "market_cap": 9078443008.0,
-   "score": 48,
-   "confidence": "Speculative",
-   "risk": "Moderate",
-   "reasons": [
-    "Up 13.7% day + after-hours",
-    "Trading 2.3x its normal volume, so real money is behind the move",
-    "6 analysts see 58% upside on average (target $32.25)"
-   ],
-   "risks": [
-    "Still below its 200-day average, so the longer trend is down"
-   ],
-   "projection": {
-    "target_low": 21.0,
-    "target_mean": 32.25,
-    "target_high": 43.0,
-    "bear": 2.7,
-    "base": 57.8,
-    "bull": 110.4,
-    "analysts": 6,
-    "rating": "strong buy",
-    "rating_mean": 1.4583
-   },
-   "daily_swing": 2.63,
-   "ret_5d": -2.6911,
-   "ret_20d": -6.9001,
-   "ret_60d": -33.6512,
-   "earnings": null,
-   "spark": [
-    19.73,
-    18.04,
-    17.27,
-    16.18,
-    17.87,
-    16.81,
-    17.23,
-    18.6,
-    18.91,
-    19.42,
-    19.55,
-    19.87,
-    19.64,
-    19.36,
-    19.36,
-    19.72,
-    18.4,
-    18.69,
-    17.76,
-    17.52,
-    17.68,
-    18.83,
-    18.83,
-    18.69,
-    18.58,
-    18.76,
-    18.64,
-    18.6,
-    18.31,
-    18.08
-   ],
-   "news": [
-    {
-     "title": "Hudbay Minerals (TSX:HBM) Stock Still Looks Like A Bargain As Its 318% Run Continues",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/hudbay-minerals-tsx-hbm-stock-001111668.html",
-     "publisher": "Simply Wall St."
-    },
-    {
-     "title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/",
-     "publisher": "Motley Fool"
-    }
-   ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=HBM",
-   "team": {
-    "chart": {
-     "view": "bearish",
-     "score": -1,
-     "notes": [
-      "Downtrend: price is below its 20-day and 50-day averages"
-     ],
-     "rsi": 41.5,
-     "support": 17.52,
-     "resistance": 27.25,
-     "room_to_resistance_pct": 50.7
-    },
-    "scout": {
-     "score": 0,
-     "catalysts": [],
-     "headlines": 27,
-     "filings": 0
-    },
-    "insider": {
-     "buys": 0,
-     "buy_value": 0,
-     "sells": 0,
-     "sell_value": 0,
-     "score": 0,
-     "note": null,
-     "source": "SEC"
-    }
-   },
-   "team_score": 39,
-   "team_verdict": "Weak"
-  },
-  {
-   "symbol": "TGB",
-   "name": "Trekor Metals Limited",
-   "sector": "Basic Materials",
-   "industry": "Copper",
-   "price": 7.19,
-   "move_pct": 24.18,
-   "move_label": "today",
-   "rel_volume": 5.83,
-   "market_cap": 2637117184.0,
-   "score": 47,
-   "confidence": "Speculative",
-   "risk": "High",
-   "reasons": [
-    "Up 24.2% today",
-    "Trading 5.8x its normal volume, so real money is behind the move"
-   ],
-   "risks": [
-    "Still below its 200-day average, so the longer trend is down",
-    "Little or no analyst coverage, so there is no consensus to lean on"
-   ],
-   "projection": null,
-   "daily_swing": 2.64,
-   "ret_5d": -3.8206,
-   "ret_20d": -9.6724,
-   "ret_60d": -35.0168,
-   "earnings": null,
-   "spark": [
-    6.21,
-    5.56,
-    5.61,
-    5.34,
-    5.74,
-    5.44,
-    5.66,
-    6.04,
-    6.22,
-    6.41,
-    6.46,
-    6.46,
-    6.29,
-    6.26,
-    6.17,
-    6.33,
-    5.89,
-    5.97,
-    5.84,
-    5.66,
-    5.73,
-    6.07,
-    6.0,
-    6.07,
-    6.02,
-    6.15,
-    6.1,
-    6.04,
-    5.94,
-    5.79
-   ],
-   "news": [
-    {
-     "title": "Trekor Metals (TSX:TKO) Stock May Be Above Fair Value Following Copper Tariff News",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/trekor-metals-tsx-tko-stock-231323021.html",
-     "publisher": "Simply Wall St."
-    },
-    {
-     "title": "Trekor Metals Soars 14%, Freeport Up 9% as Trump\u2019s 15% Copper Tariff Lifts Miners",
-     "url": "https://www.tikr.com/blog/trekor-metals-soars-14-freeport-up-9-as-trumps-15-copper-tariff-lifts-miners?ref=yahoofinance&tlnk=yf-261231-j8g2jwvm",
-     "publisher": "TIKR"
-    }
-   ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=TGB",
-   "team": {
-    "chart": {
-     "view": "bearish",
-     "score": -1,
-     "notes": [
-      "Downtrend: price is below its 20-day and 50-day averages"
-     ],
-     "rsi": 40.4,
-     "support": 5.66,
-     "resistance": 8.91,
-     "room_to_resistance_pct": 53.9
-    },
-    "scout": {
-     "score": 0,
-     "catalysts": [],
-     "headlines": 27,
-     "filings": 0
-    },
-    "insider": {
-     "buys": 0,
-     "buy_value": 0,
-     "sells": 0,
-     "sell_value": 0,
-     "score": 0,
-     "note": null,
-     "source": "SEC"
-    }
-   },
-   "team_score": 38,
-   "team_verdict": "Weak"
   },
   {
    "symbol": "JLHL",
@@ -516,16 +404,16 @@
    "price": 19.79,
    "move_pct": 7.29,
    "move_label": "day + after-hours",
-   "rel_volume": 4.71,
+   "rel_volume": 4.46,
    "market_cap": 483838464.0,
    "score": 47,
    "confidence": "Speculative",
    "risk": "Very high",
    "reasons": [
     "Up 7.3% day + after-hours",
-    "Trading 4.7x its normal volume, so real money is behind the move",
+    "Trading 4.5x its normal volume, so real money is behind the move",
     "Uptrend intact: above both its 50-day and 200-day averages",
-    "Momentum: up 258% over the past month"
+    "Momentum: up 259% over the past month"
    ],
    "risks": [
     "Little or no analyst coverage, so there is no consensus to lean on",
@@ -534,12 +422,11 @@
    ],
    "projection": null,
    "daily_swing": 33.5,
-   "ret_5d": 48.6781,
-   "ret_20d": 258.0524,
-   "ret_60d": 385.2792,
+   "ret_5d": 63.8245,
+   "ret_20d": 258.5145,
+   "ret_60d": 371.1905,
    "earnings": null,
    "spark": [
-    4.79,
     4.48,
     4.45,
     4.32,
@@ -568,7 +455,8 @@
     12.3,
     10.62,
     10.8,
-    19.12
+    19.12,
+    19.79
    ],
    "news": [
     {
@@ -582,7 +470,7 @@
      "publisher": "24/7 Wall St."
     }
    ],
-   "streak": 1,
+   "streak": 2,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=JLHL",
    "team": {
     "chart": {
@@ -590,10 +478,10 @@
      "score": 0,
      "notes": [
       "Uptrend: price is above its 20-day and 50-day averages",
-      "Breaking out above its 3-month high of $14.37",
-      "Overbought (RSI 77): up a lot, fast; pullbacks are common from here"
+      "Breaking out above its 3-month high of $19.12",
+      "Overbought (RSI 78): up a lot, fast; pullbacks are common from here"
      ],
-     "rsi": 76.8,
+     "rsi": 77.7,
      "support": 4.23,
      "resistance": null,
      "room_to_resistance_pct": null
@@ -610,7 +498,7 @@
        "date": "2026-12-23"
       }
      ],
-     "headlines": 17,
+     "headlines": 22,
      "filings": 0
     },
     "insider": {
@@ -627,243 +515,117 @@
    "team_verdict": "Worth a look"
   },
   {
-   "symbol": "IE",
-   "name": "Ivanhoe Electric Inc.",
+   "symbol": "HBM",
+   "name": "Hudbay Minerals Inc.",
    "sector": "Basic Materials",
    "industry": "Copper",
-   "price": 6.16,
-   "move_pct": 16.67,
-   "move_label": "today",
-   "rel_volume": 3.15,
-   "market_cap": 983300288.0,
-   "score": 44,
+   "price": 20.44,
+   "move_pct": 13.71,
+   "move_label": "day + after-hours",
+   "rel_volume": 2.23,
+   "market_cap": 9078443008.0,
+   "score": 45,
    "confidence": "Speculative",
-   "risk": "Very high",
+   "risk": "High",
    "reasons": [
-    "Up 16.7% today",
-    "Trading 3.1x its normal volume, so real money is behind the move",
-    "6 analysts see 204% upside on average (target $18.75)"
+    "Up 13.7% day + after-hours",
+    "Trading 2.2x its normal volume, so real money is behind the move",
+    "6 analysts see 58% upside on average (target $32.25)"
    ],
    "risks": [
-    "Still below its 200-day average, so the longer trend is down",
-    "Small cap ($983M): moves fast both ways and can be thinly traded"
+    "Still below its 200-day average, so the longer trend is down"
    ],
    "projection": {
-    "target_low": 10.0,
-    "target_mean": 18.75,
-    "target_high": 28.5,
-    "bear": 62.3,
-    "base": 204.4,
-    "bull": 362.7,
+    "target_low": 21.0,
+    "target_mean": 32.25,
+    "target_high": 43.0,
+    "bear": 2.7,
+    "base": 57.8,
+    "bull": 110.4,
     "analysts": 6,
     "rating": "none",
     "rating_mean": null
    },
-   "daily_swing": 3.78,
-   "ret_5d": -4.1742,
-   "ret_20d": -14.7011,
-   "ret_60d": -48.8867,
+   "daily_swing": 3.98,
+   "ret_5d": 8.9552,
+   "ret_20d": 4.5524,
+   "ret_60d": -24.1278,
    "earnings": null,
    "spark": [
-    6.3,
-    5.98,
-    5.76,
-    5.4,
-    5.68,
-    5.5,
-    5.76,
-    5.92,
-    5.97,
-    6.19,
-    6.24,
-    6.3,
-    5.92,
-    5.79,
-    5.67,
-    5.71,
-    5.4,
-    5.46,
-    5.55,
-    5.55,
-    5.18,
-    5.66,
-    5.66,
-    5.4,
-    5.51,
-    5.65,
-    5.71,
-    5.58,
-    5.6,
-    5.28
+    18.04,
+    17.27,
+    16.18,
+    17.87,
+    16.81,
+    17.23,
+    18.6,
+    18.91,
+    19.42,
+    19.55,
+    19.87,
+    19.64,
+    19.36,
+    19.36,
+    19.72,
+    18.4,
+    18.69,
+    17.76,
+    17.52,
+    17.68,
+    18.83,
+    18.83,
+    18.69,
+    18.58,
+    18.76,
+    18.64,
+    18.6,
+    18.31,
+    18.08,
+    20.44
    ],
    "news": [
     {
-     "title": "Top Midday Gainers",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-gainers-184818760.html",
-     "publisher": "MT Newswires"
+     "title": "Is Hudbay Minerals Stock Now A Different Bet?",
+     "url": "https://www.trefis.com/stock/hbm/articles/640638/is-hudbay-minerals-stock-now-a-different-bet/2026-12-31",
+     "publisher": "Trefis"
     },
     {
-     "title": "The CEO Job Is Being Rewritten",
-     "url": "https://finance.yahoo.com/video/ceo-job-being-rewritten-183349785.html",
-     "publisher": "Bloomberg"
-    }
-   ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=IE",
-   "team": {
-    "chart": {
-     "view": "bearish",
-     "score": -1,
-     "notes": [
-      "Downtrend: price is below its 20-day and 50-day averages"
-     ],
-     "rsi": 37.8,
-     "support": 5.18,
-     "resistance": 10.38,
-     "room_to_resistance_pct": 96.6
-    },
-    "scout": {
-     "score": 0,
-     "catalysts": [
-      {
-       "kind": "SEC filing",
-       "weight": 0,
-       "title": "Leadership change (8-K item 5.02)",
-       "url": "https://www.sec.gov/Archives/edgar/data/1879016/000165495426010799/0001654954-26-010799-index.htm",
-       "publisher": "SEC EDGAR",
-       "date": "2026-12-23"
-      }
-     ],
-     "headlines": 18,
-     "filings": 1
-    },
-    "insider": {
-     "buys": 2,
-     "buy_value": 216442,
-     "sells": 0,
-     "sell_value": 0,
-     "score": 2,
-     "note": "2 insiders bought $216,442 on the open market in the last 60 days: Neeser Jordan (Chief Financial Officer), Melvin Joseph Taylor (President and CEO)",
-     "source": "SEC"
-    }
-   },
-   "team_score": 40,
-   "team_verdict": "Weak"
-  },
-  {
-   "symbol": "SGHT",
-   "name": "Sight Sciences, Inc.",
-   "sector": "Healthcare",
-   "industry": "Medical Devices",
-   "price": 15.5,
-   "move_pct": 0.13,
-   "move_label": "today",
-   "rel_volume": 1.44,
-   "market_cap": 861474112.0,
-   "score": 43,
-   "confidence": "Speculative",
-   "risk": "Very high",
-   "reasons": [
-    "At or breaking through its 52-week high",
-    "Uptrend intact: above both its 50-day and 200-day averages",
-    "Momentum: up 33% over the past month"
-   ],
-   "risks": [
-    "Already 18% above the average analyst target",
-    "Small cap ($861M): moves fast both ways and can be thinly traded"
-   ],
-   "projection": {
-    "target_low": 10.0,
-    "target_mean": 12.75,
-    "target_high": 14.0,
-    "bear": -35.5,
-    "base": -17.7,
-    "bull": -9.7,
-    "analysts": 6,
-    "rating": "buy",
-    "rating_mean": 1.625
-   },
-   "daily_swing": 2.5,
-   "ret_5d": 6.3917,
-   "ret_20d": 33.3333,
-   "ret_60d": 73.5426,
-   "earnings": null,
-   "spark": [
-    10.49,
-    10.77,
-    10.62,
-    10.18,
-    10.87,
-    11.27,
-    10.96,
-    11.37,
-    11.34,
-    11.61,
-    12.23,
-    12.37,
-    12.88,
-    12.31,
-    12.65,
-    12.57,
-    12.28,
-    13.09,
-    13.48,
-    13.53,
-    13.66,
-    13.89,
-    14.17,
-    14.32,
-    14.55,
-    14.72,
-    14.62,
-    14.99,
-    15.48,
-    15.48
-   ],
-   "news": [
-    {
-     "title": "What Drove Glaukos Stock's 48% Rally Since the End of September?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/drove-glaukos-stocks-48-rally-112300010.html",
-     "publisher": "Zacks"
-    },
-    {
-     "title": "Sight Sciences (SGHT) Stock Gets Fair Value Boost After Q3 Beat And Guidance Raise",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/sight-sciences-sght-stock-gets-061223025.html",
+     "title": "Hudbay Minerals (TSX:HBM) Stock Still Looks Like A Bargain As Its 318% Run Continues",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/hudbay-minerals-tsx-hbm-stock-001111668.html",
      "publisher": "Simply Wall St."
     }
    ],
-   "streak": 3,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=SGHT",
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=HBM",
    "team": {
     "chart": {
      "view": "neutral",
      "score": 0,
      "notes": [
-      "Uptrend: price is above its 20-day and 50-day averages",
-      "Overbought (RSI 82): up a lot, fast; pullbacks are common from here"
+      "No strong chart signal either way"
      ],
-     "rsi": 81.8,
-     "support": 11.61,
-     "resistance": null,
-     "room_to_resistance_pct": null
+     "rsi": 59.5,
+     "support": 17.52,
+     "resistance": 26.94,
+     "room_to_resistance_pct": 31.8
     },
     "scout": {
      "score": 0,
      "catalysts": [],
-     "headlines": 7,
+     "headlines": 27,
      "filings": 0
     },
     "insider": {
      "buys": 0,
      "buy_value": 0,
-     "sells": 3,
-     "sell_value": 438541,
+     "sells": 0,
+     "sell_value": 0,
      "score": 0,
      "note": null,
      "source": "SEC"
     }
    },
-   "team_score": 43,
+   "team_score": 45,
    "team_verdict": "Weak"
   },
   {
@@ -874,14 +636,14 @@
    "price": 56.3,
    "move_pct": 12.0,
    "move_label": "day + after-hours",
-   "rel_volume": 3.19,
+   "rel_volume": 3.08,
    "market_cap": 80786898944.0,
-   "score": 42,
+   "score": 44,
    "confidence": "Speculative",
-   "risk": "Moderate",
+   "risk": "High",
    "reasons": [
     "Up 12.0% day + after-hours",
-    "Trading 3.2x its normal volume, so real money is behind the move",
+    "Trading 3.1x its normal volume, so real money is behind the move",
     "22 analysts see 31% upside on average (target $73.68)"
    ],
    "risks": [
@@ -898,13 +660,12 @@
     "rating": "none",
     "rating_mean": null
    },
-   "daily_swing": 2.26,
-   "ret_5d": -1.5157,
-   "ret_20d": -4.5593,
-   "ret_60d": -30.9394,
+   "daily_swing": 3.64,
+   "ret_5d": 9.2567,
+   "ret_20d": 6.0463,
+   "ret_60d": -22.2415,
    "earnings": null,
    "spark": [
-    55.3,
     51.45,
     49.12,
     45.99,
@@ -933,36 +694,37 @@
     51.18,
     51.47,
     50.77,
-    50.03
+    50.03,
+    56.3
    ],
    "news": [
     {
-     "title": "Why Freeport-McMoRan Stock Crushed it on Thursday",
-     "url": "https://www.fool.com/investing/2026/12/31/why-freeport-mcmoran-stock-crushed-it-on-thursday/",
-     "publisher": "Motley Fool"
+     "title": "Trump\u2019s Accounts Bought Freeport 4 Times Before the Copper Tariff",
+     "url": "https://247wallst.com/investing/2027/01/01/trumps-accounts-bought-freeport-4-times-before-the-copper-tariff/",
+     "publisher": "24/7 Wall St."
     },
     {
-     "title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/",
-     "publisher": "Motley Fool"
+     "title": "Buy Freeport Stock On The Copper Tariff, Or Wait?",
+     "url": "https://www.trefis.com/stock/fcx/articles/640896/buy-freeport-stock-on-the-copper-tariff-or-wait/2027-01-01",
+     "publisher": "Trefis"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=FCX",
    "team": {
     "chart": {
-     "view": "bearish",
-     "score": -1,
+     "view": "neutral",
+     "score": 0,
      "notes": [
-      "Downtrend: price is below its 20-day and 50-day averages"
+      "No strong chart signal either way"
      ],
-     "rsi": 41.8,
+     "rsi": 60.0,
      "support": 47.79,
      "resistance": 73.53,
-     "room_to_resistance_pct": 47.0
+     "room_to_resistance_pct": 30.6
     },
     "scout": {
-     "score": 1,
+     "score": 0,
      "catalysts": [
       {
        "kind": "Upgrade",
@@ -971,6 +733,14 @@
        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON05aRWFEMGNWWnBsN0tGdlgyd3JmR3QwWFUzcDg4T19CNW5nd1B4eGNZdnQzbFowWFRWaWVLMF9ITnNIYnE2LUQ4SmR1b2tRQTAtRzlHNWdIdW9hMk83dUZlYmdSaFZ3OWpUa1hYVEtWMi1yRmZLSzQxQmNHaDk3OXVObE0tTWxwM3M3ckZNNlFnTTNUMzJQUjhmZTBmc0Q1Zll3SFZFTFhuamhyT1FEZ0I4blhwbFdNUUNWZHJ1X1ZONnB5clBrd1pvQ2lWWmxNUlE?oc=5",
        "publisher": "MarketWatch",
        "date": "2026-12-30"
+      },
+      {
+       "kind": "Downgrade",
+       "weight": -1,
+       "title": "Key facts: Freeport-McMoRan expects about 1.3 billion pounds; Wells Fargo cuts target to $50",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOLWdCMkd4M3lTLXpaTnJLamVtRFNKUC1MTm15RU9UZy05TjNGNWVocDJxNklWWGFfYXlrX05qQjhseDlFVkdLeW1GYXEyTzFKdS1wVnRYMUdhOXItZDZkMzgxUlBIWDNWWjZ0d1FBWi1EOUQtMHhYZXZXSVNUUTlwcnhOT0VBX2ktM1B0QzZLZ1EzMDVhTU5SUHBjQURxZjFwbGk0dEVtSmdMaU9LUG0wNUZEazBZNWF3SWlCazZNNDhCdWFNSmtMM0RtdlhIQW4xQmNhRFluV1RwUHN3YXFlVzVTUkQ4UQ?oc=5",
+       "publisher": "TradingView",
+       "date": "2027-01-01"
       }
      ],
      "headlines": 27,
@@ -986,7 +756,132 @@
      "source": "SEC"
     }
    },
-   "team_score": 41,
+   "team_score": 44,
+   "team_verdict": "Weak"
+  },
+  {
+   "symbol": "IE",
+   "name": "Ivanhoe Electric Inc.",
+   "sector": "Basic Materials",
+   "industry": "Copper",
+   "price": 6.16,
+   "move_pct": 16.67,
+   "move_label": "today",
+   "rel_volume": 3.03,
+   "market_cap": 983300288.0,
+   "score": 44,
+   "confidence": "Speculative",
+   "risk": "Very high",
+   "reasons": [
+    "Up 16.7% today",
+    "Trading 3.0x its normal volume, so real money is behind the move",
+    "6 analysts see 204% upside on average (target $18.75)"
+   ],
+   "risks": [
+    "Still below its 200-day average, so the longer trend is down",
+    "Small cap ($983M): moves fast both ways and can be thinly traded",
+    "Typically swings about 5.4% a day"
+   ],
+   "projection": {
+    "target_low": 10.0,
+    "target_mean": 18.75,
+    "target_high": 28.5,
+    "bear": 62.3,
+    "base": 204.4,
+    "bull": 362.7,
+    "analysts": 6,
+    "rating": "none",
+    "rating_mean": null
+   },
+   "daily_swing": 5.42,
+   "ret_5d": 9.0265,
+   "ret_20d": -1.2821,
+   "ret_60d": -40.6551,
+   "earnings": null,
+   "spark": [
+    5.98,
+    5.76,
+    5.4,
+    5.68,
+    5.5,
+    5.76,
+    5.92,
+    5.97,
+    6.19,
+    6.24,
+    6.3,
+    5.92,
+    5.79,
+    5.67,
+    5.71,
+    5.4,
+    5.46,
+    5.55,
+    5.55,
+    5.18,
+    5.66,
+    5.66,
+    5.4,
+    5.51,
+    5.65,
+    5.71,
+    5.58,
+    5.6,
+    5.28,
+    6.16
+   ],
+   "news": [
+    {
+     "title": "Top Midday Gainers",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-gainers-184818760.html",
+     "publisher": "MT Newswires"
+    },
+    {
+     "title": "The CEO Job Is Being Rewritten",
+     "url": "https://finance.yahoo.com/video/ceo-job-being-rewritten-183349785.html",
+     "publisher": "Bloomberg"
+    }
+   ],
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=IE",
+   "team": {
+    "chart": {
+     "view": "neutral",
+     "score": 0,
+     "notes": [
+      "No strong chart signal either way"
+     ],
+     "rsi": 54.2,
+     "support": 5.18,
+     "resistance": 10.38,
+     "room_to_resistance_pct": 68.5
+    },
+    "scout": {
+     "score": 0,
+     "catalysts": [
+      {
+       "kind": "SEC filing",
+       "weight": 0,
+       "title": "Leadership change (8-K item 5.02)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1879016/000165495426010799/0001654954-26-010799-index.htm",
+       "publisher": "SEC EDGAR",
+       "date": "2026-12-23"
+      }
+     ],
+     "headlines": 15,
+     "filings": 1
+    },
+    "insider": {
+     "buys": 2,
+     "buy_value": 216442,
+     "sells": 0,
+     "sell_value": 0,
+     "score": 2,
+     "note": "2 insiders bought $216,442 on the open market in the last 60 days: Neeser Jordan (Chief Financial Officer), Melvin Joseph Taylor (President and CEO)",
+     "source": "SEC"
+    }
+   },
+   "team_score": 49,
    "team_verdict": "Weak"
   },
   {
@@ -997,7 +892,7 @@
    "price": 200.12,
    "move_pct": 0.89,
    "move_label": "today",
-   "rel_volume": 1.54,
+   "rel_volume": 1.53,
    "market_cap": 8187427840.0,
    "score": 42,
    "confidence": "Speculative",
@@ -1006,7 +901,7 @@
     "Trading 1.5x its normal volume, so real money is behind the move",
     "At or breaking through its 52-week high",
     "Uptrend intact: above both its 50-day and 200-day averages",
-    "Momentum: up 21% over the past month"
+    "Momentum: up 23% over the past month"
    ],
    "risks": [
     "Already 5% above the average analyst target"
@@ -1022,13 +917,12 @@
     "rating": "buy",
     "rating_mean": 1.8421
    },
-   "daily_swing": 2.96,
-   "ret_5d": 10.2,
-   "ret_20d": 21.4399,
-   "ret_60d": 29.0314,
+   "daily_swing": 2.93,
+   "ret_5d": 9.9198,
+   "ret_20d": 23.3101,
+   "ret_60d": 29.1263,
    "earnings": null,
    "spark": [
-    142.04,
     150.95,
     152.37,
     145.9,
@@ -1057,7 +951,8 @@
     184.79,
     187.38,
     188.42,
-    198.36
+    198.36,
+    200.12
    ],
    "news": [
     {
@@ -1071,7 +966,7 @@
      "publisher": "Zacks"
     }
    ],
-   "streak": 1,
+   "streak": 2,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CVLT",
    "team": {
     "chart": {
@@ -1079,16 +974,24 @@
      "score": 2,
      "notes": [
       "Uptrend: price is above its 20-day and 50-day averages",
-      "Breaking out above its 3-month high of $188.42"
+      "Breaking out above its 3-month high of $198.36"
      ],
-     "rsi": 72.6,
+     "rsi": 73.5,
      "support": 162.29,
      "resistance": null,
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 1,
+     "score": -1,
      "catalysts": [
+      {
+       "kind": "Trouble",
+       "weight": -2,
+       "title": "Bronstein, Gewirtz & Grossman, LLC Initiates an Investigation into Allegations Against CommVault Systems, Inc. (CVLT) And Encourages Investors to Reach Out",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWmQwSE0yVG5qaDFkdFdpdjdfd0dvaEYta213OFdhZHpuM0dZOVVYd0pPUXFINVZZbkd3NkJac0QtRzFNVWJuRDBLYU1raW03OTYwNmhNaDdUak54aXdtOUt3SXlKa2lwSUlBdzdWcVNFWkFhNGhMVERSZFlkLVhuVEdxMVNmbHZrdWo4TGxFU2o5VnVVd3k5WGd3SDNNaEp5a0txVHBCNUFEMDVXQ2FrNjA2WDdTNlo2c0xZSzJBSkYtNjFiMHJCYVUxeHRPenVyMWNkTnBBN3BvRmY5TGdhc3liVjU?oc=5",
+       "publisher": "ACCESS Newswire",
+       "date": "2026-12-31"
+      },
       {
        "kind": "Upgrade",
        "weight": 1,
@@ -1098,7 +1001,7 @@
        "date": "2026-12-27"
       }
      ],
-     "headlines": 18,
+     "headlines": 19,
      "filings": 0
     },
     "insider": {
@@ -1111,7 +1014,275 @@
      "source": "SEC"
     }
    },
-   "team_score": 67,
+   "team_score": 52,
+   "team_verdict": "Worth a look"
+  },
+  {
+   "symbol": "SGHT",
+   "name": "Sight Sciences, Inc.",
+   "sector": "Healthcare",
+   "industry": "Medical Devices",
+   "price": 15.5,
+   "move_pct": 0.13,
+   "move_label": "today",
+   "rel_volume": 1.43,
+   "market_cap": 861474112.0,
+   "score": 42,
+   "confidence": "Speculative",
+   "risk": "Very high",
+   "reasons": [
+    "At or breaking through its 52-week high",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "Momentum: up 27% over the past month"
+   ],
+   "risks": [
+    "Already 18% above the average analyst target",
+    "Small cap ($861M): moves fast both ways and can be thinly traded"
+   ],
+   "projection": {
+    "target_low": 10.0,
+    "target_mean": 12.75,
+    "target_high": 14.0,
+    "bear": -35.5,
+    "base": -17.7,
+    "bull": -9.7,
+    "analysts": 6,
+    "rating": "buy",
+    "rating_mean": 1.625
+   },
+   "daily_swing": 2.35,
+   "ret_5d": 5.2989,
+   "ret_20d": 26.7375,
+   "ret_60d": 81.0748,
+   "earnings": null,
+   "spark": [
+    10.77,
+    10.62,
+    10.18,
+    10.87,
+    11.27,
+    10.96,
+    11.37,
+    11.34,
+    11.61,
+    12.23,
+    12.37,
+    12.88,
+    12.31,
+    12.65,
+    12.57,
+    12.28,
+    13.09,
+    13.48,
+    13.53,
+    13.66,
+    13.89,
+    14.17,
+    14.32,
+    14.55,
+    14.72,
+    14.62,
+    14.99,
+    15.48,
+    15.48,
+    15.5
+   ],
+   "news": [
+    {
+     "title": "What Drove Glaukos Stock's 48% Rally Since the End of September?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/drove-glaukos-stocks-48-rally-112300010.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Sight Sciences (SGHT) Stock Gets Fair Value Boost After Q3 Beat And Guidance Raise",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sight-sciences-sght-stock-gets-061223025.html",
+     "publisher": "Simply Wall St."
+    }
+   ],
+   "streak": 4,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=SGHT",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages",
+      "Breaking out above its 3-month high of $15.48",
+      "Overbought (RSI 82): up a lot, fast; pullbacks are common from here"
+     ],
+     "rsi": 81.9,
+     "support": 12.23,
+     "resistance": null,
+     "room_to_resistance_pct": null
+    },
+    "scout": {
+     "score": 0,
+     "catalysts": [],
+     "headlines": 8,
+     "filings": 0
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 3,
+     "sell_value": 438541,
+     "score": 0,
+     "note": null,
+     "source": "SEC"
+    }
+   },
+   "team_score": 51,
+   "team_verdict": "Worth a look"
+  },
+  {
+   "symbol": "LZM",
+   "name": "Lifezone Metals Limited",
+   "sector": "Basic Materials",
+   "industry": "Other Industrial Metals & Mining",
+   "price": 3.9,
+   "move_pct": 5.92,
+   "move_label": "day + after-hours",
+   "rel_volume": 2.31,
+   "market_cap": 359102496.0,
+   "score": 41,
+   "confidence": "Speculative",
+   "risk": "Very high",
+   "reasons": [
+    "Up 5.9% day + after-hours",
+    "Trading 2.3x its normal volume, so real money is behind the move",
+    "3 analysts see 121% upside on average (target $8.61)",
+    "19% of the float is sold short: fuel for a squeeze if it keeps rising"
+   ],
+   "risks": [
+    "Still below its 200-day average, so the longer trend is down",
+    "Heavily shorted stocks are violent in both directions",
+    "Small cap ($359M): moves fast both ways and can be thinly traded",
+    "Low-priced stock: higher pump-and-dump risk"
+   ],
+   "projection": {
+    "target_low": 7.0,
+    "target_mean": 8.61,
+    "target_high": 10.83,
+    "bear": 79.5,
+    "base": 120.8,
+    "bull": 177.7,
+    "analysts": 3,
+    "rating": "strong buy",
+    "rating_mean": 1.0
+   },
+   "daily_swing": 7.98,
+   "ret_5d": 3.4483,
+   "ret_20d": 6.8493,
+   "ret_60d": 1.5625,
+   "earnings": null,
+   "spark": [
+    4.21,
+    4.23,
+    3.88,
+    4.06,
+    3.99,
+    3.26,
+    3.61,
+    3.71,
+    3.68,
+    3.65,
+    3.7,
+    3.7,
+    3.61,
+    3.41,
+    3.42,
+    3.09,
+    3.17,
+    3.03,
+    2.61,
+    2.69,
+    3.31,
+    3.5,
+    3.7,
+    3.64,
+    3.77,
+    3.82,
+    4.24,
+    3.88,
+    3.7,
+    3.9
+   ],
+   "news": [
+    {
+     "title": "This Mining Stock Announced an $831 Million Deal and Then Fell 6%. Here\u2019s the Danger of Investing on Headlines",
+     "url": "https://247wallst.com/investing/2026/12/31/this-mining-stock-announced-an-831-million-deal-and-then-fell-6-heres-the-danger-of-investing-on-headlines/",
+     "publisher": "24/7 Wall St."
+    },
+    {
+     "title": "Lifezone Metals stock rises on $831M Kabanga Nickel stake sale",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/lifezone-metals-stock-rises-831m-142915680.html",
+     "publisher": "Investing.com"
+    }
+   ],
+   "streak": 1,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=LZM",
+   "team": {
+    "chart": {
+     "view": "neutral",
+     "score": 0,
+     "notes": [
+      "No strong chart signal either way"
+     ],
+     "rsi": 55.1,
+     "support": 2.61,
+     "resistance": 4.51,
+     "room_to_resistance_pct": 15.6
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "Lifezone Metals says Lygend agreement on Tembo Nickel sale is legally binding",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObjFuZWFBTzBnejNzYml1cFRvM05ScGhHZFF1RU9qUHRoYUZaQTYxYVJRSEdBVGkyLVZ1Q0xMRlhDX3NQbkgtblBmcldTSkFIcnVLeDQtUVFyZGtLUGVzWHJHVC1yTVF4b2VxdkFnYVh0RlVMQjNpZklIQkJTTlFmZVRkNm9adURZT0czdDZ6dDN4NDdCOV9meWNmWG05VFVJN1c2NDJ4YndvcjZLSU1icHB5dUdoaVN2ZllMWk51Z1RfRGxfazhQNTR3?oc=5",
+       "publisher": "www.marketscreener.com",
+       "date": "2026-12-30"
+      },
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "Lifezone Metals Confirms Binding Memorandum of Agreement with Lygend and Outlines Intended Use of Proceeds",
+       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQ3p6ZnR1MUE3Nm9lWnZEaFoyck5RSG9TT2QzQ3BVTC11RXZCOTBnZ05acEZPc1c5d1hYY2ZmY2FoeG9OMldvdV9ITkZtQjRuTGJTRXpjb1lrVFlvcmhObUVjUDZiSTVLRmNINGNVZHZSMWpQblpnaVBnS1Q1TGhXeGZnZTk3RDB3LVhXc25PZEtSZUVXOFVUT2lqdXI4amMxYWtBM2lJZnlqRVNDODZyVThiWlRiN0Z0SkYtSzByS3ZTTnVCUms1b2N0cXFlb3k3MHZmc0xDa0Q5Uk9UcWZpcDQ4MU1VUFRZNVVNR0JscVk0YXpVclE?oc=5",
+       "publisher": "Business Wire",
+       "date": "2026-12-30"
+      },
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "Lifezone Metals Announces Exclusive Memorandum of Agreement with Lygend for US$831 Million Sale of its Stake in Kabanga Nickel Project",
+       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNQ2VvR3Eydy1LaUFYWmd4SDlLQklmM0xXWEtkQTI2SHdIRE5WQUhfQUNPUDFMWS0waFNWd0ZwRkk2b2k3eGxPb09ITXozQjVqbnh5WDRzMkNVd241a3RFck41YVN6V1JRNEc3Uzlvc0dlNGw5ZnRrOFAyeDlySzZ5Z3c1WWJadEMtOE5NWUt6MzVDVTYyT2dfaEZQbUpsalhNOUozYVNnUEl0NDh2Ym9nc2sxb0xvVV81N05JVHhoREFZSnk5c25LbmNmMU45NkRZTm50Ulh4N3VaalV3czhVb3NRYXhXNnVSMWVxQ1NmRlZ1aElRbDhQQWpOUDd2SFJOeGFKMnE2Y2l2NWVXMGRyeEo0ZURFMVBVaE5ra3VR?oc=5",
+       "publisher": "Business Wire",
+       "date": "2026-12-29"
+      },
+      {
+       "kind": "Deal / contract",
+       "weight": 1,
+       "title": "Lifezone Metals, Lygend enter agreement for $831M sale of Tembo Nickel stake",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVk11TkNTMkhraGxTTkRtcGdZSzZDdl9vdHh4Tm5fdXZUMzdSR2FraV83c0NHM0FzaWFBQzU3b01IT3pRWDVkS0hEYmItYWxVNDUtTUJWOWUxN2p0czlNS1VaWnBJUDluQkNnT2kzVS1xckRGOVhEQlNWU0wxY25LcEVpcmRzZ1VJUERLMjhBT3VkVmQxaVZISElnZGZZZWNKR2lCcjhVRkZMOU1VTEgwU3FZMDdvX3d0ZE9PcHhld2x2QQ?oc=5",
+       "publisher": "TipRanks",
+       "date": "2026-12-29"
+      }
+     ],
+     "headlines": 27,
+     "filings": 0
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 0,
+     "sell_value": 0,
+     "score": 0,
+     "note": null,
+     "source": "SEC"
+    }
+   },
+   "team_score": 56,
    "team_verdict": "Worth a look"
   },
   {
@@ -1150,12 +1321,11 @@
     "rating_mean": 1.8148
    },
    "daily_swing": 6.47,
-   "ret_5d": 6.657,
-   "ret_20d": 25.8753,
-   "ret_60d": 45.2932,
+   "ret_5d": 6.0879,
+   "ret_20d": 26.1782,
+   "ret_60d": 47.9156,
    "earnings": null,
    "spark": [
-    20.18,
     22.25,
     22.04,
     21.32,
@@ -1184,34 +1354,34 @@
     28.02,
     28.04,
     28.22,
-    29.48
+    29.48,
+    29.45
    ],
    "news": [
+    {
+     "title": "Billionaire Bill Ackman Warns of a \u2018Massive\u2019 Cybersecurity Threat and These 2 Stocks Could Benefit",
+     "url": "https://247wallst.com/investing/2027/01/01/billionaire-bill-ackman-warns-of-a-massive-cybersecurity-threat-and-these-2-stocks-could-benefit/",
+     "publisher": "24/7 Wall St."
+    },
     {
      "title": "3 US Cybersecurity Stocks Worth Watching After The Fed Cyber Risk Warning",
      "url": "https://finance.yahoo.com/technology/ai/articles/3-us-cybersecurity-stocks-worth-160844853.html",
      "publisher": "Simply Wall St."
-    },
-    {
-     "title": "2 Lesser-Known Cybersecurity Stocks Are Outpacing Tech Heading Into 2027",
-     "url": "https://www.marketbeat.com/articles/2-lesser-known-cybersecurity-stocks-are-outpacing-tech-heading-into-2027/?utm_source=yahoofinance&utm_medium=yahoofinance",
-     "publisher": "MarketBeat"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=SAIL",
    "team": {
     "chart": {
      "view": "bullish",
-     "score": 2,
+     "score": 1,
      "notes": [
-      "Uptrend: price is above its 20-day and 50-day averages",
-      "Breaking out above its 3-month high of $28.73"
+      "Uptrend: price is above its 20-day and 50-day averages"
      ],
-     "rsi": 67.2,
+     "rsi": 67.0,
      "support": 23.34,
-     "resistance": null,
-     "room_to_resistance_pct": null
+     "resistance": 29.48,
+     "room_to_resistance_pct": 0.1
     },
     "scout": {
      "score": -1,
@@ -1225,20 +1395,20 @@
        "date": "2026-12-30"
       }
      ],
-     "headlines": 23,
+     "headlines": 27,
      "filings": 0
     },
     "insider": {
      "buys": 0,
      "buy_value": 0,
      "sells": 8,
-     "sell_value": 1275400503,
+     "sell_value": 1275568703,
      "score": -1,
-     "note": "Insiders sold $1,275,400,503 in the last 60 days (often routine, but worth knowing)",
+     "note": "Insiders sold $1,275,568,703 in the last 60 days (often routine, but worth knowing)",
      "source": "SEC"
     }
    },
-   "team_score": 48,
+   "team_score": 39,
    "team_verdict": "Weak"
   },
   {
@@ -1249,7 +1419,7 @@
    "price": 10.2,
    "move_pct": 2.25,
    "move_label": "day + after-hours",
-   "rel_volume": 1.43,
+   "rel_volume": 1.42,
    "market_cap": 1950677504.0,
    "score": 39,
    "confidence": "Speculative",
@@ -1258,6 +1428,7 @@
     "Up 2.2% day + after-hours",
     "At or breaking through its 52-week high",
     "Uptrend intact: above both its 50-day and 200-day averages",
+    "Momentum: up 8% over the past month",
     "28% of the float is sold short: fuel for a squeeze if it keeps rising"
    ],
    "risks": [
@@ -1276,13 +1447,12 @@
     "rating": "hold",
     "rating_mean": 2.9048
    },
-   "daily_swing": 2.05,
-   "ret_5d": 2.4845,
-   "ret_20d": 7.7258,
-   "ret_60d": 63.5421,
+   "daily_swing": 2.07,
+   "ret_5d": 5.1546,
+   "ret_20d": 8.0509,
+   "ret_60d": 66.8567,
    "earnings": null,
    "spark": [
-    8.63,
     8.84,
     8.51,
     8.53,
@@ -1311,21 +1481,22 @@
     9.71,
     9.61,
     9.82,
-    9.9
+    9.9,
+    10.2
    ],
    "news": [
-    {
-     "title": "What the fast food industry should expect after floundering in 2026",
-     "url": "https://finance.yahoo.com/video/what-the-fast-food-industry-should-expect-after-floundering-in-2026-144607588.html",
-     "publisher": "Yahoo Finance Video"
-    },
     {
      "title": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
      "url": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html",
      "publisher": "Yahoo Finance Video"
+    },
+    {
+     "title": "What the fast food industry should expect after floundering in 2026",
+     "url": "https://finance.yahoo.com/video/what-the-fast-food-industry-should-expect-after-floundering-in-2026-144607588.html",
+     "publisher": "Yahoo Finance Video"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=WEN",
    "team": {
     "chart": {
@@ -1333,10 +1504,10 @@
      "score": 2,
      "notes": [
       "Uptrend: price is above its 20-day and 50-day averages",
-      "Breaking out above its 3-month high of $9.82"
+      "Breaking out above its 3-month high of $9.90"
      ],
-     "rsi": 65.7,
-     "support": 9.19,
+     "rsi": 70.3,
+     "support": 9.24,
      "resistance": null,
      "room_to_resistance_pct": null
     },
@@ -1366,14 +1537,6 @@
        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQamEyem5LRm1NWDR5UW5lMTY5ZmlSY2Q4ZS13bzlOcUJRMmlQZ19zX0Q5aVhRQms1ZTMteXh5WFg3VFc0REJEdTdRMFN5eWlfTk5pTmN2T1gzSzlJcFU5Z3V1dW53NklxOFNLUUd3VTZucnlRaDBQdUo5Q3AxM09LTGdtRWYxWXp0YzRBa0NWelpXQkRFcTUtZDhZU2lwZEtfRWtESTg5Qm1JTEY5dkR3U2hSSDFoZ0YxSmtKRmktbVVvUkJQRGVJ?oc=5",
        "publisher": "kare11.com",
        "date": "2026-12-29"
-      },
-      {
-       "kind": "Trouble",
-       "weight": -2,
-       "title": "Bankrupt Wendy's Franchisee Offloads 215 Locations For $90M",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcElXWXZMSTQxc1l5ZWoySks2dkVZNDdiVlZ1MmN5VXRLWUNiZ1kzbENVX19VWXJLTXVaRW4zdEJyclFuZVVCV3BUOXhORDk4SkxNQmwyX2hzWF91WFh6OWFlVzJ0WTRqVkpvRU90Qlp2MWJaY3VSQUxwbUc0RnoydkEyOA?oc=5",
-       "publisher": "Bisnow",
-       "date": "2026-12-22"
       }
      ],
      "headlines": 27,
@@ -1389,159 +1552,8 @@
      "source": "SEC"
     }
    },
-   "team_score": 42,
+   "team_score": 41,
    "team_verdict": "Skip"
-  },
-  {
-   "symbol": "LZM",
-   "name": "Lifezone Metals Limited",
-   "sector": "Basic Materials",
-   "industry": "Other Industrial Metals & Mining",
-   "price": 3.9,
-   "move_pct": 5.92,
-   "move_label": "day + after-hours",
-   "rel_volume": 2.37,
-   "market_cap": 359102496.0,
-   "score": 39,
-   "confidence": "Speculative",
-   "risk": "Very high",
-   "reasons": [
-    "Up 5.9% day + after-hours",
-    "Trading 2.4x its normal volume, so real money is behind the move",
-    "3 analysts see 121% upside on average (target $8.61)",
-    "19% of the float is sold short: fuel for a squeeze if it keeps rising"
-   ],
-   "risks": [
-    "Still below its 200-day average, so the longer trend is down",
-    "Heavily shorted stocks are violent in both directions",
-    "Small cap ($359M): moves fast both ways and can be thinly traded",
-    "Low-priced stock: higher pump-and-dump risk"
-   ],
-   "projection": {
-    "target_low": 7.0,
-    "target_mean": 8.61,
-    "target_high": 10.83,
-    "bear": 79.5,
-    "base": 120.8,
-    "bull": 177.7,
-    "analysts": 3,
-    "rating": "strong buy",
-    "rating_mean": 1.0
-   },
-   "daily_swing": 7.9,
-   "ret_5d": 1.6484,
-   "ret_20d": 0.5435,
-   "ret_60d": -3.3943,
-   "earnings": null,
-   "spark": [
-    4.21,
-    4.21,
-    4.23,
-    3.88,
-    4.06,
-    3.99,
-    3.26,
-    3.61,
-    3.71,
-    3.68,
-    3.65,
-    3.7,
-    3.7,
-    3.61,
-    3.41,
-    3.42,
-    3.09,
-    3.17,
-    3.03,
-    2.61,
-    2.69,
-    3.31,
-    3.5,
-    3.7,
-    3.64,
-    3.77,
-    3.82,
-    4.24,
-    3.88,
-    3.7
-   ],
-   "news": [
-    {
-     "title": "This Mining Stock Announced an $831 Million Deal and Then Fell 6%. Here\u2019s the Danger of Investing on Headlines",
-     "url": "https://247wallst.com/investing/2026/12/31/this-mining-stock-announced-an-831-million-deal-and-then-fell-6-heres-the-danger-of-investing-on-headlines/",
-     "publisher": "24/7 Wall St."
-    },
-    {
-     "title": "Lifezone Metals stock rises on $831M Kabanga Nickel stake sale",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/lifezone-metals-stock-rises-831m-142915680.html",
-     "publisher": "Investing.com"
-    }
-   ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=LZM",
-   "team": {
-    "chart": {
-     "view": "neutral",
-     "score": 0,
-     "notes": [
-      "No strong chart signal either way"
-     ],
-     "rsi": 51.5,
-     "support": 2.61,
-     "resistance": 4.51,
-     "room_to_resistance_pct": 21.9
-    },
-    "scout": {
-     "score": 2,
-     "catalysts": [
-      {
-       "kind": "Deal / contract",
-       "weight": 1,
-       "title": "Lifezone Metals confirms binding $831M nickel unit sale agreement",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNclRUZVREY1g4N3lRSGZRYmJZNHIyZ0hiMldrUHIyQUNoTWF3cWJET3dBMkxxODRreUlIcWFzVm5nTDA5b0NyLTlJQ3liWUtkRm9EbUdKVnFXTnlDaW1TUEk0M0V1X0ZpTFc1VHBIMkppT3lNT2Q0dGV5X1F4RjZpZ0dlbjd1RW0yR2JBMXJSSldzNjdCUnpLNXVfY1d0NjR0YkltVk0yV1NkZ216Y0pCejE0TjFieFBYajRROEJlZFlkN0Fj?oc=5",
-       "publisher": "StreetInsider",
-       "date": "2026-12-30"
-      },
-      {
-       "kind": "Deal / contract",
-       "weight": 1,
-       "title": "Lifezone Metals says Lygend agreement on Tembo Nickel sale is legally binding",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObjFuZWFBTzBnejNzYml1cFRvM05ScGhHZFF1RU9qUHRoYUZaQTYxYVJRSEdBVGkyLVZ1Q0xMRlhDX3NQbkgtblBmcldTSkFIcnVLeDQtUVFyZGtLUGVzWHJHVC1yTVF4b2VxdkFnYVh0RlVMQjNpZklIQkJTTlFmZVRkNm9adURZT0czdDZ6dDN4NDdCOV9meWNmWG05VFVJN1c2NDJ4YndvcjZLSU1icHB5dUdoaVN2ZllMWk51Z1RfRGxfazhQNTR3?oc=5",
-       "publisher": "www.marketscreener.com",
-       "date": "2026-12-30"
-      },
-      {
-       "kind": "Deal / contract",
-       "weight": 1,
-       "title": "Lifezone Metals Confirms Binding Memorandum of Agreement with Lygend and Outlines Intended Use of Proceeds",
-       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQ3p6ZnR1MUE3Nm9lWnZEaFoyck5RSG9TT2QzQ3BVTC11RXZCOTBnZ05acEZPc1c5d1hYY2ZmY2FoeG9OMldvdV9ITkZtQjRuTGJTRXpjb1lrVFlvcmhObUVjUDZiSTVLRmNINGNVZHZSMWpQblpnaVBnS1Q1TGhXeGZnZTk3RDB3LVhXc25PZEtSZUVXOFVUT2lqdXI4amMxYWtBM2lJZnlqRVNDODZyVThiWlRiN0Z0SkYtSzByS3ZTTnVCUms1b2N0cXFlb3k3MHZmc0xDa0Q5Uk9UcWZpcDQ4MU1VUFRZNVVNR0JscVk0YXpVclE?oc=5",
-       "publisher": "Business Wire",
-       "date": "2026-12-30"
-      },
-      {
-       "kind": "Deal / contract",
-       "weight": 1,
-       "title": "Lifezone Metals Announces Exclusive Memorandum of Agreement with Lygend for US$831 Million Sale of its Stake in Kabanga Nickel Project",
-       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNQ2VvR3Eydy1LaUFYWmd4SDlLQklmM0xXWEtkQTI2SHdIRE5WQUhfQUNPUDFMWS0waFNWd0ZwRkk2b2k3eGxPb09ITXozQjVqbnh5WDRzMkNVd241a3RFck41YVN6V1JRNEc3Uzlvc0dlNGw5ZnRrOFAyeDlySzZ5Z3c1WWJadEMtOE5NWUt6MzVDVTYyT2dfaEZQbUpsalhNOUozYVNnUEl0NDh2Ym9nc2sxb0xvVV81N05JVHhoREFZSnk5c25LbmNmMU45NkRZTm50Ulh4N3VaalV3czhVb3NRYXhXNnVSMWVxQ1NmRlZ1aElRbDhQQWpOUDd2SFJOeGFKMnE2Y2l2NWVXMGRyeEo0ZURFMVBVaE5ra3VR?oc=5",
-       "publisher": "Business Wire",
-       "date": "2026-12-29"
-      }
-     ],
-     "headlines": 27,
-     "filings": 0
-    },
-    "insider": {
-     "buys": 0,
-     "buy_value": 0,
-     "sells": 0,
-     "sell_value": 0,
-     "score": 0,
-     "note": null,
-     "source": "SEC"
-    }
-   },
-   "team_score": 54,
-   "team_verdict": "Worth a look"
   },
   {
    "symbol": "BB",
@@ -1551,7 +1563,7 @@
    "price": 14.34,
    "move_pct": -0.83,
    "move_label": "today",
-   "rel_volume": 2.39,
+   "rel_volume": 2.35,
    "market_cap": 8374876672.0,
    "score": 38,
    "confidence": "Speculative",
@@ -1560,11 +1572,11 @@
     "Trading 2.4x its normal volume, so real money is behind the move",
     "Within 3.6% of its 52-week high",
     "Uptrend intact: above both its 50-day and 200-day averages",
-    "Momentum: up 44% over the past month"
+    "Momentum: up 35% over the past month"
    ],
    "risks": [
     "Already 20% above the average analyst target",
-    "Typically swings about 4.3% a day"
+    "Typically swings about 4.2% a day"
    ],
    "projection": {
     "target_low": 8.0,
@@ -1577,13 +1589,12 @@
     "rating": "hold",
     "rating_mean": 3.0
    },
-   "daily_swing": 4.31,
-   "ret_5d": 10.466,
-   "ret_20d": 44.0239,
-   "ret_60d": 59.2511,
+   "daily_swing": 4.24,
+   "ret_5d": 9.0494,
+   "ret_20d": 34.9012,
+   "ret_60d": 49.6869,
    "earnings": null,
    "spark": [
-    8.16,
     8.56,
     8.32,
     7.77,
@@ -1612,7 +1623,8 @@
     13.06,
     13.04,
     12.95,
-    14.46
+    14.46,
+    14.34
    ],
    "news": [
     {
@@ -1626,21 +1638,21 @@
      "publisher": "TheStreet"
     }
    ],
-   "streak": 1,
+   "streak": 2,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=BB",
    "team": {
     "chart": {
-     "view": "neutral",
-     "score": 0,
+     "view": "bearish",
+     "score": -1,
      "notes": [
       "Uptrend: price is above its 20-day and 50-day averages",
-      "Breaking out above its 3-month high of $13.39",
-      "Overbought (RSI 79): up a lot, fast; pullbacks are common from here"
+      "Overbought (RSI 77): up a lot, fast; pullbacks are common from here",
+      "Stretched 20% above its 20-day average"
      ],
-     "rsi": 78.5,
-     "support": 10.04,
-     "resistance": null,
-     "room_to_resistance_pct": null
+     "rsi": 76.8,
+     "support": 10.24,
+     "resistance": 14.46,
+     "room_to_resistance_pct": 0.8
     },
     "scout": {
      "score": 0,
@@ -1667,138 +1679,8 @@
      "source": "SEC"
     }
    },
-   "team_score": 38,
+   "team_score": 29,
    "team_verdict": "Weak"
-  },
-  {
-   "symbol": "IOT",
-   "name": "Samsara Inc.",
-   "sector": "Technology",
-   "industry": "Software - Infrastructure",
-   "price": 44.67,
-   "move_pct": 0.27,
-   "move_label": "today",
-   "rel_volume": 0.92,
-   "market_cap": 26243614720.0,
-   "score": 36,
-   "confidence": "Speculative",
-   "risk": "Moderate",
-   "reasons": [
-    "At or breaking through its 52-week high",
-    "Uptrend intact: above both its 50-day and 200-day averages",
-    "Momentum: up 10% over the past month",
-    "25 analysts see 17% upside on average (target $52.34)"
-   ],
-   "risks": [],
-   "projection": {
-    "target_low": 39.0,
-    "target_mean": 52.344,
-    "target_high": 60.0,
-    "bear": -12.7,
-    "base": 17.2,
-    "bull": 34.3,
-    "analysts": 25,
-    "rating": "buy",
-    "rating_mean": 1.5185
-   },
-   "daily_swing": 2.24,
-   "ret_5d": 3.0296,
-   "ret_20d": 10.0272,
-   "ret_60d": 5.0955,
-   "earnings": null,
-   "spark": [
-    39.27,
-    39.88,
-    38.4,
-    37.49,
-    38.77,
-    39.42,
-    38.86,
-    40.12,
-    40.48,
-    40.49,
-    41.25,
-    41.82,
-    43.02,
-    42.15,
-    43.37,
-    41.72,
-    40.83,
-    40.85,
-    40.67,
-    41.44,
-    40.48,
-    42.81,
-    43.4,
-    42.84,
-    43.24,
-    42.74,
-    43.14,
-    43.28,
-    43.5,
-    44.55
-   ],
-   "news": [
-    {
-     "title": "Samsara Inc. (IOT) Is Up 6.24% in One Week: What You Should Know",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/samsara-inc-iot-6-24-160005201.html",
-     "publisher": "Zacks"
-    },
-    {
-     "title": "Samsara (IOT) Outperformed on Strong Top-Line Beat and Outlook Boost",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/samsara-iot-outperformed-strong-top-144510334.html",
-     "publisher": "Insider Monkey"
-    }
-   ],
-   "streak": 1,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=IOT",
-   "team": {
-    "chart": {
-     "view": "bullish",
-     "score": 1,
-     "notes": [
-      "Uptrend: price is above its 20-day and 50-day averages"
-     ],
-     "rsi": 62.7,
-     "support": 40.48,
-     "resistance": 44.92,
-     "room_to_resistance_pct": 0.8
-    },
-    "scout": {
-     "score": 2,
-     "catalysts": [
-      {
-       "kind": "Upgrade",
-       "weight": 1,
-       "title": "Samsara (IOT) Outperformed on Strong Top-Line Beat and Outlook Boost",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR2lNQ180WlZDRHhSRVJvOHhXcHQzMXRlb0ltUlY4aDV4TFl5NDFuNFgwUVJhckhwVDZiOEJMc0MyMHdXeHFBU3RSN25WaFNfdFFBam1wWG03eWd4VWpiZ2pCT0hkdkdHUDc4RlhmeHNKdzZXemFIVmdiakFEejRTX0FoZW5GbEpPdC10ajJTczdiSDk3RnZ0MmQ1VEZ5a2FENmc?oc=5",
-       "publisher": "Yahoo Finance",
-       "date": "2026-12-22"
-      },
-      {
-       "kind": "Upgrade",
-       "weight": 1,
-       "title": "Samsara (IOT) Could Be 17% Below Fair Value As Analyst Upgrades Lift Interest",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdFhSX2toNU9sZU1Rb2wxQ1FseG1nbmpXdjRNNGI4TmJ5TXUybTZCYjl6STJRWjV2aFpkT2JyczRBdnl5V2otSU9hQ2RmSEJsNWJsRUZXY01iTGxvQXBZOTdNODVvbkdvS0RzVWl6dWl3a3NvbE1lOU5GQzE0UEtzUkk4UTBfZ19pLWRlSHhFQk13bE5pbzF0UGM0NUY1VWM2d0FGR3cxYkZHX3RYNk04MkxQNnBINUhLUVEtTTNlbkrSAcYBQVVfeXFMTVJBMnVVVWJKZ3lmdHFwNEhVNWpNMi1aOUhrVktFM2F5bWc5N0tUQ1BKQkUxNkVpTzBDSkFvMEg0OEJnbTBTcE45UVZ5ak9PdTV3ZWV2eWg0M0lSSzJaaEpac0V6XzIxZW1saDA3ZHVWcjZGTllyYk9IWUhtanJ5NV8xTllZUEd5bTJqT2dvclMtZ2dOWGoyT0dDVExNTzA2d3cxOW04U3F2MlRQMFRJNkhiWjhGQ0kwRS1za0Y0cXFkOXo2TWlB?oc=5",
-       "publisher": "Simply Wall St",
-       "date": "2026-12-25"
-      }
-     ],
-     "headlines": 27,
-     "filings": 0
-    },
-    "insider": {
-     "buys": 0,
-     "buy_value": 0,
-     "sells": 31,
-     "sell_value": 88757297,
-     "score": -1,
-     "note": "Insiders sold $88,757,297 in the last 60 days (often routine, but worth knowing)",
-     "source": "SEC"
-    }
-   },
-   "team_score": 57,
-   "team_verdict": "Worth a look"
   },
   {
    "symbol": "AVPT",
@@ -1808,15 +1690,15 @@
    "price": 22.17,
    "move_pct": 1.54,
    "move_label": "day + after-hours",
-   "rel_volume": 1.29,
+   "rel_volume": 1.3,
    "market_cap": 4657400320.0,
-   "score": 36,
+   "score": 37,
    "confidence": "Speculative",
    "risk": "High",
    "reasons": [
     "Within 2.5% of its 52-week high",
     "Uptrend intact: above both its 50-day and 200-day averages",
-    "Momentum: up 21% over the past month"
+    "Momentum: up 23% over the past month"
    ],
    "risks": [
     "Already 8% above the average analyst target"
@@ -1832,13 +1714,12 @@
     "rating": "buy",
     "rating_mean": 1.7778
    },
-   "daily_swing": 3.94,
-   "ret_5d": 15.0313,
-   "ret_20d": 21.2321,
-   "ret_60d": 50.3411,
+   "daily_swing": 3.93,
+   "ret_5d": 16.4391,
+   "ret_20d": 22.5539,
+   "ret_60d": 51.9534,
    "earnings": null,
    "spark": [
-    15.79,
     16.39,
     16.94,
     16.49,
@@ -1867,7 +1748,8 @@
     19.0,
     18.97,
     19.42,
-    22.04
+    22.04,
+    22.17
    ],
    "news": [
     {
@@ -1881,7 +1763,7 @@
      "publisher": "Trefis"
     }
    ],
-   "streak": 1,
+   "streak": 2,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=AVPT",
    "team": {
     "chart": {
@@ -1889,10 +1771,10 @@
      "score": 0,
      "notes": [
       "Uptrend: price is above its 20-day and 50-day averages",
-      "Breaking out above its 3-month high of $19.42",
+      "Breaking out above its 3-month high of $22.04",
       "Overbought (RSI 78): up a lot, fast; pullbacks are common from here"
      ],
-     "rsi": 77.9,
+     "rsi": 78.4,
      "support": 17.36,
      "resistance": null,
      "room_to_resistance_pct": null
@@ -1922,557 +1804,377 @@
      "source": "SEC"
     }
    },
-   "team_score": 28,
+   "team_score": 30,
    "team_verdict": "Weak"
   },
   {
-   "symbol": "CARS",
-   "name": "Cars.com Inc.",
-   "sector": "Communication Services",
-   "industry": "Internet Content & Information",
-   "price": 16.98,
-   "move_pct": -0.18,
-   "move_label": "today",
-   "rel_volume": 0.68,
-   "market_cap": 884249600.0,
-   "score": 35,
-   "confidence": "Speculative",
-   "risk": "Very high",
-   "reasons": [
-    "At or breaking through its 52-week high",
-    "Uptrend intact: above both its 50-day and 200-day averages",
-    "Momentum: up 32% over the past month"
-   ],
-   "risks": [
-    "Already 8% above the average analyst target",
-    "Small cap ($884M): moves fast both ways and can be thinly traded",
-    "Typically swings about 7.5% a day"
-   ],
-   "projection": {
-    "target_low": 13.0,
-    "target_mean": 15.5833,
-    "target_high": 17.5,
-    "bear": -23.4,
-    "base": -8.2,
-    "bull": 3.1,
-    "analysts": 6,
-    "rating": "hold",
-    "rating_mean": 3.4286
-   },
-   "daily_swing": 7.46,
-   "ret_5d": 0.4725,
-   "ret_20d": 31.8605,
-   "ret_60d": 75.3608,
-   "earnings": null,
-   "spark": [
-    12.62,
-    13.0,
-    12.34,
-    12.31,
-    12.41,
-    12.33,
-    12.7,
-    12.92,
-    12.97,
-    12.9,
-    12.79,
-    12.74,
-    13.02,
-    12.98,
-    13.24,
-    13.18,
-    12.84,
-    13.59,
-    13.12,
-    12.5,
-    12.52,
-    12.68,
-    12.83,
-    16.93,
-    16.93,
-    17.0,
-    17.01,
-    17.07,
-    17.08,
-    17.01
-   ],
-   "news": [
-    {
-     "title": "Missed Cars.com (CARS)'s Run? What Holders Had To Believe",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/missed-cars-com-cars-run-160748810.html",
-     "publisher": "Simply Wall St."
-    },
-    {
-     "title": "Is Cars.com (CARS) Stock Outpacing Its Retail-Wholesale Peers This Year?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/cars-com-cars-stock-outpacing-134002947.html",
-     "publisher": "Zacks"
-    }
-   ],
-   "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CARS",
-   "team": {
-    "chart": {
-     "view": "bearish",
-     "score": -1,
-     "notes": [
-      "Uptrend: price is above its 20-day and 50-day averages",
-      "Overbought (RSI 78): up a lot, fast; pullbacks are common from here",
-      "Stretched 19% above its 20-day average"
-     ],
-     "rsi": 77.8,
-     "support": 12.5,
-     "resistance": 17.08,
-     "room_to_resistance_pct": 0.4
-    },
-    "scout": {
-     "score": 0,
-     "catalysts": [
-      {
-       "kind": "Takeover",
-       "weight": 2,
-       "title": "Cars.com acquisition could spark M&A interest in competitors",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeUhqZlRISjBVS3EzMXRybE5iWnFHWnJya2JIWGFacGpjTi13bVRRNXpXWmN3ZlNja19zYkJuSTc4TDNobXJFenprZG1qV05SQXdFSVRraVd2ZG9GcmlVWk16aTdQeUZ2b3BuZFdiVFBXZkNiVWt0TlpZZ1EwM3ZMblNQVUhUUTUwWmhtNHBUVGpkbTNJb28yOGxWdkExOHdIVHBtc3JWenZGZUNqb3FZUzJZUjJzZXp0?oc=5",
-       "publisher": "Auto Finance News",
-       "date": "2026-12-26"
-      },
-      {
-       "kind": "Trouble",
-       "weight": -2,
-       "title": "Hyundai Recalls 33,000-Plus Venue SUVs for Instrument Panel Failure",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXM1bzdqWkYxeUx5aWtDS3Zvcks2cWJYci1sZkVWUGN3OU5oSGtkS1FkRmFlcjk5eHAwLWpHcXRMM0dpYzlTVlM2dVdna082eU5RNFpOSHVqWmVXNTJ2Y3p1SVBIQUF0Q2pTZTI3UWVqLXlXOHo5V1EtUGtVSFVqR2FWb1lKazFGNGJBblF2S1c5bElmQl9lQldINE9CVXlUMGE3OFhpZw?oc=5",
-       "publisher": "Cars.com",
-       "date": "2026-12-31"
-      },
-      {
-       "kind": "Takeover",
-       "weight": 2,
-       "title": "Will the Cars.com Buyout Give COF a Competitive Edge in Auto Lending?",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc1AzOE45NVNiZ3Fnb0Z5d2xZVjNmelU2NEdLTW0zTjZ6Z2dlYlRhdWFIUm1VYTJOOU51cmxfNE9YWTF5MXRSdFpjeGlKRWVlZ3JsYmxKRU1xbjl0ZlhQc1RicHdYV3VLcVQ1YU9wa3FYVnRmMngydC1oZHlxR3B1SkpYR2Z4OE9zb0lGdzdiT2RKUWJhWjU0RWVqY1o?oc=5",
-       "publisher": "Yahoo Finance",
-       "date": "2026-12-22"
-      },
-      {
-       "kind": "Trouble",
-       "weight": -2,
-       "title": "Kia Recalls Nearly 93,000 Souls, Tellurides for Instrument Panel Displays",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS0YxaDQzelNGa3k4X3pIX2VKWC1HeldkT0VLbTJaZmtFekI2RGlDTU5SVHI1Q3NUVGg3aVlwQnhzNnRISXJZbXc5SUl1ZWh4d0hUTG5qTU52TEJLRTVPT0c0OXcweVgzMXFPNTNuNDkxZXpYYnU2NzZPVmVyZlVlY19UQnJQVmlXUzYxVUJrZlUxajdrRG9HOThyWUtEQ1hteEFBZmxRV1J1eW9icWc?oc=5",
-       "publisher": "Cars.com",
-       "date": "2026-12-30"
-      }
-     ],
-     "headlines": 27,
-     "filings": 0
-    },
-    "insider": {
-     "buys": 0,
-     "buy_value": 0,
-     "sells": 1,
-     "sell_value": 303266,
-     "score": 0,
-     "note": null,
-     "source": "SEC"
-    }
-   },
-   "team_score": 26,
-   "team_verdict": "Weak"
-  },
-  {
-   "symbol": "GEN",
-   "name": "Gen Digital Inc.",
+   "symbol": "IOT",
+   "name": "Samsara Inc.",
    "sector": "Technology",
    "industry": "Software - Infrastructure",
-   "price": 34.59,
-   "move_pct": 0.24,
-   "move_label": "day + after-hours",
-   "rel_volume": 0.85,
-   "market_cap": 20521420800.0,
-   "score": 34,
+   "price": 44.67,
+   "move_pct": 0.27,
+   "move_label": "today",
+   "rel_volume": 0.92,
+   "market_cap": 26243614720.0,
+   "score": 36,
    "confidence": "Speculative",
    "risk": "Moderate",
    "reasons": [
     "At or breaking through its 52-week high",
     "Uptrend intact: above both its 50-day and 200-day averages",
-    "Momentum: up 14% over the past month"
-   ],
-   "risks": [
-    "Already 2% above the average analyst target"
-   ],
-   "projection": {
-    "target_low": 25.0,
-    "target_mean": 33.808,
-    "target_high": 46.0,
-    "bear": -27.7,
-    "base": -2.3,
-    "bull": 33.0,
-    "analysts": 10,
-    "rating": "buy",
-    "rating_mean": 2.1818
-   },
-   "daily_swing": 2.21,
-   "ret_5d": 7.2945,
-   "ret_20d": 14.4828,
-   "ret_60d": 57.1092,
-   "earnings": null,
-   "spark": [
-    29.52,
-    30.47,
-    30.15,
-    29.19,
-    30.04,
-    29.95,
-    30.17,
-    30.47,
-    30.0,
-    30.45,
-    31.45,
-    31.32,
-    32.27,
-    31.55,
-    32.81,
-    32.66,
-    31.83,
-    31.32,
-    31.0,
-    30.64,
-    30.37,
-    30.85,
-    32.0,
-    32.26,
-    32.49,
-    32.23,
-    32.82,
-    32.56,
-    33.33,
-    34.86
-   ],
-   "news": [
-    {
-     "title": "Infleqtion Stock's Risk Is Its Price, Not Its Cash",
-     "url": "https://www.trefis.com/stock/infq/articles/640801/infleqtion-stock-s-risk-is-its-price-not-its-cash/2026-12-31",
-     "publisher": "Trefis"
-    },
-    {
-     "title": "Is Gen Digital Stock Still Saying The Same Thing?",
-     "url": "https://www.trefis.com/stock/gen/articles/640621/is-gen-digital-stock-still-saying-the-same-thing/2026-12-31",
-     "publisher": "Trefis"
-    }
-   ],
-   "streak": 1,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=GEN",
-   "team": {
-    "chart": {
-     "view": "bullish",
-     "score": 2,
-     "notes": [
-      "Uptrend: price is above its 20-day and 50-day averages",
-      "Breaking out above its 3-month high of $33.33"
-     ],
-     "rsi": 71.3,
-     "support": 30.37,
-     "resistance": null,
-     "room_to_resistance_pct": null
-    },
-    "scout": {
-     "score": 2,
-     "catalysts": [
-      {
-       "kind": "Upgrade",
-       "weight": 1,
-       "title": "Gen Digital Inc. stock outperforms competitors on strong trading day",
-       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVUdlNXF0QXRxNko1QkxHSWQ0QlRZLU90a2tfd0Vjck05dk1vOW5peFZtWks0VjFCQ1N6ODBid1BjcWhIYUIwdHQ1NEpSWmFrMEwyVERRclhZMGlva0Rxd1FmNDdDbWM2dVdwMlVrcV9CTlo1enN5YzRJUnNURGwxNWs5Y1M2cWc5aUhIMDBVZGlyUkxsVjE5aTRkcm1hUU9jNzlrajh3dXpsekx4dzhseUJYVUd4ZFQ5dUlJY1VaQzJCdHlHTFE?oc=5",
-       "publisher": "MarketWatch",
-       "date": "2026-12-30"
-      },
-      {
-       "kind": "Upgrade",
-       "weight": 1,
-       "title": "Is Gen Digital Stock Outperforming the S&P 500?",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTWZ1WUFiNndsT05jRjNHZWhoN1U3dGV5MUhQQ2RwUk1CczJGTjR5QmRfN1pKbjJrNFJ2eG8tRmQzaVYwSkRXVE9weXpQYU81RmNXMzZuZlIzV29hckFaZUs5aTlKNWJPUmNqSUJETnJYdlByMVV6bGVoSnN6dFlkMUdmeHBIZkJFenA0djR2YU1uTFRrd3pqUHhjWkJhdHM?oc=5",
-       "publisher": "Yahoo Finance",
-       "date": "2026-12-22"
-      }
-     ],
-     "headlines": 27,
-     "filings": 0
-    },
-    "insider": {
-     "buys": 0,
-     "buy_value": 0,
-     "sells": 5,
-     "sell_value": 12400153,
-     "score": -1,
-     "note": "Insiders sold $12,400,153 in the last 60 days (often routine, but worth knowing)",
-     "source": "SEC"
-    }
-   },
-   "team_score": 64,
-   "team_verdict": "Worth a look"
-  },
-  {
-   "symbol": "EQH",
-   "name": "Equitable Holdings, Inc.",
-   "sector": "Financial Services",
-   "industry": "Asset Management",
-   "price": 49.7,
-   "move_pct": -0.84,
-   "move_label": "day + after-hours",
-   "rel_volume": 7.46,
-   "market_cap": 13253862400.0,
-   "score": 34,
-   "confidence": "Speculative",
-   "risk": "Moderate",
-   "reasons": [
-    "Trading 7.5x its normal volume, so real money is behind the move",
-    "11 analysts see 30% upside on average (target $64.82)"
+    "Momentum: up 8% over the past month",
+    "25 analysts see 17% upside on average (target $52.34)"
    ],
    "risks": [],
    "projection": {
-    "target_low": 58.0,
-    "target_mean": 64.8182,
-    "target_high": 73.0,
-    "bear": 16.7,
-    "base": 30.4,
-    "bull": 46.9,
-    "analysts": 11,
-    "rating": "strong buy",
-    "rating_mean": 1.3077
+    "target_low": 39.0,
+    "target_mean": 52.344,
+    "target_high": 60.0,
+    "bear": -12.7,
+    "base": 17.2,
+    "bull": 34.3,
+    "analysts": 25,
+    "rating": "buy",
+    "rating_mean": 1.5185
    },
-   "daily_swing": 2.4,
-   "ret_5d": 0.3424,
-   "ret_20d": -9.187,
-   "ret_60d": -7.1874,
+   "daily_swing": 2.22,
+   "ret_5d": 4.5157,
+   "ret_20d": 8.2909,
+   "ret_60d": 7.0196,
    "earnings": null,
    "spark": [
-    53.66,
-    53.04,
-    51.53,
-    50.02,
-    52.16,
-    52.75,
-    53.18,
-    54.49,
-    55.04,
-    54.86,
-    54.67,
-    53.99,
-    53.6,
-    52.46,
-    52.57,
-    52.26,
-    47.95,
-    46.6,
-    46.57,
-    46.61,
-    47.42,
-    48.93,
-    49.28,
-    49.58,
-    49.65,
-    49.58,
-    51.15,
-    51.54,
-    50.65,
-    49.82
+    39.88,
+    38.4,
+    37.49,
+    38.77,
+    39.42,
+    38.86,
+    40.12,
+    40.48,
+    40.49,
+    41.25,
+    41.82,
+    43.02,
+    42.15,
+    43.37,
+    41.72,
+    40.83,
+    40.85,
+    40.67,
+    41.44,
+    40.48,
+    42.81,
+    43.4,
+    42.84,
+    43.24,
+    42.74,
+    43.14,
+    43.28,
+    43.5,
+    44.55,
+    44.67
    ],
    "news": [
     {
-     "title": "Equitable Holdings (EQH) Stock Could Be 20% Undervalued On Merger Closing News",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/equitable-holdings-eqh-stock-could-090809463.html",
-     "publisher": "Simply Wall St."
+     "title": "Samsara Inc. (IOT) Is Up 6.24% in One Week: What You Should Know",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/samsara-inc-iot-6-24-160005201.html",
+     "publisher": "Zacks"
     },
     {
-     "title": "What IonQ to Joinning the S&P MidCap 400 Means for the Stock",
-     "url": "https://247wallst.com/investing/2026/12/30/what-ionq-to-joinning-the-sp-midcap-400-means-for-the-stock/",
-     "publisher": "24/7 Wall St."
+     "title": "Samsara (IOT) Outperformed on Strong Top-Line Beat and Outlook Boost",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/samsara-iot-outperformed-strong-top-144510334.html",
+     "publisher": "Insider Monkey"
+    }
+   ],
+   "streak": 2,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=IOT",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 63.2,
+     "support": 40.48,
+     "resistance": 44.92,
+     "room_to_resistance_pct": 0.6
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Samsara (IOT) Could Be 17% Below Fair Value As Analyst Upgrades Lift Interest",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdFhSX2toNU9sZU1Rb2wxQ1FseG1nbmpXdjRNNGI4TmJ5TXUybTZCYjl6STJRWjV2aFpkT2JyczRBdnl5V2otSU9hQ2RmSEJsNWJsRUZXY01iTGxvQXBZOTdNODVvbkdvS0RzVWl6dWl3a3NvbE1lOU5GQzE0UEtzUkk4UTBfZ19pLWRlSHhFQk13bE5pbzF0UGM0NUY1VWM2d0FGR3cxYkZHX3RYNk04MkxQNnBINUhLUVEtTTNlbkrSAcYBQVVfeXFMTVJBMnVVVWJKZ3lmdHFwNEhVNWpNMi1aOUhrVktFM2F5bWc5N0tUQ1BKQkUxNkVpTzBDSkFvMEg0OEJnbTBTcE45UVZ5ak9PdTV3ZWV2eWg0M0lSSzJaaEpac0V6XzIxZW1saDA3ZHVWcjZGTllyYk9IWUhtanJ5NV8xTllZUEd5bTJqT2dvclMtZ2dOWGoyT0dDVExNTzA2d3cxOW04U3F2MlRQMFRJNkhiWjhGQ0kwRS1za0Y0cXFkOXo2TWlB?oc=5",
+       "publisher": "Simply Wall St",
+       "date": "2026-12-25"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Samsara (IOT) Outperformed on Strong Top-Line Beat and Outlook Boost",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/samsara-iot-outperformed-strong-top-144510334.html",
+       "publisher": "Insider Monkey",
+       "date": null
+      }
+     ],
+     "headlines": 27,
+     "filings": 0
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 31,
+     "sell_value": 88757297,
+     "score": -1,
+     "note": "Insiders sold $88,757,297 in the last 60 days (often routine, but worth knowing)",
+     "source": "SEC"
+    }
+   },
+   "team_score": 57,
+   "team_verdict": "Worth a look"
+  },
+  {
+   "symbol": "S",
+   "name": "SentinelOne, Inc.",
+   "sector": "Technology",
+   "industry": "Software - Infrastructure",
+   "price": 39.29,
+   "move_pct": -0.3,
+   "move_label": "today",
+   "rel_volume": 1.21,
+   "market_cap": 13630353408.0,
+   "score": 36,
+   "confidence": "Speculative",
+   "risk": "Very high",
+   "reasons": [
+    "Within 4.7% of its 52-week high",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "Momentum: up 53% over the past month"
+   ],
+   "risks": [
+    "Already 16% above the average analyst target",
+    "Typically swings about 5.2% a day"
+   ],
+   "projection": {
+    "target_low": 20.0,
+    "target_mean": 32.8,
+    "target_high": 40.0,
+    "bear": -49.1,
+    "base": -16.5,
+    "bull": 1.8,
+    "analysts": 30,
+    "rating": "buy",
+    "rating_mean": 2.0588
+   },
+   "daily_swing": 5.2,
+   "ret_5d": 14.4814,
+   "ret_20d": 53.2969,
+   "ret_60d": 52.2868,
+   "earnings": null,
+   "spark": [
+    23.34,
+    24.01,
+    22.91,
+    24.49,
+    24.0,
+    24.09,
+    25.29,
+    25.89,
+    25.97,
+    25.63,
+    26.58,
+    31.89,
+    32.22,
+    33.68,
+    32.11,
+    31.92,
+    31.07,
+    30.33,
+    31.83,
+    31.85,
+    32.06,
+    34.01,
+    34.05,
+    34.02,
+    34.32,
+    34.57,
+    34.83,
+    36.58,
+    39.41,
+    39.29
+   ],
+   "news": [
+    {
+     "title": "Why SentinelOne Stock Jumped This Week",
+     "url": "https://www.fool.com/coverage/market-movers/2027/01/01/why-sentinelone-stock-jumped-this-week/",
+     "publisher": "Motley Fool"
+    },
+    {
+     "title": "Why SentinelOne's Losses Matter More Than Its Jump",
+     "url": "https://www.trefis.com/stock/s/articles/640799/why-sentinelone-s-losses-matter-more-than-its-jump/2026-12-31",
+     "publisher": "Trefis"
     }
    ],
    "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=EQH",
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=S",
    "team": {
     "chart": {
      "view": "bearish",
      "score": -1,
      "notes": [
-      "Downtrend: price is below its 20-day and 50-day averages"
+      "Uptrend: price is above its 20-day and 50-day averages",
+      "Overbought (RSI 82): up a lot, fast; pullbacks are common from here",
+      "Stretched 18% above its 20-day average"
      ],
-     "rsi": 45.1,
-     "support": 46.57,
-     "resistance": 55.79,
-     "room_to_resistance_pct": 12.0
+     "rsi": 81.5,
+     "support": 25.63,
+     "resistance": 39.41,
+     "room_to_resistance_pct": 0.3
     },
     "scout": {
-     "score": 2,
-     "catalysts": [
-      {
-       "kind": "Takeover",
-       "weight": 2,
-       "title": "Equitable Holdings (EQH) Stock Could Be 20% Undervalued On Merger Closing News",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQVhFMm1Md0VJenFUanFRY2VSTG1ydXRxM3NWc3ptM1k2TFVQOVdEbzAxa2NtWVhDek55Z0hRZmNiS0hRdVZHOUk5anpTSmxxS1FLQTZ6UXRhSWl2RmlGanZ3LS0zekhycjZmN0FsVVJjUE40Q0hkTVFncTIyODV0S3JxU1FrR1k2blA3MFJMcjdpNUdHSjN4RTdKOEpHaTBF?oc=5",
-       "publisher": "Yahoo Finance",
-       "date": "2026-12-31"
-      },
-      {
-       "kind": "FDA / approval",
-       "weight": 2,
-       "title": "Equitable Earth Forest Carbon Method Wins ICVCM Approval",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MeXV1ZHA0am1pMTZEelB2M05WZmI1M3JWU1hTQVdHWG5iekg3NEJwanEyZDBwY3UtN0RIbTAxdzR1cG93WWRVZXEtakdNeHgteXV4VnlRT3VoQzBoSzhQd1FONUJCV3l6YUVXcjdPUQ?oc=5",
-       "publisher": "ESG News",
-       "date": "2026-12-22"
-      }
-     ],
+     "score": 0,
+     "catalysts": [],
      "headlines": 27,
      "filings": 0
     },
     "insider": {
      "buys": 0,
      "buy_value": 0,
-     "sells": 3,
-     "sell_value": 1418520,
-     "score": 0,
-     "note": null,
+     "sells": 9,
+     "sell_value": 6760423,
+     "score": -1,
+     "note": "Insiders sold $6,760,423 in the last 60 days (often routine, but worth knowing)",
      "source": "SEC"
     }
    },
-   "team_score": 40,
+   "team_score": 25,
    "team_verdict": "Weak"
   },
   {
-   "symbol": "FOX",
-   "name": "Fox Corporation",
-   "sector": "Communication Services",
-   "industry": "Entertainment",
-   "price": 65.56,
-   "move_pct": -1.07,
+   "symbol": "XERS",
+   "name": "Xeris Biopharma Holdings, Inc.",
+   "sector": "Healthcare",
+   "industry": "Drug Manufacturers - Specialty & Generic",
+   "price": 20.95,
+   "move_pct": 0.67,
    "move_label": "today",
-   "rel_volume": 2.82,
-   "market_cap": 27653300224.0,
-   "score": 33,
+   "rel_volume": 0.66,
+   "market_cap": 3827565824.0,
+   "score": 34,
    "confidence": "Speculative",
-   "risk": "Moderate",
+   "risk": "High",
    "reasons": [
-    "Trading 2.8x its normal volume, so real money is behind the move",
-    "Within 3.8% of its 52-week high",
+    "At or breaking through its 52-week high",
     "Uptrend intact: above both its 50-day and 200-day averages",
-    "Momentum: up 9% over the past month"
+    "Momentum: up 13% over the past month"
    ],
    "risks": [
-    "Little or no analyst coverage, so there is no consensus to lean on"
+    "Already 6% above the average analyst target"
    ],
-   "projection": null,
-   "daily_swing": 1.54,
-   "ret_5d": 1.3768,
-   "ret_20d": 8.6037,
-   "ret_60d": 16.8783,
+   "projection": {
+    "target_low": 12.0,
+    "target_mean": 19.7143,
+    "target_high": 25.0,
+    "bear": -42.7,
+    "base": -5.9,
+    "bull": 19.3,
+    "analysts": 7,
+    "rating": "strong buy",
+    "rating_mean": 1.4286
+   },
+   "daily_swing": 2.17,
+   "ret_5d": 0.5278,
+   "ret_20d": 12.5134,
+   "ret_60d": 108.0437,
    "earnings": null,
    "spark": [
-    59.71,
-    58.68,
-    56.98,
-    56.14,
-    57.33,
-    58.48,
-    57.99,
-    58.87,
-    59.58,
-    61.02,
-    60.91,
-    60.14,
-    61.31,
-    62.41,
-    63.73,
-    63.72,
-    63.46,
-    63.19,
-    62.34,
-    61.93,
-    61.59,
-    60.95,
-    61.15,
-    64.13,
-    65.37,
-    65.04,
-    66.17,
-    65.86,
-    66.26,
-    66.27
+    16.99,
+    16.62,
+    16.97,
+    17.52,
+    17.69,
+    17.37,
+    17.93,
+    17.96,
+    18.66,
+    18.62,
+    18.48,
+    18.94,
+    18.84,
+    18.53,
+    18.83,
+    18.53,
+    18.2,
+    19.18,
+    20.24,
+    20.08,
+    20.64,
+    20.6,
+    20.74,
+    20.93,
+    20.84,
+    20.79,
+    20.46,
+    20.95,
+    20.81,
+    20.95
    ],
    "news": [
     {
-     "title": "Skydance Stock At $9 Is No Bargain Yet",
-     "url": "https://www.trefis.com/stock/skyd/articles/639881/skydance-stock-at-9-is-no-bargain-yet/2026-12-29",
-     "publisher": "Trefis"
+     "title": "Strengthening Execution Accelerated Xeris Biopharma Holding\u2019s (XERS) Profitability",
+     "url": "https://finance.yahoo.com/healthcare/articles/strengthening-execution-accelerated-xeris-biopharma-180746236.html",
+     "publisher": "Insider Monkey"
     },
     {
-     "title": "Zacks Industry Outlook Highlights O'Reilly TKO, News, IMAX and CuriosityStream",
-     "url": "https://finance.yahoo.com/media-advertising/articles/zacks-industry-outlook-highlights-oreilly-130100040.html",
-     "publisher": "Zacks"
+     "title": "How Russell Index Removal Will Impact Xeris Biopharma Holdings Stock Investors",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/russell-index-removal-impact-xeris-041235873.html",
+     "publisher": "Simply Wall St."
     }
    ],
    "streak": 0,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=FOX",
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=XERS",
    "team": {
     "chart": {
      "view": "bullish",
-     "score": 2,
+     "score": 1,
      "notes": [
-      "Uptrend: price is above its 20-day and 50-day averages",
-      "Breaking out above its 3-month high of $66.26"
+      "Uptrend: price is above its 20-day and 50-day averages"
      ],
-     "rsi": 67.6,
-     "support": 60.14,
+     "rsi": 72.5,
+     "support": 18.2,
      "resistance": null,
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": 2,
+     "score": 1,
      "catalysts": [
       {
-       "kind": "Takeover",
-       "weight": 2,
-       "title": "Roku\u2019s home screen is recommending Fox apps following acquisition",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSTVsVXdNWjBUV3ZubXB1dy1NVzAydlktT2ZqNXd5OWJqblN6bjd0d2gyVkFJU3BvSDFQTUJteEVOdFRCNjhuQV9LU0pybHdRMnJvdWcwNl9LT1N1TGZOV255aWpyYzRiTE1kelZvbU5aZk9Ka2g4UDRRei13d091bE91ZHZzYXliRXR4TEYzazBIekVqRERIdDZKYk1fYlpNMDhUSlRXbWY?oc=5",
-       "publisher": "Ars Technica",
-       "date": "2026-12-23"
-      },
-      {
-       "kind": "Trouble",
-       "weight": -2,
-       "title": "Federal judge tosses lawsuit seeking to block Trump's Miami presidential library",
-       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ3dUd3h1VmNBUG9DWVpManE4Z01tckRVaU9POXhuNXIwckIxWTJhM0xBYkpORW1tSXdORG1NZm5na2hhako5UFRnRV9xMkkyY05rd2Z6VFJMRS15VER2b2pZZWYwMzRvLTFVVVhWMDV4VEFmMWNxQ0gyV05mdWJCSndxZTNDaW1oUVU00gGQAUFVX3lxTE53QjF4OTRMQm9PY0Q2ZnRhTTRialVlN0JaYk5SQnpXeWFKajFKMC0wenRQUThXZmFHLWR2WV9XTDN1TVpIN3VTeFl1Qmo4bnMtelBBQWx4U3QzSFdGdjk1NUY4aW9PYXFQeHhEQ2h1dHVOQ1ZlZEx3QkM4SjhRSElYX3cycVh3bDlqUzZkWDRXWQ?oc=5",
-       "publisher": "Fox News",
-       "date": "2026-12-24"
-      },
-      {
-       "kind": "Takeover",
-       "weight": 2,
-       "title": "Judge denies hold on Fox-Roku merger as antitrust litigation plays out",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmI1Q3p1b0hJNlA4SjlFNkhBc2NTOXh3NWJBZlVZQURndm51cXdJM2Q4Z3ZTRlNrMHkwbllzaDlleGRYY2YyNDhGY3NWeUt1UVprNThNak45VXJ4Wk9FMUdBcllFN3ZkbTFET2FaMVE2VXVYOHpEWnBJUWk5RVREeUVZTkFZQlFaZzU1ZFF3V3VmdUU2bFBDU2hqUnp0VTVsRFVn?oc=5",
-       "publisher": "Courthouse News",
-       "date": "2026-12-31"
-      },
-      {
-       "kind": "Launch",
+       "kind": "Trial results",
        "weight": 1,
-       "title": "US launches military operation in Cuba after months of Trump pressure on communist regime",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa01FaU1pa2JfakZOY3VaNTFUOTZ0N0FZeWVyaUR6TDY4UjF0bm1zYmFEMVJxVjE5UEJ5NHE3ZXpOcTBxT1FnLVVxbVNPNEdOZ2kxc19LQ0VjalFiVTBzZnJvd1N5cWFNaUtBUk5UenZsdGh5X0d2YV9YVGZfeV9IM3NwOGZhUFc4WENfczllVGRILUE3dEo2OUREYVlPbkdLY2ZwSVBSUWtKdk5qelRr0gG0AUFVX3lxTE5ENHZWTjYyRW5rLV9WMEVjNTBQQ1BGVG90SXBERXlnX091NER1N0o4RUxMUVN0a1FVODJXeWpMSTRDQ2FEY3lkaVBlZGtoMW5GNktjY2dFamdPZm5qZ3NzVTByZlQxSnIzbFZSNm5WWmxxdWluTDkwQVFfcXRGdlhFN0xNc0ZYS3l0NnZPcFBqZTFBcllaa2xiS2t6SzBtVWQ0c2djTFA0aUtxQVl0S2ZDMno0TQ?oc=5",
-       "publisher": "Fox News",
-       "date": "2026-12-28"
+       "title": "Xeris schedules webinar to detail XP-8121 Phase 3 program",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc1VBOHFKcXZ6VDlvcXowZHMyZGRFMjR3NjUzS29LN1duMHZPSE43LV9OYlBCUDJSUHM5aFRncmVycVNndzhPVXBaNGNRMXFPMmFCYUxCMHlxVlhzc0RiMDJqSTdINmZqdVRkSE9MaFM2OEtENGlpMGdkWEVWZEYza0lHTVltVGJrLWtjZ1psRzI1cWw2YUNIWmhaWDN0WWRESV9LMkdSUElkckcxRndhYQ?oc=5",
+       "publisher": "scanx.trade",
+       "date": "2026-12-30"
       }
      ],
-     "headlines": 27,
+     "headlines": 8,
      "filings": 0
     },
     "insider": {
      "buys": 0,
      "buy_value": 0,
-     "sells": 1,
-     "sell_value": 350609,
+     "sells": 7,
+     "sell_value": 1597145,
      "score": 0,
      "note": null,
      "source": "SEC"
     }
    },
-   "team_score": 66,
+   "team_score": 50,
    "team_verdict": "Worth a look"
   },
   {
@@ -2491,20 +2193,19 @@
    "reasons": [
     "At or breaking through its 52-week high",
     "Uptrend intact: above both its 50-day and 200-day averages",
-    "Momentum: up 16% over the past month"
+    "Momentum: up 17% over the past month"
    ],
    "risks": [
     "Little or no analyst coverage, so there is no consensus to lean on",
     "Small cap ($873M): moves fast both ways and can be thinly traded"
    ],
    "projection": null,
-   "daily_swing": 3.47,
-   "ret_5d": 6.7839,
-   "ret_20d": 15.7407,
-   "ret_60d": 11.5463,
+   "daily_swing": 3.45,
+   "ret_5d": 7.2755,
+   "ret_20d": 17.408,
+   "ret_60d": 15.3296,
    "earnings": null,
    "spark": [
-    17.75,
     17.31,
     17.09,
     16.83,
@@ -2533,7 +2234,8 @@
     19.99,
     20.49,
     21.33,
-    21.25
+    21.25,
+    21.38
    ],
    "news": [
     {
@@ -2547,24 +2249,25 @@
      "publisher": "Motley Fool"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ASC",
    "team": {
     "chart": {
      "view": "bullish",
-     "score": 1,
+     "score": 2,
      "notes": [
-      "Uptrend: price is above its 20-day and 50-day averages"
+      "Uptrend: price is above its 20-day and 50-day averages",
+      "Breaking out above its 3-month high of $21.33"
      ],
-     "rsi": 68.3,
+     "rsi": 69.0,
      "support": 16.59,
-     "resistance": 21.33,
-     "room_to_resistance_pct": 0.4
+     "resistance": null,
+     "room_to_resistance_pct": null
     },
     "scout": {
      "score": 0,
      "catalysts": [],
-     "headlines": 10,
+     "headlines": 8,
      "filings": 0
     },
     "insider": {
@@ -2577,8 +2280,244 @@
      "source": "SEC"
     }
    },
-   "team_score": 42,
+   "team_score": 50,
+   "team_verdict": "Worth a look"
+  },
+  {
+   "symbol": "GEN",
+   "name": "Gen Digital Inc.",
+   "sector": "Technology",
+   "industry": "Software - Infrastructure",
+   "price": 34.59,
+   "move_pct": 0.24,
+   "move_label": "day + after-hours",
+   "rel_volume": 0.86,
+   "market_cap": 20521420800.0,
+   "score": 33,
+   "confidence": "Speculative",
+   "risk": "Moderate",
+   "reasons": [
+    "At or breaking through its 52-week high",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "Momentum: up 10% over the past month"
+   ],
+   "risks": [
+    "Already 2% above the average analyst target"
+   ],
+   "projection": {
+    "target_low": 25.0,
+    "target_mean": 33.808,
+    "target_high": 46.0,
+    "bear": -27.7,
+    "base": -2.3,
+    "bull": 33.0,
+    "analysts": 10,
+    "rating": "buy",
+    "rating_mean": 2.1818
+   },
+   "daily_swing": 2.14,
+   "ret_5d": 7.3224,
+   "ret_20d": 9.9841,
+   "ret_60d": 52.3369,
+   "earnings": null,
+   "spark": [
+    30.47,
+    30.15,
+    29.19,
+    30.04,
+    29.95,
+    30.17,
+    30.47,
+    30.0,
+    30.45,
+    31.45,
+    31.32,
+    32.27,
+    31.55,
+    32.81,
+    32.66,
+    31.83,
+    31.32,
+    31.0,
+    30.64,
+    30.37,
+    30.85,
+    32.0,
+    32.26,
+    32.49,
+    32.23,
+    32.82,
+    32.56,
+    33.33,
+    34.86,
+    34.59
+   ],
+   "news": [
+    {
+     "title": "Infleqtion Stock's Risk Is Its Price, Not Its Cash",
+     "url": "https://www.trefis.com/stock/infq/articles/640801/infleqtion-stock-s-risk-is-its-price-not-its-cash/2026-12-31",
+     "publisher": "Trefis"
+    },
+    {
+     "title": "Is Gen Digital Stock Still Saying The Same Thing?",
+     "url": "https://www.trefis.com/stock/gen/articles/640621/is-gen-digital-stock-still-saying-the-same-thing/2026-12-31",
+     "publisher": "Trefis"
+    }
+   ],
+   "streak": 2,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=GEN",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 68.9,
+     "support": 30.37,
+     "resistance": 34.86,
+     "room_to_resistance_pct": 0.8
+    },
+    "scout": {
+     "score": 1,
+     "catalysts": [
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Gen Digital Inc. stock outperforms competitors on strong trading day",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVUdlNXF0QXRxNko1QkxHSWQ0QlRZLU90a2tfd0Vjck05dk1vOW5peFZtWks0VjFCQ1N6ODBid1BjcWhIYUIwdHQ1NEpSWmFrMEwyVERRclhZMGlva0Rxd1FmNDdDbWM2dVdwMlVrcV9CTlo1enN5YzRJUnNURGwxNWs5Y1M2cWc5aUhIMDBVZGlyUkxsVjE5aTRkcm1hUU9jNzlrajh3dXpsekx4dzhseUJYVUd4ZFQ5dUlJY1VaQzJCdHlHTFE?oc=5",
+       "publisher": "MarketWatch",
+       "date": "2026-12-30"
+      }
+     ],
+     "headlines": 27,
+     "filings": 0
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 5,
+     "sell_value": 12400153,
+     "score": -1,
+     "note": "Insiders sold $12,400,153 in the last 60 days (often routine, but worth knowing)",
+     "source": "SEC"
+    }
+   },
+   "team_score": 47,
    "team_verdict": "Weak"
+  },
+  {
+   "symbol": "CMBT",
+   "name": "CMB.TECH NV",
+   "sector": "Energy",
+   "industry": "Oil & Gas Midstream",
+   "price": 21.86,
+   "move_pct": 0.18,
+   "move_label": "today",
+   "rel_volume": 0.45,
+   "market_cap": 6343111168.0,
+   "score": 33,
+   "confidence": "Speculative",
+   "risk": "Moderate",
+   "reasons": [
+    "At or breaking through its 52-week high",
+    "Uptrend intact: above both its 50-day and 200-day averages",
+    "Momentum: up 22% over the past month"
+   ],
+   "risks": [],
+   "projection": {
+    "target_low": 20.0,
+    "target_mean": 22.55,
+    "target_high": 24.7,
+    "bear": -8.5,
+    "base": 3.2,
+    "bull": 13.0,
+    "analysts": 4,
+    "rating": "none",
+    "rating_mean": null
+   },
+   "daily_swing": 2.92,
+   "ret_5d": 6.5822,
+   "ret_20d": 22.094,
+   "ret_60d": 18.9047,
+   "earnings": null,
+   "spark": [
+    16.07,
+    15.75,
+    15.57,
+    16.27,
+    16.96,
+    17.13,
+    17.22,
+    17.57,
+    17.88,
+    17.9,
+    17.93,
+    18.26,
+    18.9,
+    20.11,
+    19.29,
+    19.17,
+    18.5,
+    17.57,
+    17.5,
+    18.06,
+    18.75,
+    19.51,
+    20.07,
+    20.41,
+    20.51,
+    20.54,
+    20.83,
+    21.71,
+    21.82,
+    21.86
+   ],
+   "news": [
+    {
+     "title": "Cmb.Tech: 3 Key Takeaways for Long-Term Investors",
+     "url": "https://www.fool.com/earnings/takeaways/2026/12/14/cmbtech-3-key-takeaways-for-long-term-investors/",
+     "publisher": "Motley Fool"
+    },
+    {
+     "title": "This Shipping Stock Eyes Fresh Entry, Tests Support Amid 90% Rally",
+     "url": "https://www.investors.com/stock-lists/stock-spotlight/shipping-stock-cmb-tech-smbt-eyes-entry-tests-support-rally/?src=A00220&yptr=yahoo",
+     "publisher": "Investor's Business Daily"
+    }
+   ],
+   "streak": 0,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CMBT",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 2,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages",
+      "Breaking out above its 3-month high of $21.82"
+     ],
+     "rsi": 74.6,
+     "support": 17.5,
+     "resistance": null,
+     "room_to_resistance_pct": null
+    },
+    "scout": {
+     "score": 0,
+     "catalysts": [],
+     "headlines": 9,
+     "filings": 0
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 0,
+     "sell_value": 0,
+     "score": 0,
+     "note": null,
+     "source": "SEC"
+    }
+   },
+   "team_score": 50,
+   "team_verdict": "Worth a look"
   }
  ],
  "core": [
@@ -2600,7 +2539,7 @@
     "Earnings growing 80% year over year",
     "Revenue growing 21% year over year",
     "In a steady uptrend, above its 50-day and 200-day averages",
-    "Up 34% over the past three months"
+    "Up 30% over the past three months"
    ],
    "risks": [],
    "projection": {
@@ -2614,13 +2553,12 @@
     "rating": "strong buy",
     "rating_mean": 1.125
    },
-   "daily_swing": 2.79,
-   "ret_5d": 3.6351,
-   "ret_20d": 1.6263,
-   "ret_60d": 33.7402,
+   "daily_swing": 2.38,
+   "ret_5d": -2.0232,
+   "ret_20d": -6.3816,
+   "ret_60d": 29.7694,
    "earnings": null,
    "spark": [
-    220.12,
     230.09,
     216.8,
     212.64,
@@ -2649,7 +2587,8 @@
     245.93,
     248.53,
     247.06,
-    244.33
+    244.33,
+    239.71
    ],
    "news": [
     {
@@ -2672,22 +2611,14 @@
      "notes": [
       "No strong chart signal either way"
      ],
-     "rsi": 52.7,
+     "rsi": 48.9,
      "support": 235.76,
      "resistance": 264.23,
-     "room_to_resistance_pct": 8.1
+     "room_to_resistance_pct": 10.2
     },
     "scout": {
      "score": 2,
      "catalysts": [
-      {
-       "kind": "FDA / approval",
-       "weight": 2,
-       "title": "SharkNinja LED Masks Face FDA Evaluation Over Safety Concerns",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUnM0aHNUZFJxaGx1Mk8tRDdHQmJTYkRwZUxSSy1HLVNiVHVqRUZrb2tCYko0TDlsenZmOTQ4clZUTzhOdGQwZ0ctZmVMZTRITXJuZ1VlSmw4cFpzcE8zU2RmWHNXRVh3dHN3eXFlZFpwZGJsU0hGLUxlN043eDA2MV9YVVkwSk9wQ2FqUnBfWTNpQXJjTmRvQ2NWa1g0RE1Vdm42SlVqUDlDZF9R?oc=5",
-       "publisher": "WSJ",
-       "date": "2026-12-22"
-      },
       {
        "kind": "FDA / approval",
        "weight": 2,
@@ -2707,10 +2638,18 @@
       {
        "kind": "FDA / approval",
        "weight": 2,
-       "title": "SharkNinja Stock Slides on FDA Safety Concerns. It Could Be a Buying Opportunity.",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4eDh1YnVNc09TdGxQVFBXZkp3aFQwcVNVODJ3Tm5TTWN4RVZ2RjJXZ0d0b1Q2UFI2WkJaZkI0Tko0cDFxbDJmdVkwbEtDRktlanptVjB4UFBEU2VLVkxfcEhaTW5uN1QyLUhTWldnbw?oc=5",
-       "publisher": "Barron's",
-       "date": "2026-12-22"
+       "title": "SharkNinja Stock Rebounds From FDA Probe Into CryoGlow Masks",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOUdUT3pWVE5ENlkxT2hXbmE4VDNUTUNEekg3SDctc3ZSM0FlSFZuM01hdVE1blA0akg5RXBBVGp5R2drc3NxeFdSRVVKNS1wbzRVb3haSjJKWEdiMVJyYllWcHN1b1FMS3N5Mjd5eTFBUTZWQzVHamczdDZLRTdlT3hYM2pCUmlLV1Rrd2taQkpCQVRSc3dMeQ?oc=5",
+       "publisher": "Investor's Business Daily",
+       "date": "2026-12-23"
+      },
+      {
+       "kind": "FDA / approval",
+       "weight": 2,
+       "title": "SharkNinja stays a buy despite FDA probe, says Stifel's Michael Montani",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdVFqYkpqYzVKaUdSMEFRXzBqdXFOSlcyOFZ0WGhoczJvbC1OTVd6dURMZEVtYzc1bTN5RjdLV3g5Y3oxd1VfN0V6dkhPM1Fwc0V3MTNlalUwMUQ5d01wcGhNUnpobjB6NE1qeDRIRVJzazh3N0lqNkROUkt0VUxhSmoyLTRCdGhnSnFEMW4yaWI0aUFKMGFFajQ4dFBicmxsenpwMHUtbE1mQU5ZZG1NWkFR?oc=5",
+       "publisher": "CNBC",
+       "date": "2026-12-23"
       }
      ],
      "headlines": 27,
@@ -2737,7 +2676,7 @@
    "price": 73.55,
    "move_pct": -0.85,
    "move_label": "today",
-   "rel_volume": 1.4,
+   "rel_volume": 1.38,
    "market_cap": 41769472000.0,
    "score": 72,
    "confidence": "High",
@@ -2747,7 +2686,7 @@
     "Earnings growing 67% year over year",
     "Revenue growing 22% year over year",
     "In a steady uptrend, above its 50-day and 200-day averages",
-    "Up 17% over the past three months"
+    "Up 18% over the past three months"
    ],
    "risks": [],
    "projection": {
@@ -2761,13 +2700,12 @@
     "rating": "buy",
     "rating_mean": 1.6818
    },
-   "daily_swing": 1.5,
-   "ret_5d": 1.4635,
-   "ret_20d": 9.0081,
-   "ret_60d": 17.1325,
+   "daily_swing": 1.53,
+   "ret_5d": 1.058,
+   "ret_20d": 8.1777,
+   "ret_60d": 18.4762,
    "earnings": null,
    "spark": [
-    66.66,
     65.63,
     63.72,
     62.91,
@@ -2796,7 +2734,8 @@
     74.13,
     73.84,
     74.25,
-    74.18
+    74.18,
+    73.55
    ],
    "news": [
     {
@@ -2810,7 +2749,7 @@
      "publisher": "TIKR"
     }
    ],
-   "streak": 7,
+   "streak": 8,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=FOXA",
    "team": {
     "chart": {
@@ -2819,10 +2758,10 @@
      "notes": [
       "Uptrend: price is above its 20-day and 50-day averages"
      ],
-     "rsi": 68.3,
+     "rsi": 64.5,
      "support": 67.13,
      "resistance": 74.25,
-     "room_to_resistance_pct": 0.1
+     "room_to_resistance_pct": 1.0
     },
     "scout": {
      "score": 2,
@@ -2834,14 +2773,6 @@
        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSTVsVXdNWjBUV3ZubXB1dy1NVzAydlktT2ZqNXd5OWJqblN6bjd0d2gyVkFJU3BvSDFQTUJteEVOdFRCNjhuQV9LU0pybHdRMnJvdWcwNl9LT1N1TGZOV255aWpyYzRiTE1kelZvbU5aZk9Ka2g4UDRRei13d091bE91ZHZzYXliRXR4TEYzazBIekVqRERIdDZKYk1fYlpNMDhUSlRXbWY?oc=5",
        "publisher": "Ars Technica",
        "date": "2026-12-23"
-      },
-      {
-       "kind": "Trouble",
-       "weight": -2,
-       "title": "Federal judge tosses lawsuit seeking to block Trump's Miami presidential library",
-       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ3dUd3h1VmNBUG9DWVpManE4Z01tckRVaU9POXhuNXIwckIxWTJhM0xBYkpORW1tSXdORG1NZm5na2hhako5UFRnRV9xMkkyY05rd2Z6VFJMRS15VER2b2pZZWYwMzRvLTFVVVhWMDV4VEFmMWNxQ0gyV05mdWJCSndxZTNDaW1oUVU00gGQAUFVX3lxTE53QjF4OTRMQm9PY0Q2ZnRhTTRialVlN0JaYk5SQnpXeWFKajFKMC0wenRQUThXZmFHLWR2WV9XTDN1TVpIN3VTeFl1Qmo4bnMtelBBQWx4U3QzSFdGdjk1NUY4aW9PYXFQeHhEQ2h1dHVOQ1ZlZEx3QkM4SjhRSElYX3cycVh3bDlqUzZkWDRXWQ?oc=5",
-       "publisher": "Fox News",
-       "date": "2026-12-24"
       },
       {
        "kind": "Takeover",
@@ -2877,129 +2808,6 @@
    "team_verdict": "Strong"
   },
   {
-   "symbol": "ANET",
-   "name": "Arista Networks, Inc.",
-   "sector": "Technology",
-   "industry": "Computer Hardware",
-   "price": 228.02,
-   "move_pct": -2.24,
-   "move_label": "today",
-   "rel_volume": 0.62,
-   "market_cap": 288081018880.0,
-   "score": 70,
-   "confidence": "High",
-   "risk": "Moderate",
-   "reasons": [
-    "29 analysts rate it 'strong buy' with 10% average upside (target $249.65)",
-    "Earnings growing 82% year over year",
-    "Revenue growing 58% year over year",
-    "In a steady uptrend, above its 50-day and 200-day averages",
-    "Up 13% over the past three months"
-   ],
-   "risks": [],
-   "projection": {
-    "target_low": 201.73,
-    "target_mean": 249.6466,
-    "target_high": 305.0,
-    "bear": -11.5,
-    "base": 9.5,
-    "bull": 33.8,
-    "analysts": 29,
-    "rating": "strong buy",
-    "rating_mean": 1.3
-   },
-   "daily_swing": 2.8,
-   "ret_5d": 3.0667,
-   "ret_20d": 19.1763,
-   "ret_60d": 12.7308,
-   "earnings": null,
-   "spark": [
-    186.42,
-    193.94,
-    189.59,
-    167.62,
-    178.31,
-    168.56,
-    163.99,
-    174.73,
-    182.13,
-    195.71,
-    198.88,
-    201.15,
-    196.05,
-    191.2,
-    193.62,
-    195.0,
-    188.07,
-    189.56,
-    189.23,
-    190.48,
-    204.11,
-    219.67,
-    226.2,
-    230.67,
-    226.3,
-    231.83,
-    234.54,
-    234.69,
-    232.72,
-    233.24
-   ],
-   "news": [
-    {
-     "title": "Arista Networks (ANET) Dips More Than Broader Market: What You Should Know",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-dips-more-214504756.html",
-     "publisher": "Zacks"
-    },
-    {
-     "title": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans \u201cat Building Businesses\u201d Before Zuckerberg Testifies",
-     "url": "https://www.tikr.com/blog/bad-timing-for-meta-its-ai-chief-says-ai-will-beat-humans-at-building-businesses-before-zuckerberg-testifies?ref=yahoofinance&tlnk=yf-261231-m9cxr2m4",
-     "publisher": "TIKR"
-    }
-   ],
-   "streak": 10,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ANET",
-   "team": {
-    "chart": {
-     "view": "bullish",
-     "score": 1,
-     "notes": [
-      "Uptrend: price is above its 20-day and 50-day averages"
-     ],
-     "rsi": 67.9,
-     "support": 188.07,
-     "resistance": 234.69,
-     "room_to_resistance_pct": 0.6
-    },
-    "scout": {
-     "score": 1,
-     "catalysts": [
-      {
-       "kind": "Upgrade",
-       "weight": 1,
-       "title": "Arista Networks Inc. stock outperforms competitors on strong trading day",
-       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUWJ6a0MyaHNZTlYxZHdsQTR0M0ZCSmRrb09icGtzbU9fbnM3TUljU0xKb3BoQ2J0RlVUMm8tckxHUUZpcmhRbnBoTFVpSkhNY0wxTlo3ZzVQYW91ZzE4NjVxc2VQSndDakVEay1kbHdHTFVQYVZNSktiODZaVzd4UW9TTEQ1RUlVU0R0SHpWLVBpcWtZeUJITXRpcWhBQTdjMFBSeW1wbHRtTW9pRW4zUjlPclVycTFlRHJFQ1RsNk1sUHRabVBZdFlDMA?oc=5",
-       "publisher": "MarketWatch",
-       "date": "2026-12-23"
-      }
-     ],
-     "headlines": 27,
-     "filings": 0
-    },
-    "insider": {
-     "buys": 0,
-     "buy_value": 0,
-     "sells": 39,
-     "sell_value": 69344213,
-     "score": -1,
-     "note": "Insiders sold $69,344,213 in the last 60 days (often routine, but worth knowing)",
-     "source": "SEC"
-    }
-   },
-   "team_score": 84,
-   "team_verdict": "Strong"
-  },
-  {
    "symbol": "DIS",
    "name": "Walt Disney Company (The)",
    "sector": "Communication Services",
@@ -3017,7 +2825,7 @@
     "Earnings growing 107% year over year",
     "Revenue growing 16% year over year",
     "In a steady uptrend, above its 50-day and 200-day averages",
-    "Up 31% over the past three months"
+    "Up 29% over the past three months"
    ],
    "risks": [],
    "projection": {
@@ -3031,13 +2839,12 @@
     "rating": "buy",
     "rating_mean": 1.5588
    },
-   "daily_swing": 1.2,
-   "ret_5d": 2.0507,
-   "ret_20d": 3.7622,
-   "ret_60d": 31.1724,
+   "daily_swing": 1.24,
+   "ret_5d": -1.3488,
+   "ret_20d": 2.1349,
+   "ret_60d": 28.9572,
    "earnings": null,
    "spark": [
-    116.04,
     121.42,
     119.32,
     117.07,
@@ -3066,21 +2873,22 @@
     136.27,
     135.3,
     135.5,
-    134.86
+    134.86,
+    133.12
    ],
    "news": [
     {
-     "title": "Walt Disney (DIS) Falls More Steeply Than Broader Market: What Investors Need to Know",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-falls-more-214505046.html",
-     "publisher": "Zacks"
+     "title": "My Top 5 Stocks to Buy for 2027 Include Only 1 Tech Stock",
+     "url": "https://www.fool.com/investing/2027/01/01/my-top-5-stocks-to-buy-for-2027-include-only-1-tech-stock/",
+     "publisher": "Motley Fool"
     },
     {
-     "title": "Walt Disney Has Modest Upside Left After Its Run",
-     "url": "https://www.trefis.com/stock/dis/articles/640616/walt-disney-has-modest-upside-left-after-its-run/2026-12-31",
-     "publisher": "Trefis"
+     "title": "Disney (DIS) Stock Could Trade Near Fair Value After News",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/disney-dis-stock-could-trade-042012860.html",
+     "publisher": "Simply Wall St."
     }
    ],
-   "streak": 9,
+   "streak": 10,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=DIS",
    "team": {
     "chart": {
@@ -3089,23 +2897,14 @@
      "notes": [
       "Uptrend: price is above its 20-day and 50-day averages"
      ],
-     "rsi": 66.7,
+     "rsi": 60.7,
      "support": 126.24,
      "resistance": 136.27,
-     "room_to_resistance_pct": 1.0
+     "room_to_resistance_pct": 2.4
     },
     "scout": {
-     "score": -2,
-     "catalysts": [
-      {
-       "kind": "Trouble",
-       "weight": -2,
-       "title": "Miss Piggy Pez Dispenser Available at Walt Disney World",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOG4wSlItNDBQeHFJX2U0MHdnYVJaSXZoWnFxSU5iN1ZGRVFuUVhOV0d3OWdoSWJPTkRSZE5LVTNhdW9nUmlpcU5HQ0xkM3g1UlNCN2hBTk5mVzRjVUJ1aWszMV9lUlZnYWZyNDVOal9HQnYzNy1ucGJ6Y0dkSUl4NjRvWWFGa0VEdEE?oc=5",
-       "publisher": "WDW News Today",
-       "date": "2026-12-25"
-      }
-     ],
+     "score": 0,
+     "catalysts": [],
      "headlines": 27,
      "filings": 0
     },
@@ -3119,130 +2918,7 @@
      "source": "SEC"
     }
    },
-   "team_score": 64,
-   "team_verdict": "Skip"
-  },
-  {
-   "symbol": "CPAY",
-   "name": "Corpay, Inc.",
-   "sector": "Technology",
-   "industry": "Software - Infrastructure",
-   "price": 461.87,
-   "move_pct": -0.82,
-   "move_label": "today",
-   "rel_volume": 0.53,
-   "market_cap": 29546668032.0,
-   "score": 70,
-   "confidence": "High",
-   "risk": "Moderate",
-   "reasons": [
-    "18 analysts rate it 'buy' with 12% average upside (target $515.94)",
-    "Earnings growing 45% year over year",
-    "Revenue growing 18% year over year",
-    "In a steady uptrend, above its 50-day and 200-day averages",
-    "Up 16% over the past three months"
-   ],
-   "risks": [],
-   "projection": {
-    "target_low": 460.0,
-    "target_mean": 515.9445,
-    "target_high": 586.0,
-    "bear": -0.4,
-    "base": 11.7,
-    "bull": 26.9,
-    "analysts": 18,
-    "rating": "buy",
-    "rating_mean": 1.6316
-   },
-   "daily_swing": 1.82,
-   "ret_5d": 0.3469,
-   "ret_20d": 3.7124,
-   "ret_60d": 15.929,
-   "earnings": null,
-   "spark": [
-    452.31,
-    455.22,
-    434.29,
-    429.84,
-    439.61,
-    447.91,
-    454.33,
-    458.3,
-    453.1,
-    449.04,
-    462.97,
-    463.55,
-    465.63,
-    464.62,
-    462.34,
-    460.93,
-    447.43,
-    436.07,
-    434.78,
-    432.73,
-    450.02,
-    462.51,
-    471.49,
-    458.63,
-    464.1,
-    465.88,
-    470.85,
-    470.14,
-    468.93,
-    465.71
-   ],
-   "news": [
-    {
-     "title": "3 Digital Payments Stocks in Focus as Stablecoin Rules Reach Mainstream Finance",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/3-digital-payments-stocks-focus-020751876.html",
-     "publisher": "Simply Wall St."
-    },
-    {
-     "title": "Corpay Stock Rises 40.4% in 6 Months: Should You Buy, Sell or Hold ?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/corpay-stock-rises-40-4-140100861.html",
-     "publisher": "Zacks"
-    }
-   ],
-   "streak": 10,
-   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CPAY",
-   "team": {
-    "chart": {
-     "view": "bullish",
-     "score": 1,
-     "notes": [
-      "Uptrend: price is above its 20-day and 50-day averages"
-     ],
-     "rsi": 56.7,
-     "support": 432.73,
-     "resistance": 471.49,
-     "room_to_resistance_pct": 1.2
-    },
-    "scout": {
-     "score": 1,
-     "catalysts": [
-      {
-       "kind": "Deal / contract",
-       "weight": 1,
-       "title": "Corpay Cross-Border and WTA extend international payments partnership",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX2pxZktOc2NQcmhQWGhJQjFXVTNxSzQxU2RxU2xnRll5Ym0tUWRyczJvQkF2R2NIVVJJT2hpVzhtaHJ2SkhVTm5qYUk5RmE2cTVJSnFxTy1qQXE3eXR0LWlfemtVQkhMUHNqVjduTGt0UDl1d1V0NTJMRHd1cWpJT3ZtWkZtNF8xTnlGbGM3dDRhV2I2UG9LZlJ5T0lTdG5jODhnN1FGRFBkQQ?oc=5",
-       "publisher": "The Paypers",
-       "date": "2026-12-22"
-      }
-     ],
-     "headlines": 27,
-     "filings": 0
-    },
-    "insider": {
-     "buys": 0,
-     "buy_value": 0,
-     "sells": 11,
-     "sell_value": 85286005,
-     "score": -1,
-     "note": "Insiders sold $85,286,005 in the last 60 days (often routine, but worth knowing)",
-     "source": "SEC"
-    }
-   },
-   "team_score": 84,
+   "team_score": 79,
    "team_verdict": "Strong"
   },
   {
@@ -3262,7 +2938,7 @@
     "28 analysts rate it 'strong buy' with 20% average upside (target $63.14)",
     "Revenue growing 32% year over year",
     "In a steady uptrend, above its 50-day and 200-day averages",
-    "Up 16% over the past three months",
+    "Up 17% over the past three months",
     "Reasonably priced at 20x next year's earnings"
    ],
    "risks": [],
@@ -3277,13 +2953,12 @@
     "rating": "strong buy",
     "rating_mean": 1.4138
    },
-   "daily_swing": 3.72,
-   "ret_5d": 3.301,
-   "ret_20d": -0.7648,
-   "ret_60d": 16.4623,
+   "daily_swing": 3.71,
+   "ret_5d": 2.6664,
+   "ret_20d": -0.5842,
+   "ret_60d": 17.3526,
    "earnings": null,
    "spark": [
-    50.36,
     48.96,
     46.7,
     44.75,
@@ -3312,18 +2987,19 @@
     53.49,
     53.79,
     53.56,
-    53.2
+    53.2,
+    52.75
    ],
    "news": [
+    {
+     "title": "AppLovin vs. Reddit: A Look at Which Growth Stock Is a Better Buy for 2027",
+     "url": "https://www.fool.com/coverage/better-buy/2027/01/01/applovin-vs-reddit-a-look-at-which-growth-stock-is-a-better-buy-for-2027/",
+     "publisher": "Motley Fool"
+    },
     {
      "title": "You Didn't Miss Clear Signs Before AppLovin's Run",
      "url": "https://www.trefis.com/stock/app/articles/640622/you-didn-t-miss-clear-signs-before-applovin-s-run/2026-12-31",
      "publisher": "Trefis"
-    },
-    {
-     "title": "Unity Software (U) Upgraded to Strong Buy: Here's Why",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/unity-software-u-upgraded-strong-160004999.html",
-     "publisher": "Zacks"
     }
    ],
    "streak": 10,
@@ -3335,13 +3011,13 @@
      "notes": [
       "Uptrend: price is above its 20-day and 50-day averages"
      ],
-     "rsi": 56.7,
+     "rsi": 55.3,
      "support": 46.43,
      "resistance": 54.15,
-     "room_to_resistance_pct": 1.8
+     "room_to_resistance_pct": 2.7
     },
     "scout": {
-     "score": 2,
+     "score": 1,
      "catalysts": [
       {
        "kind": "Upgrade",
@@ -3350,14 +3026,6 @@
        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM0RKSDVEaXNQNUtVdC1jLW80LTZYOXNrOHZzNDliZGRvN1lsZEx1YnozTGlUM21PWE5aYUJEcUVaMDZ3T2tEZDlYaU9DeDE3YmU3Z1NKcnRQQm9rb00wY3VWM3hoUUZnQ3NlZmJMcEZoN21OeHd0VEFGcjMzYXBYdnBnWXlBSVRsNFg5WUdxMTNmU0hPSUdhUEdobHNYdw?oc=5",
        "publisher": "Yahoo Finance",
        "date": "2026-12-29"
-      },
-      {
-       "kind": "Upgrade",
-       "weight": 1,
-       "title": "Unity Software (U) Upgraded to Strong Buy: Here's Why",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/unity-software-u-upgraded-strong-160004999.html",
-       "publisher": "Zacks",
-       "date": null
       }
      ],
      "headlines": 27,
@@ -3373,7 +3041,251 @@
      "source": "SEC"
     }
    },
-   "team_score": 90,
+   "team_score": 83,
+   "team_verdict": "Strong"
+  },
+  {
+   "symbol": "CPAY",
+   "name": "Corpay, Inc.",
+   "sector": "Technology",
+   "industry": "Software - Infrastructure",
+   "price": 461.87,
+   "move_pct": -0.82,
+   "move_label": "today",
+   "rel_volume": 0.53,
+   "market_cap": 29546668032.0,
+   "score": 69,
+   "confidence": "Medium",
+   "risk": "Moderate",
+   "reasons": [
+    "18 analysts rate it 'buy' with 12% average upside (target $515.94)",
+    "Earnings growing 45% year over year",
+    "Revenue growing 18% year over year",
+    "In a steady uptrend, above its 50-day and 200-day averages",
+    "Up 14% over the past three months"
+   ],
+   "risks": [],
+   "projection": {
+    "target_low": 460.0,
+    "target_mean": 515.9445,
+    "target_high": 586.0,
+    "bear": -0.4,
+    "base": 11.7,
+    "bull": 26.9,
+    "analysts": 18,
+    "rating": "buy",
+    "rating_mean": 1.6316
+   },
+   "daily_swing": 1.7,
+   "ret_5d": -0.8607,
+   "ret_20d": -0.2376,
+   "ret_60d": 13.5402,
+   "earnings": null,
+   "spark": [
+    455.22,
+    434.29,
+    429.84,
+    439.61,
+    447.91,
+    454.33,
+    458.3,
+    453.1,
+    449.04,
+    462.97,
+    463.55,
+    465.63,
+    464.62,
+    462.34,
+    460.93,
+    447.43,
+    436.07,
+    434.78,
+    432.73,
+    450.02,
+    462.51,
+    471.49,
+    458.63,
+    464.1,
+    465.88,
+    470.85,
+    470.14,
+    468.93,
+    465.71,
+    461.87
+   ],
+   "news": [
+    {
+     "title": "3 Digital Payments Stocks in Focus as Stablecoin Rules Reach Mainstream Finance",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/3-digital-payments-stocks-focus-020751876.html",
+     "publisher": "Simply Wall St."
+    },
+    {
+     "title": "Corpay Stock Rises 40.4% in 6 Months: Should You Buy, Sell or Hold ?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/corpay-stock-rises-40-4-140100861.html",
+     "publisher": "Zacks"
+    }
+   ],
+   "streak": 10,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=CPAY",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 54.0,
+     "support": 432.73,
+     "resistance": 471.49,
+     "room_to_resistance_pct": 2.1
+    },
+    "scout": {
+     "score": 0,
+     "catalysts": [],
+     "headlines": 27,
+     "filings": 0
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 11,
+     "sell_value": 85286005,
+     "score": -1,
+     "note": "Insiders sold $85,286,005 in the last 60 days (often routine, but worth knowing)",
+     "source": "SEC"
+    }
+   },
+   "team_score": 75,
+   "team_verdict": "Strong"
+  },
+  {
+   "symbol": "ANET",
+   "name": "Arista Networks, Inc.",
+   "sector": "Technology",
+   "industry": "Computer Hardware",
+   "price": 228.02,
+   "move_pct": -2.24,
+   "move_label": "today",
+   "rel_volume": 0.62,
+   "market_cap": 288081018880.0,
+   "score": 68,
+   "confidence": "Medium",
+   "risk": "Moderate",
+   "reasons": [
+    "29 analysts rate it 'strong buy' with 10% average upside (target $249.65)",
+    "Earnings growing 82% year over year",
+    "Revenue growing 58% year over year",
+    "In a steady uptrend, above its 50-day and 200-day averages"
+   ],
+   "risks": [],
+   "projection": {
+    "target_low": 201.73,
+    "target_mean": 249.6466,
+    "target_high": 305.0,
+    "bear": -11.5,
+    "base": 9.5,
+    "bull": 33.8,
+    "analysts": 29,
+    "rating": "strong buy",
+    "rating_mean": 1.3
+   },
+   "daily_swing": 2.88,
+   "ret_5d": -1.6434,
+   "ret_20d": 14.6521,
+   "ret_60d": 5.8785,
+   "earnings": null,
+   "spark": [
+    193.94,
+    189.59,
+    167.62,
+    178.31,
+    168.56,
+    163.99,
+    174.73,
+    182.13,
+    195.71,
+    198.88,
+    201.15,
+    196.05,
+    191.2,
+    193.62,
+    195.0,
+    188.07,
+    189.56,
+    189.23,
+    190.48,
+    204.11,
+    219.67,
+    226.2,
+    230.67,
+    226.3,
+    231.83,
+    234.54,
+    234.69,
+    232.72,
+    233.24,
+    228.02
+   ],
+   "news": [
+    {
+     "title": "Arista Networks (ANET) Dips More Than Broader Market: What You Should Know",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-dips-more-214504756.html",
+     "publisher": "Zacks"
+    },
+    {
+     "title": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans \u201cat Building Businesses\u201d Before Zuckerberg Testifies",
+     "url": "https://www.tikr.com/blog/bad-timing-for-meta-its-ai-chief-says-ai-will-beat-humans-at-building-businesses-before-zuckerberg-testifies?ref=yahoofinance&tlnk=yf-261231-m9cxr2m4",
+     "publisher": "TIKR"
+    }
+   ],
+   "streak": 10,
+   "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=ANET",
+   "team": {
+    "chart": {
+     "view": "bullish",
+     "score": 1,
+     "notes": [
+      "Uptrend: price is above its 20-day and 50-day averages"
+     ],
+     "rsi": 63.0,
+     "support": 188.07,
+     "resistance": 234.69,
+     "room_to_resistance_pct": 2.9
+    },
+    "scout": {
+     "score": 2,
+     "catalysts": [
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Arista Networks Inc. stock outperforms competitors on strong trading day",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUWJ6a0MyaHNZTlYxZHdsQTR0M0ZCSmRrb09icGtzbU9fbnM3TUljU0xKb3BoQ2J0RlVUMm8tckxHUUZpcmhRbnBoTFVpSkhNY0wxTlo3ZzVQYW91ZzE4NjVxc2VQSndDakVEay1kbHdHTFVQYVZNSktiODZaVzd4UW9TTEQ1RUlVU0R0SHpWLVBpcWtZeUJITXRpcWhBQTdjMFBSeW1wbHRtTW9pRW4zUjlPclVycTFlRHJFQ1RsNk1sUHRabVBZdFlDMA?oc=5",
+       "publisher": "MarketWatch",
+       "date": "2026-12-23"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Arista Networks Inc. stock outperforms competitors despite losses on the day",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSFc1MGgwUmhac1pHcTQ4M0RUalRMMWtSZXlUcGk2MjBYd2JDczRXbktFZHdVVVprYkVzZ3pva0hwR3VtZExjVVVlYWxLUXJFS1ZKaVF5NExsMVNTUlhrMm5YYXY1OXVMS0IyMjRBWXFNaXVLczYzSEFMLXFFeWJoM014Um9Mc1VFaWZ1TEN5UDFidkJacERvT1J5LXBqdXpWOEdPcDM0cy03ZFpHT1Z1X3VfRkI1eUFHMDZVODZtZFljczJvdUJ3Tk5YbVotUXlWZmVsaG1JeGF4TGFLQ3BNLXlMa3pkYlpB?oc=5",
+       "publisher": "MarketWatch",
+       "date": "2026-12-31"
+      }
+     ],
+     "headlines": 27,
+     "filings": 0
+    },
+    "insider": {
+     "buys": 0,
+     "buy_value": 0,
+     "sells": 39,
+     "sell_value": 69344213,
+     "score": -1,
+     "note": "Insiders sold $69,344,213 in the last 60 days (often routine, but worth knowing)",
+     "source": "SEC"
+    }
+   },
+   "team_score": 89,
    "team_verdict": "Strong"
   },
   {
@@ -3386,7 +3298,7 @@
    "move_label": "today",
    "rel_volume": 0.92,
    "market_cap": 26243614720.0,
-   "score": 67,
+   "score": 68,
    "confidence": "Medium",
    "risk": "Moderate",
    "reasons": [
@@ -3409,13 +3321,12 @@
     "rating": "buy",
     "rating_mean": 1.5185
    },
-   "daily_swing": 2.24,
-   "ret_5d": 3.0296,
-   "ret_20d": 10.0272,
-   "ret_60d": 5.0955,
+   "daily_swing": 2.22,
+   "ret_5d": 4.5157,
+   "ret_20d": 8.2909,
+   "ret_60d": 7.0196,
    "earnings": null,
    "spark": [
-    39.27,
     39.88,
     38.4,
     37.49,
@@ -3444,7 +3355,8 @@
     43.14,
     43.28,
     43.5,
-    44.55
+    44.55,
+    44.67
    ],
    "news": [
     {
@@ -3458,7 +3370,7 @@
      "publisher": "Insider Monkey"
     }
    ],
-   "streak": 1,
+   "streak": 2,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=IOT",
    "team": {
     "chart": {
@@ -3467,10 +3379,10 @@
      "notes": [
       "Uptrend: price is above its 20-day and 50-day averages"
      ],
-     "rsi": 62.7,
+     "rsi": 63.2,
      "support": 40.48,
      "resistance": 44.92,
-     "room_to_resistance_pct": 0.8
+     "room_to_resistance_pct": 0.6
     },
     "scout": {
      "score": 2,
@@ -3478,18 +3390,18 @@
       {
        "kind": "Upgrade",
        "weight": 1,
-       "title": "Samsara (IOT) Outperformed on Strong Top-Line Beat and Outlook Boost",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR2lNQ180WlZDRHhSRVJvOHhXcHQzMXRlb0ltUlY4aDV4TFl5NDFuNFgwUVJhckhwVDZiOEJMc0MyMHdXeHFBU3RSN25WaFNfdFFBam1wWG03eWd4VWpiZ2pCT0hkdkdHUDc4RlhmeHNKdzZXemFIVmdiakFEejRTX0FoZW5GbEpPdC10ajJTczdiSDk3RnZ0MmQ1VEZ5a2FENmc?oc=5",
-       "publisher": "Yahoo Finance",
-       "date": "2026-12-22"
-      },
-      {
-       "kind": "Upgrade",
-       "weight": 1,
        "title": "Samsara (IOT) Could Be 17% Below Fair Value As Analyst Upgrades Lift Interest",
        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdFhSX2toNU9sZU1Rb2wxQ1FseG1nbmpXdjRNNGI4TmJ5TXUybTZCYjl6STJRWjV2aFpkT2JyczRBdnl5V2otSU9hQ2RmSEJsNWJsRUZXY01iTGxvQXBZOTdNODVvbkdvS0RzVWl6dWl3a3NvbE1lOU5GQzE0UEtzUkk4UTBfZ19pLWRlSHhFQk13bE5pbzF0UGM0NUY1VWM2d0FGR3cxYkZHX3RYNk04MkxQNnBINUhLUVEtTTNlbkrSAcYBQVVfeXFMTVJBMnVVVWJKZ3lmdHFwNEhVNWpNMi1aOUhrVktFM2F5bWc5N0tUQ1BKQkUxNkVpTzBDSkFvMEg0OEJnbTBTcE45UVZ5ak9PdTV3ZWV2eWg0M0lSSzJaaEpac0V6XzIxZW1saDA3ZHVWcjZGTllyYk9IWUhtanJ5NV8xTllZUEd5bTJqT2dvclMtZ2dOWGoyT0dDVExNTzA2d3cxOW04U3F2MlRQMFRJNkhiWjhGQ0kwRS1za0Y0cXFkOXo2TWlB?oc=5",
        "publisher": "Simply Wall St",
        "date": "2026-12-25"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "Samsara (IOT) Outperformed on Strong Top-Line Beat and Outlook Boost",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/samsara-iot-outperformed-strong-top-144510334.html",
+       "publisher": "Insider Monkey",
+       "date": null
       }
      ],
      "headlines": 27,
@@ -3505,7 +3417,7 @@
      "source": "SEC"
     }
    },
-   "team_score": 88,
+   "team_score": 89,
    "team_verdict": "Strong"
   },
   {
@@ -3516,7 +3428,7 @@
    "price": 53.22,
    "move_pct": 0.13,
    "move_label": "today",
-   "rel_volume": 0.32,
+   "rel_volume": 0.33,
    "market_cap": 127811985408.0,
    "score": 67,
    "confidence": "Medium",
@@ -3540,13 +3452,12 @@
     "rating": "buy",
     "rating_mean": 1.8
    },
-   "daily_swing": 1.23,
-   "ret_5d": -0.0564,
-   "ret_20d": -1.9373,
-   "ret_60d": 34.5229,
+   "daily_swing": 1.21,
+   "ret_5d": -1.0965,
+   "ret_20d": -2.6167,
+   "ret_60d": 34.5298,
    "earnings": null,
    "spark": [
-    47.53,
     47.12,
     46.06,
     46.52,
@@ -3575,7 +3486,8 @@
     54.19,
     53.48,
     53.69,
-    53.15
+    53.15,
+    53.22
    ],
    "news": [
     {
@@ -3589,39 +3501,23 @@
      "publisher": "Simply Wall St."
     }
    ],
-   "streak": 1,
+   "streak": 2,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=SNY",
    "team": {
     "chart": {
-     "view": "neutral",
-     "score": 0,
+     "view": "bullish",
+     "score": 1,
      "notes": [
-      "No strong chart signal either way"
+      "Uptrend: price is above its 20-day and 50-day averages"
      ],
-     "rsi": 57.5,
+     "rsi": 57.9,
      "support": 51.56,
      "resistance": 54.65,
-     "room_to_resistance_pct": 2.8
+     "room_to_resistance_pct": 2.7
     },
     "scout": {
      "score": 2,
      "catalysts": [
-      {
-       "kind": "FDA / approval",
-       "weight": 2,
-       "title": "Sanofi's CABLIVI\u00ae approved in the US for aTTP/iTTP with or without plasma exchange in adults",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRHZyRW5HTkpVT21zWmMtdDhWY3paQS1aS21wWENURXRodWR4TTJ5NmtzYXp0bWNDOUhzUXUybDJ2SktaQWFMUmZWM3BvUngwTE5PaE9uYm8tV3diVmc5dHBvZ2JTdG1PNjN2YzV4dzBlNW1xOWw2UmhSazlJZjRKUVRaUHhIZnQ0MXNUdXU1Sm55M3Q4U3hfeg?oc=5",
-       "publisher": "Yahoo Finance",
-       "date": "2026-12-22"
-      },
-      {
-       "kind": "FDA / approval",
-       "weight": 2,
-       "title": "Weekly Recap: Sanofi plans largest proposed acquisition in over 20 years and FDA expands CABLIVI use",
-       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZXRUenM1R2l1d2tZNS1qTTkzOUx3WFc1VWZ6UWNwdTBEV3FwektnQWVOeVpDbUt0Mm9tYnVQRlphTXFsT2NTRlBfM3ZrOTRreWtRemFwVGYtSFZuMWl0SVZRdmk5dmUzWDFZRTZRaDJndjlXSUU2amRLVjRjalQ1SG1zdThQS2ZUajhwZVQ1V05BQl9VeUk1MU1zbDVlY2hocHVINVJkaVN5d1lWeHlUTk1DUGQyWHdOM0dnWk9Scnd3cmh5eUJGZThST1RZd0NiMTlSallUWHRKYTluZ041TENxRFZOajhHRy0wc2t4enhDWDA?oc=5",
-       "publisher": "TradingView",
-       "date": "2026-12-28"
-      },
       {
        "kind": "FDA / approval",
        "weight": 2,
@@ -3631,12 +3527,20 @@
        "date": "2026-12-27"
       },
       {
-       "kind": "FDA / approval",
+       "kind": "Takeover",
        "weight": 2,
-       "title": "Sanofi Says FDA Approves Cablivi For ATTP/ITTP In Adults With Or Without Plasma Exchange",
-       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbThPZXRNaWxfcVhaaHN2Vlk3S0dPNUlZMGVFRl9Oelh6WjRFRjlQeV9Vck4tSUM2VHhMQ0thaE9qNEVKSV9TbXZVXzdPZmpnZkowbGhoaDRPVUloZ2xuR1pKdHViS2FRNmtseFNNSDNOQmFqTDREQ25SVTRkWUZXNGxsM0E1SWRYcV9scjU0YUsyMTZ5OWY1RjB2eXdfOE1HZTRSM0I3U01ndHAzR2VrYWQ2NUhVV0tTdXQtTFNkQzVSUEhHS1FNNU5yMjBJTDZUZGNub2ZkUDVXbVN1S2RnQXg0blBoaWRGTFE4bU5zYw?oc=5",
+       "title": "Gujarat Themis Biosyn Revises Acquisition Completion Timeline Of Sanofi Products Portfolio To End Feb 2027",
+       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOVV9KalE5Vkc4ZkJKb2NnTUFHZmQ4blFYV1pnNXpheXpnV190SXgya1Vfak5RTGVlTlAwREVSVFZLZGF3cFJ5MXpYZldvaDRDdElTU3lDaXZKaTZPZkZaejR3aVZscktjOGV5X1VPRE5wbHk5WTQ1a2dqUTFXcmNOZXJoT2h4ZzRUd3RnYUo3T1VBdTFLUjV4R0U3SWx5cTNTa1dNSEFHczBHemNYelo0ZmNBbWdYdW8zWFhlZWpsSUdfdFRFNUNuUTZuOV9VV1c2SU9fT0RUQVBHNTR0UGhHelpPaFZ6WWIzN1BqNzhVaDF1SVBnc29pVGVDSWlyTlp3WmR3Z1JVRQ?oc=5",
        "publisher": "TradingView",
-       "date": "2026-12-22"
+       "date": "2026-12-31"
+      },
+      {
+       "kind": "Upgrade",
+       "weight": 1,
+       "title": "TD Cowen Maintains Sanofi(SNY.US) With Hold Rating, Raises Target Price to $62",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRjIxZUoyS2ZpM0Z3UlMxUjZoZXBINmNfN0xZZ3QtZVY5M1pER1BGNHhDMURaZTI3emplYi11MnlnQlh3N2tNblpVWklWS09QcTJvdk1YaWk5OE9HUjRDY3JxMTBYOG5mVnlTaTZfeVVrTHcyZEc1QlBjcGMyQWc2SjFHb2M4dzBPNDFaNEFEZG9Yd0FBSlNwenJvWHR3eTdqRUFYVkVRbXgyUQ?oc=5",
+       "publisher": "Moomoo",
+       "date": "2026-12-29"
       }
      ],
      "headlines": 27,
@@ -3652,7 +3556,7 @@
      "source": "SEC"
     }
    },
-   "team_score": 82,
+   "team_score": 91,
    "team_verdict": "Strong"
   },
   {
@@ -3671,7 +3575,7 @@
    "reasons": [
     "11 analysts rate it 'strong buy' with 29% average upside (target $68.05)",
     "Revenue growing 16% year over year",
-    "Up 38% over the past three months"
+    "Up 39% over the past three months"
    ],
    "risks": [
     "Earnings shrinking (-15% year over year)"
@@ -3687,13 +3591,12 @@
     "rating": "strong buy",
     "rating_mean": 1.4167
    },
-   "daily_swing": 2.12,
-   "ret_5d": 0.742,
-   "ret_20d": -7.4462,
-   "ret_60d": 37.604,
+   "daily_swing": 1.97,
+   "ret_5d": -0.1705,
+   "ret_20d": -10.5433,
+   "ret_60d": 39.3915,
    "earnings": null,
    "spark": [
-    51.96,
     50.97,
     51.35,
     50.6,
@@ -3722,7 +3625,8 @@
     53.05,
     53.17,
     53.06,
-    52.95
+    52.95,
+    52.69
    ],
    "news": [
     {
@@ -3736,7 +3640,7 @@
      "publisher": "TIKR"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=GMAB",
    "team": {
     "chart": {
@@ -3745,10 +3649,10 @@
      "notes": [
       "No strong chart signal either way"
      ],
-     "rsi": 48.1,
+     "rsi": 46.9,
      "support": 51.6,
      "resistance": 59.94,
-     "room_to_resistance_pct": 13.2
+     "room_to_resistance_pct": 13.8
     },
     "scout": {
      "score": -2,
@@ -3762,7 +3666,7 @@
        "date": null
       }
      ],
-     "headlines": 2,
+     "headlines": 3,
      "filings": 0
     },
     "insider": {
@@ -3795,7 +3699,7 @@
     "Earnings growing 36% year over year",
     "Revenue growing 36% year over year",
     "In a steady uptrend, above its 50-day and 200-day averages",
-    "Up 43% over the past three months",
+    "Up 39% over the past three months",
     "Reasonably priced at 14x next year's earnings"
    ],
    "risks": [
@@ -3812,13 +3716,12 @@
     "rating": "buy",
     "rating_mean": 1.7931
    },
-   "daily_swing": 1.24,
-   "ret_5d": 0.5871,
-   "ret_20d": 6.179,
-   "ret_60d": 43.0628,
+   "daily_swing": 1.2,
+   "ret_5d": -1.592,
+   "ret_20d": 2.8159,
+   "ret_60d": 39.1294,
    "earnings": null,
    "spark": [
-    956.78,
     944.57,
     922.4,
     920.69,
@@ -3847,33 +3750,34 @@
     1049.51,
     1040.0,
     1048.05,
-    1038.25
+    1038.25,
+    1026.73
    ],
    "news": [
+    {
+     "title": "Will Regeneron (REGN) Beat Estimates Again in Its Next Earnings Report?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/regeneron-regn-beat-estimates-again-161003567.html",
+     "publisher": "Zacks"
+    },
     {
      "title": "Beyond AI: Billionaires Are Backing These 5 Biotech Stocks",
      "url": "https://finance.yahoo.com/healthcare/articles/beyond-ai-billionaires-backing-5-203415930.html",
      "publisher": "Insider Monkey"
-    },
-    {
-     "title": "Where Could Regeneron Stock Be In A Year?",
-     "url": "https://www.trefis.com/stock/regn/articles/640219/where-could-regeneron-stock-be-in-a-year/2026-12-30",
-     "publisher": "Trefis"
     }
    ],
-   "streak": 6,
+   "streak": 7,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=REGN",
    "team": {
     "chart": {
-     "view": "bullish",
-     "score": 1,
+     "view": "neutral",
+     "score": 0,
      "notes": [
-      "Uptrend: price is above its 20-day and 50-day averages"
+      "No strong chart signal either way"
      ],
-     "rsi": 60.3,
-     "support": 977.83,
+     "rsi": 55.7,
+     "support": 998.61,
      "resistance": 1060.48,
-     "room_to_resistance_pct": 2.1
+     "room_to_resistance_pct": 3.3
     },
     "scout": {
      "score": 2,
@@ -3905,13 +3809,13 @@
       {
        "kind": "Trial results",
        "weight": 1,
-       "title": "Regeneron (REGN) Stock May Be 50% Undervalued On Phase 3 PNH Trial News",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUUdCSGJSa1I2cWwzX3VJUHZHVmpnWW1aSUE5STBNUWNfSGFydHl4UWZBZFJ6eDJXdUFTTGlFQ0NuRXR3eExQdzVYMFI2VDBRRG1yaUNtbzNaekJJZlhPOFJtV1lmWmw1RUdFclhEVHduLXNWQ0N1TDZIbENlRUhEODI5U2tJZWN1c3I1Z0tHNEt2aUlYVGN3?oc=5",
-       "publisher": "Yahoo Finance",
-       "date": "2026-12-22"
+       "title": "Weekly Recap: Regeneron combo meets Phase 3 endpoints and price targets rise",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcC1hM1BxcGFrQklkRXBHNlYyUm56endVNnBDUEVzblZhMzRUX2k0WEtYUDUxdWNrSDlXVkNxZUY2aEl3S0VkVXJyVFJEdDlWNXBQa21IYWFNMkVmT0FvTjA4NEtBRG9kMkRqNlFHYzBjOFZyaVZDZWp2b255ek1nakJTSXhlWnNacm5SM1o5eTNPdFJuUXpwaDJGTllJNWVPQWRPM3UyYnMwdURNbE5aQjlESTZVWDdVMUJRd2kwckxkMXlMSWc3V1dLYlFqWll4SnhF?oc=5",
+       "publisher": "TradingView",
+       "date": "2026-12-28"
       }
      ],
-     "headlines": 24,
+     "headlines": 19,
      "filings": 0
     },
     "insider": {
@@ -3924,7 +3828,7 @@
      "source": "SEC"
     }
    },
-   "team_score": 90,
+   "team_score": 81,
    "team_verdict": "Strong"
   },
   {
@@ -3935,7 +3839,7 @@
    "price": 493.24,
    "move_pct": -0.38,
    "move_label": "today",
-   "rel_volume": 0.55,
+   "rel_volume": 0.56,
    "market_cap": 163421306880.0,
    "score": 66,
    "confidence": "Medium",
@@ -3944,7 +3848,7 @@
     "Earnings growing 76% year over year",
     "Revenue growing 56% year over year",
     "In a steady uptrend, above its 50-day and 200-day averages",
-    "Up 76% over the past three months",
+    "Up 77% over the past three months",
     "Reasonably priced at 23x next year's earnings"
    ],
    "risks": [
@@ -3961,13 +3865,12 @@
     "rating": "strong buy",
     "rating_mean": 1.5
    },
-   "daily_swing": 3.85,
-   "ret_5d": -0.4944,
-   "ret_20d": 15.7356,
-   "ret_60d": 75.6002,
+   "daily_swing": 3.83,
+   "ret_5d": -0.6546,
+   "ret_20d": 16.7791,
+   "ret_60d": 76.928,
    "earnings": null,
    "spark": [
-    398.94,
     390.91,
     379.02,
     348.29,
@@ -3996,21 +3899,22 @@
     505.65,
     499.06,
     493.94,
-    495.14
+    495.14,
+    493.24
    ],
    "news": [
     {
-     "title": "AppLovin Is Down 20% in 2026 Despite 55% Growth. Its $1.5 Billion Criteo Bid Targets Europe",
-     "url": "https://www.tikr.com/blog/applovin-is-down-20-in-2026-despite-55-growth-its-1-5-billion-criteo-bid-targets-europe?ref=yahoofinance&tlnk=yf-261231-g2wjh33j",
-     "publisher": "TIKR"
+     "title": "AppLovin vs. Reddit: A Look at Which Growth Stock Is a Better Buy for 2027",
+     "url": "https://www.fool.com/coverage/better-buy/2027/01/01/applovin-vs-reddit-a-look-at-which-growth-stock-is-a-better-buy-for-2027/",
+     "publisher": "Motley Fool"
     },
     {
-     "title": "AppLovin (APP) Shares Sold Following Slowdown in Core Mobile Gaming Segment",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-app-shares-sold-following-163223226.html",
-     "publisher": "Insider Monkey"
+     "title": "AppLovin Is Down 29% From Its 52-Week High. What Will It Take to Get Back to $690?",
+     "url": "https://www.tikr.com/blog/applovin-is-down-29-from-its-52-week-high-what-will-it-take-to-get-back-to-690?ref=yahoofinance&tlnk=yf-270101-jff65g5v",
+     "publisher": "TIKR"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=APP",
    "team": {
     "chart": {
@@ -4019,10 +3923,10 @@
      "notes": [
       "Uptrend: price is above its 20-day and 50-day averages"
      ],
-     "rsi": 69.0,
+     "rsi": 68.0,
      "support": 387.49,
      "resistance": 505.65,
-     "room_to_resistance_pct": 2.1
+     "room_to_resistance_pct": 2.5
     },
     "scout": {
      "score": -2,
@@ -4060,7 +3964,7 @@
    "price": 136.02,
    "move_pct": -2.26,
    "move_label": "today",
-   "rel_volume": 0.47,
+   "rel_volume": 0.48,
    "market_cap": 45514354688.0,
    "score": 65,
    "confidence": "Medium",
@@ -4083,13 +3987,12 @@
     "rating": "buy",
     "rating_mean": 1.579
    },
-   "daily_swing": 4.17,
-   "ret_5d": 1.9038,
-   "ret_20d": 24.8273,
-   "ret_60d": -3.2736,
+   "daily_swing": 4.24,
+   "ret_5d": -2.2775,
+   "ret_20d": 21.8599,
+   "ret_60d": -7.5951,
    "earnings": null,
    "spark": [
-    101.79,
     100.74,
     105.5,
     92.05,
@@ -4118,21 +4021,22 @@
     140.69,
     137.76,
     135.64,
-    139.17
+    139.17,
+    136.02
    ],
    "news": [
+    {
+     "title": "3 AI Infrastructure Stocks Riding South Korea\u2019s Export Boom",
+     "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-riding-031610586.html",
+     "publisher": "Simply Wall St."
+    },
     {
      "title": "How Everpure's Hyperscaler Business Drives Long-Term Revenue Growth",
      "url": "https://finance.yahoo.com/technology/articles/everpures-hyperscaler-business-drives-long-111600666.html",
      "publisher": "Zacks"
-    },
-    {
-     "title": "Everpure vs. NetApp: Which Data Storage Stock is the Better Buy?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/everpure-vs-netapp-data-storage-145300981.html",
-     "publisher": "Zacks"
     }
    ],
-   "streak": 0,
+   "streak": 1,
    "fidelity_url": "https://digital.fidelity.com/prgw/digital/research/quote/dashboard/summary?symbol=P",
    "team": {
     "chart": {
@@ -4141,10 +4045,10 @@
      "notes": [
       "Uptrend: price is above its 20-day and 50-day averages"
      ],
-     "rsi": 65.2,
+     "rsi": 61.5,
      "support": 105.23,
      "resistance": 156.97,
-     "room_to_resistance_pct": 12.8
+     "room_to_resistance_pct": 15.4
     },
     "scout": {
      "score": 0,
@@ -4167,163 +4071,163 @@
   }
  ],
  "since_last": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "lists": {
    "catalysts": {
-    "avg": 0.15,
-    "winners": 11,
+    "avg": -0.8,
+    "winners": 8,
     "n": 20,
     "best": {
-     "symbol": "RBRK",
-     "change_pct": 12.41
+     "symbol": "PLAY",
+     "change_pct": 4.4
     },
     "worst": {
-     "symbol": "USAR",
-     "change_pct": -10.91
+     "symbol": "NWCL",
+     "change_pct": -11.72
     },
     "rows": [
      {
+      "symbol": "PLAY",
+      "change_pct": 4.4
+     },
+     {
+      "symbol": "JLHL",
+      "change_pct": 3.5
+     },
+     {
+      "symbol": "ARQQ",
+      "change_pct": 2.9
+     },
+     {
       "symbol": "RBRK",
-      "change_pct": 12.41
+      "change_pct": 2.03
      },
      {
-      "symbol": "S",
-      "change_pct": 7.41
+      "symbol": "CVLT",
+      "change_pct": 0.89
      },
      {
-      "symbol": "NTSK",
-      "change_pct": 5.37
+      "symbol": "AVPT",
+      "change_pct": 0.59
      },
      {
-      "symbol": "TENB",
-      "change_pct": 3.9
-     },
-     {
-      "symbol": "QMCO",
-      "change_pct": 3.39
-     },
-     {
-      "symbol": "OKTA",
-      "change_pct": 2.67
-     },
-     {
-      "symbol": "RPD",
-      "change_pct": 2.07
-     },
-     {
-      "symbol": "ATEN",
-      "change_pct": 1.46
-     },
-     {
-      "symbol": "PANW",
-      "change_pct": 1.27
-     },
-     {
-      "symbol": "CMBT",
-      "change_pct": 0.69
+      "symbol": "OSPN",
+      "change_pct": 0.48
      },
      {
       "symbol": "SGHT",
       "change_pct": 0.13
      },
      {
-      "symbol": "CSCO",
-      "change_pct": -0.47
+      "symbol": "S",
+      "change_pct": -0.3
      },
      {
-      "symbol": "NLST",
-      "change_pct": -0.61
+      "symbol": "FTNT",
+      "change_pct": -0.54
      },
      {
-      "symbol": "ZIP",
-      "change_pct": -0.64
+      "symbol": "GEN",
+      "change_pct": -0.77
      },
      {
-      "symbol": "TLS",
-      "change_pct": -2.39
+      "symbol": "BB",
+      "change_pct": -0.83
      },
      {
-      "symbol": "GTN",
-      "change_pct": -3.32
+      "symbol": "PLTR",
+      "change_pct": -1.12
      },
      {
-      "symbol": "PANL",
-      "change_pct": -3.72
+      "symbol": "OKTA",
+      "change_pct": -2.0
      },
      {
-      "symbol": "BCO",
-      "change_pct": -5.02
+      "symbol": "ALLT",
+      "change_pct": -2.29
      },
      {
-      "symbol": "CRML",
-      "change_pct": -10.65
+      "symbol": "ATEN",
+      "change_pct": -2.4
      },
      {
-      "symbol": "USAR",
-      "change_pct": -10.91
+      "symbol": "NTSK",
+      "change_pct": -2.58
+     },
+     {
+      "symbol": "EXTR",
+      "change_pct": -2.79
+     },
+     {
+      "symbol": "EE",
+      "change_pct": -3.65
+     },
+     {
+      "symbol": "NWCL",
+      "change_pct": -11.72
      }
     ]
    },
    "core": {
-    "avg": -1.56,
-    "winners": 2,
+    "avg": -0.77,
+    "winners": 3,
     "n": 12,
     "best": {
      "symbol": "ONC",
-     "change_pct": 1.27
+     "change_pct": 0.48
     },
     "worst": {
-     "symbol": "NUE",
-     "change_pct": -3.48
+     "symbol": "ANET",
+     "change_pct": -2.24
     },
     "rows": [
      {
       "symbol": "ONC",
-      "change_pct": 1.27
+      "change_pct": 0.48
      },
      {
-      "symbol": "P",
-      "change_pct": 0.28
+      "symbol": "IOT",
+      "change_pct": 0.27
      },
      {
-      "symbol": "FOXA",
-      "change_pct": -0.94
+      "symbol": "SNY",
+      "change_pct": 0.13
+     },
+     {
+      "symbol": "ARGX",
+      "change_pct": -0.46
      },
      {
       "symbol": "HUM",
-      "change_pct": -1.32
-     },
-     {
-      "symbol": "U",
-      "change_pct": -1.51
+      "change_pct": -0.59
      },
      {
       "symbol": "CPAY",
-      "change_pct": -1.51
+      "change_pct": -0.82
      },
      {
-      "symbol": "DIS",
-      "change_pct": -1.76
+      "symbol": "FOXA",
+      "change_pct": -0.85
      },
      {
-      "symbol": "ANET",
-      "change_pct": -2.02
+      "symbol": "U",
+      "change_pct": -0.85
      },
      {
       "symbol": "REGN",
-      "change_pct": -2.03
+      "change_pct": -1.11
      },
      {
-      "symbol": "TRGP",
-      "change_pct": -2.76
+      "symbol": "DIS",
+      "change_pct": -1.29
      },
      {
       "symbol": "SN",
-      "change_pct": -2.97
+      "change_pct": -1.89
      },
      {
-      "symbol": "NUE",
-      "change_pct": -3.48
+      "symbol": "ANET",
+      "change_pct": -2.24
      }
     ]
    }
@@ -4354,7 +4258,7 @@
     "label": "Insider Watch",
     "job": "Flags executives buying their own company's stock",
     "ok": true,
-    "seconds": 27.8,
+    "seconds": 26.9,
     "error": null,
     "covered": 31
    },
@@ -4399,40 +4303,40 @@
    "agents": {
     "chart": {
      "label": "Chartist",
-     "n_positive": 192,
-     "n_rest": 154,
-     "avg_positive": -2.95,
-     "avg_rest": -4.8,
-     "edge": 1.85,
+     "n_positive": 217,
+     "n_rest": 183,
+     "avg_positive": -2.69,
+     "avg_rest": -4.44,
+     "edge": 1.75,
      "status": "graded",
      "note": "When Chartist liked a pick, it beat the others by +1.8% a week later",
-     "weight": 1.46
+     "weight": 1.44
     },
     "scout": {
      "label": "Scout",
-     "n_positive": 207,
-     "n_rest": 142,
-     "avg_positive": -2.44,
-     "avg_rest": -5.67,
-     "edge": 3.23,
+     "n_positive": 239,
+     "n_rest": 165,
+     "avg_positive": -2.25,
+     "avg_rest": -5.25,
+     "edge": 3.0,
      "status": "graded",
-     "note": "When Scout liked a pick, it beat the others by +3.2% a week later",
+     "note": "When Scout liked a pick, it beat the others by +3.0% a week later",
      "weight": 1.5
     },
     "insider": {
      "label": "Insider Watch",
-     "n_positive": 40,
-     "n_rest": 309,
-     "avg_positive": -10.96,
-     "avg_rest": -2.82,
-     "edge": -8.14,
+     "n_positive": 48,
+     "n_rest": 356,
+     "avg_positive": -9.83,
+     "avg_rest": -2.62,
+     "edge": -7.21,
      "status": "graded",
-     "note": "When Insider Watch liked a pick, it lagged the others by 8.1% a week later",
+     "note": "When Insider Watch liked a pick, it lagged the others by 7.2% a week later",
      "weight": 0.5
     }
    },
    "weights": {
-    "chart": 1.46,
+    "chart": 1.44,
     "scout": 1.5,
     "insider": 0.5
    }
@@ -4440,9 +4344,9 @@
   "plan": {
    "buy_list": [
     {
-     "symbol": "REGN",
-     "name": "Regeneron Pharmaceuticals, Inc.",
-     "score": 90,
+     "symbol": "SNY",
+     "name": "Sanofi",
+     "score": 91,
      "sector": "Healthcare",
      "from_list": "steady"
     },
@@ -4454,19 +4358,18 @@
      "from_list": "steady"
     },
     {
-     "symbol": "JLHL",
-     "name": "Julong Holding Limited",
-     "score": 54,
-     "sector": "Industrials",
+     "symbol": "LZM",
+     "name": "Lifezone Metals Limited",
+     "score": 56,
+     "sector": "Basic Materials",
      "from_list": "short-term"
     }
    ],
    "skipped_for_diversity": [
-    "U (already 2 in Technology)",
     "IOT (already 2 in Technology)",
-    "SNY (already 2 in Healthcare)",
-    "P (already 2 in Technology)",
-    "CVLT (already 2 in Technology)"
+    "U (already 2 in Technology)",
+    "REGN (already 2 in Healthcare)",
+    "P (already 2 in Technology)"
    ],
    "top": [
     {
@@ -4478,27 +4381,27 @@
      "from_list": "steady"
     },
     {
-     "symbol": "U",
-     "name": "Unity Software Inc.",
-     "team_score": 90,
+     "symbol": "SNY",
+     "name": "Sanofi",
+     "team_score": 91,
      "verdict": "Strong",
-     "leia_score": 69,
-     "from_list": "steady"
-    },
-    {
-     "symbol": "REGN",
-     "name": "Regeneron Pharmaceuticals, Inc.",
-     "team_score": 90,
-     "verdict": "Strong",
-     "leia_score": 66,
+     "leia_score": 67,
      "from_list": "steady"
     },
     {
      "symbol": "IOT",
      "name": "Samsara Inc.",
-     "team_score": 88,
+     "team_score": 89,
      "verdict": "Strong",
-     "leia_score": 67,
+     "leia_score": 68,
+     "from_list": "steady"
+    },
+    {
+     "symbol": "ANET",
+     "name": "Arista Networks, Inc.",
+     "team_score": 89,
+     "verdict": "Strong",
+     "leia_score": 68,
      "from_list": "steady"
     },
     {
@@ -4510,9 +4413,25 @@
      "from_list": "steady"
     },
     {
-     "symbol": "ANET",
-     "name": "Arista Networks, Inc.",
-     "team_score": 84,
+     "symbol": "U",
+     "name": "Unity Software Inc.",
+     "team_score": 83,
+     "verdict": "Strong",
+     "leia_score": 69,
+     "from_list": "steady"
+    },
+    {
+     "symbol": "REGN",
+     "name": "Regeneron Pharmaceuticals, Inc.",
+     "team_score": 81,
+     "verdict": "Strong",
+     "leia_score": 66,
+     "from_list": "steady"
+    },
+    {
+     "symbol": "DIS",
+     "name": "Walt Disney Company (The)",
+     "team_score": 79,
      "verdict": "Strong",
      "leia_score": 70,
      "from_list": "steady"
@@ -4520,17 +4439,9 @@
     {
      "symbol": "CPAY",
      "name": "Corpay, Inc.",
-     "team_score": 84,
+     "team_score": 75,
      "verdict": "Strong",
-     "leia_score": 70,
-     "from_list": "steady"
-    },
-    {
-     "symbol": "SNY",
-     "name": "Sanofi",
-     "team_score": 82,
-     "verdict": "Strong",
-     "leia_score": 67,
+     "leia_score": 69,
      "from_list": "steady"
     },
     {
@@ -4540,14 +4451,6 @@
      "verdict": "Strong",
      "leia_score": 65,
      "from_list": "steady"
-    },
-    {
-     "symbol": "CVLT",
-     "name": "Commvault Systems, Inc.",
-     "team_score": 67,
-     "verdict": "Worth a look",
-     "leia_score": 42,
-     "from_list": "short-term"
     }
    ]
   },
@@ -4555,9 +4458,9 @@
    "6 of 6 agents reported in. Data is fresh.",
    "SEC feed: on. Scout reads 8-K company filings and Insider Watch reads Form 4 trades directly from the SEC.",
    "Risk Manager: market is choppy, so the Trader may make up to 3 new buys today.",
-   "Chartist: 17 picks look healthy on the chart, 6 look shaky.",
-   "Scout: possible catalysts at JLHL (upgrade), FCX (upgrade), CVLT (upgrade), WEN (takeover), LZM (deal / contract).",
-   "Scout red flags: FNKO (trouble), SAIL (downgrade), WEN (trouble), AVPT (downgrade).",
+   "Chartist: 18 picks look healthy on the chart, 3 look shaky.",
+   "Scout: possible catalysts at JLHL (upgrade), FCX (upgrade), LZM (deal / contract), WEN (takeover), IOT (upgrade).",
+   "Scout red flags: FNKO (trouble), FCX (downgrade), CVLT (trouble), SAIL (downgrade).",
    "Insider Watch: executives bought stock at IE.",
    "Trader: the team's top pick is FOXA (team score 96).",
    "Coach: When Chartist liked a pick, it beat the others by +1.8% a week later."
@@ -4565,9 +4468,9 @@
  },
  "team_buys": [
   {
-   "symbol": "REGN",
-   "name": "Regeneron Pharmaceuticals, Inc.",
-   "score": 90,
+   "symbol": "SNY",
+   "name": "Sanofi",
+   "score": 91,
    "sector": "Healthcare",
    "from_list": "steady"
   },
@@ -4579,10 +4482,10 @@
    "from_list": "steady"
   },
   {
-   "symbol": "JLHL",
-   "name": "Julong Holding Limited",
-   "score": 54,
-   "sector": "Industrials",
+   "symbol": "LZM",
+   "name": "Lifezone Metals Limited",
+   "score": 56,
+   "sector": "Basic Materials",
    "from_list": "short-term"
   }
  ],
@@ -4599,11 +4502,11 @@
     "equity": 973.15,
     "cash": 0.0,
     "return_pct": -2.69,
-    "spy_return_pct": -0.45,
+    "spy_return_pct": -1.3,
     "start_date": "2026-12-01",
     "max_drop_pct": -10.98,
     "without_best_2_pct": -7.01,
-    "trading_days": 25,
+    "trading_days": 26,
     "trades": 29,
     "win_rate": 41.4,
     "positions": [
@@ -4743,11 +4646,11 @@
     "equity": 979.39,
     "cash": 0.0,
     "return_pct": -2.06,
-    "spy_return_pct": -0.45,
+    "spy_return_pct": -1.3,
     "start_date": "2026-12-01",
     "max_drop_pct": -7.44,
     "without_best_2_pct": -3.66,
-    "trading_days": 25,
+    "trading_days": 26,
     "trades": 5,
     "win_rate": 40.0,
     "positions": [
@@ -4857,11 +4760,11 @@
     "equity": 1008.23,
     "cash": 0.0,
     "return_pct": 0.82,
-    "spy_return_pct": 3.71,
+    "spy_return_pct": 2.83,
     "start_date": "2026-12-10",
     "max_drop_pct": -5.65,
     "without_best_2_pct": -1.76,
-    "trading_days": 17,
+    "trading_days": 18,
     "trades": 1,
     "win_rate": 100.0,
     "positions": [
@@ -4931,11 +4834,11 @@
     "equity": 904.71,
     "cash": 0.0,
     "return_pct": -9.53,
-    "spy_return_pct": -0.26,
+    "spy_return_pct": -1.1,
     "start_date": "2026-12-21",
     "max_drop_pct": -9.53,
     "without_best_2_pct": -9.53,
-    "trading_days": 8,
+    "trading_days": 9,
     "trades": 5,
     "win_rate": 0.0,
     "positions": [
@@ -5045,11 +4948,11 @@
     "equity": 980.49,
     "cash": 0.0,
     "return_pct": -1.95,
-    "spy_return_pct": -0.26,
+    "spy_return_pct": -1.1,
     "start_date": "2026-12-21",
     "max_drop_pct": -3.13,
     "without_best_2_pct": -2.45,
-    "trading_days": 8,
+    "trading_days": 9,
     "trades": 5,
     "win_rate": 80.0,
     "positions": [
@@ -5336,6 +5239,15 @@
     "patient": 904.71,
     "random": 980.49,
     "spy": 995.48
+   },
+   {
+    "date": "2027-01-01",
+    "fast": 973.15,
+    "steady": 979.39,
+    "team": 1008.23,
+    "patient": 904.71,
+    "random": 980.49,
+    "spy": 987.02
    }
   ],
   "rules": "Buys at the price when Leia's scan ran plus 0.1% slippage; stops and targets are checked against each day's real high and low."
@@ -5353,7 +5265,7 @@
     "key": "picks",
     "title": "Live picks beat the S&P after 20 days",
     "status": "pass",
-    "detail": "Short-term +2.3% vs the S&P, steady +1.8% (204 graded).",
+    "detail": "Short-term +1.7% vs the S&P, steady +1.7% (226 graded).",
     "progress": null
    },
    {
@@ -5367,14 +5279,14 @@
     "key": "days",
     "title": "At least 60 trading days of practice (about 3 months)",
     "status": "waiting",
-    "detail": "25 of 60 days.",
-    "progress": 0.4167
+    "detail": "26 of 60 days.",
+    "progress": 0.4333
    },
    {
     "key": "beat",
     "title": "Beats both the S&P and the Random bot",
     "status": "waiting",
-    "detail": "Fast bot -2.7%, S&P -0.5%; Random bot -1.9% vs S&P -0.3% since 2026-12-21. Too early to count.",
+    "detail": "Fast bot -2.7%, S&P -1.3%; Random bot -1.9% vs S&P -1.1% since 2026-12-21. Too early to count.",
     "progress": null
    },
    {
