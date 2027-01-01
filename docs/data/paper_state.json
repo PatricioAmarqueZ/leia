@@ -15,7 +15,7 @@
      "target": 4.542,
      "score": 59,
      "sector": "Technology",
-     "last_price": 4.12
+     "last_price": 4.11
     },
     {
      "symbol": "XIFR",
@@ -43,7 +43,7 @@
      "target": 24.2132,
      "score": 50,
      "sector": "Technology",
-     "last_price": 22.5219
+     "last_price": 22.85
     },
     {
      "symbol": "AVPT",
@@ -57,7 +57,7 @@
      "target": 24.8849,
      "score": 69,
      "sector": "Technology",
-     "last_price": 21.665
+     "last_price": 22.17
     },
     {
      "symbol": "BB",
@@ -71,7 +71,7 @@
      "target": 16.0155,
      "score": 67,
      "sector": "Technology",
-     "last_price": 14.255
+     "last_price": 14.34
     }
    ],
    "closed": [
@@ -385,7 +385,7 @@
      "target": 57.4174,
      "score": 75,
      "sector": "Technology",
-     "last_price": 52.21
+     "last_price": 52.75
     },
     {
      "symbol": "ARGX",
@@ -399,7 +399,7 @@
      "target": 1387.2719,
      "score": 73,
      "sector": "Healthcare",
-     "last_price": 1147.835
+     "last_price": 1149.43
     },
     {
      "symbol": "NUE",
@@ -413,7 +413,7 @@
      "target": 335.8135,
      "score": 73,
      "sector": "Basic Materials",
-     "last_price": 273.285
+     "last_price": 273.97
     },
     {
      "symbol": "SN",
@@ -427,7 +427,7 @@
      "target": 292.5523,
      "score": 72,
      "sector": "Consumer Cyclical",
-     "last_price": 238.84
+     "last_price": 239.71
     },
     {
      "symbol": "FOXA",
@@ -529,7 +529,7 @@
      "target": 156.66,
      "score": 96,
      "sector": "Communication Services",
-     "last_price": 132.37
+     "last_price": 133.12
     },
     {
      "symbol": "ARGX",
@@ -543,7 +543,7 @@
      "target": 1332.4158,
      "score": 92,
      "sector": "Healthcare",
-     "last_price": 1147.835
+     "last_price": 1149.43
     },
     {
      "symbol": "CPAY",
@@ -557,7 +557,7 @@
      "target": 542.4507,
      "score": 86,
      "sector": "Technology",
-     "last_price": 460.7375
+     "last_price": 461.87
     },
     {
      "symbol": "ANET",
@@ -571,7 +571,7 @@
      "target": 270.1284,
      "score": 84,
      "sector": "Technology",
-     "last_price": 227.69
+     "last_price": 228.02
     }
    ],
    "closed": [
@@ -605,7 +605,7 @@
      "target": null,
      "score": 60,
      "sector": "Basic Materials",
-     "last_price": 42.17763
+     "last_price": 42.14
     },
     {
      "symbol": "OOMA",
@@ -619,7 +619,7 @@
      "target": null,
      "score": 52,
      "sector": "Technology",
-     "last_price": 25.12
+     "last_price": 25.23
     },
     {
      "symbol": "GTN",
@@ -633,7 +633,7 @@
      "target": null,
      "score": 50,
      "sector": "Communication Services",
-     "last_price": 8.215
+     "last_price": 8.15
     },
     {
      "symbol": "AVPT",
@@ -647,7 +647,7 @@
      "target": null,
      "score": 69,
      "sector": "Technology",
-     "last_price": 21.665
+     "last_price": 22.17
     },
     {
      "symbol": "TGB",
@@ -661,7 +661,7 @@
      "target": null,
      "score": 52,
      "sector": "Basic Materials",
-     "last_price": 7.155
+     "last_price": 7.19
     }
    ],
    "closed": [
@@ -735,7 +735,7 @@
      "target": 74.9948,
      "score": null,
      "sector": null,
-     "last_price": 66.72
+     "last_price": 66.81
     },
     {
      "symbol": "CDP",
@@ -749,7 +749,7 @@
      "target": 34.9269,
      "score": null,
      "sector": null,
-     "last_price": 30.79
+     "last_price": 30.8
     },
     {
      "symbol": "MZTI",
@@ -763,7 +763,7 @@
      "target": 127.8157,
      "score": null,
      "sector": null,
-     "last_price": 113.49
+     "last_price": 114.24
     },
     {
      "symbol": "MYGN",
@@ -777,7 +777,7 @@
      "target": 6.2928,
      "score": null,
      "sector": null,
-     "last_price": 5.565
+     "last_price": 5.59
     },
     {
      "symbol": "TH",
@@ -791,7 +791,7 @@
      "target": 14.9199,
      "score": null,
      "sector": null,
-     "last_price": 13.22
+     "last_price": 13.23
     }
    ],
    "closed": [
@@ -1028,15 +1028,15 @@
   },
   {
    "date": "2026-12-31",
-   "fast": 965.1,
-   "steady": 975.89,
-   "team": 1006.04,
-   "patient": 901.36,
-   "random": 977.84,
-   "spy": 983.04
+   "fast": 973.15,
+   "steady": 979.39,
+   "team": 1008.23,
+   "patient": 904.71,
+   "random": 980.49,
+   "spy": 995.48
   }
  ],
  "start_date": "2026-12-01",
  "spy_start": 732.9199829101562,
- "spy_now": 720.489990234375
+ "spy_now": 729.6099853515625
 }

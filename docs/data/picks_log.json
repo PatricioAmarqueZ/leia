@@ -12495,5 +12495,148 @@
    "insider": 0
   },
   "team_score": 81
+ },
+ {
+  "date": "2026-12-31",
+  "list": "catalysts",
+  "symbol": "SGHT",
+  "entry": 15.5,
+  "score": 43,
+  "team": {
+   "chart": 0,
+   "scout": 0,
+   "insider": 0
+  },
+  "team_score": 43
+ },
+ {
+  "date": "2026-12-31",
+  "list": "catalysts",
+  "symbol": "SAIL",
+  "entry": 29.45,
+  "score": 40,
+  "team": {
+   "chart": 2,
+   "scout": -1,
+   "insider": -1
+  },
+  "team_score": 48
+ },
+ {
+  "date": "2026-12-31",
+  "list": "catalysts",
+  "symbol": "LZM",
+  "entry": 3.9,
+  "score": 39,
+  "team": {
+   "chart": 0,
+   "scout": 2,
+   "insider": 0
+  },
+  "team_score": 54
+ },
+ {
+  "date": "2026-12-31",
+  "list": "catalysts",
+  "symbol": "IOT",
+  "entry": 44.67,
+  "score": 36,
+  "team": {
+   "chart": 1,
+   "scout": 2,
+   "insider": -1
+  },
+  "team_score": 57
+ },
+ {
+  "date": "2026-12-31",
+  "list": "catalysts",
+  "symbol": "AVPT",
+  "entry": 22.17,
+  "score": 36,
+  "team": {
+   "chart": 0,
+   "scout": -1,
+   "insider": 0
+  },
+  "team_score": 28
+ },
+ {
+  "date": "2026-12-31",
+  "list": "catalysts",
+  "symbol": "CARS",
+  "entry": 16.98,
+  "score": 35,
+  "team": {
+   "chart": -1,
+   "scout": 0,
+   "insider": 0
+  },
+  "team_score": 26
+ },
+ {
+  "date": "2026-12-31",
+  "list": "catalysts",
+  "symbol": "GEN",
+  "entry": 34.59,
+  "score": 34,
+  "team": {
+   "chart": 2,
+   "scout": 2,
+   "insider": -1
+  },
+  "team_score": 64
+ },
+ {
+  "date": "2026-12-31",
+  "list": "catalysts",
+  "symbol": "EQH",
+  "entry": 49.7,
+  "score": 34,
+  "team": {
+   "chart": -1,
+   "scout": 2,
+   "insider": 0
+  },
+  "team_score": 40
+ },
+ {
+  "date": "2026-12-31",
+  "list": "catalysts",
+  "symbol": "FOX",
+  "entry": 65.56,
+  "score": 33,
+  "team": {
+   "chart": 2,
+   "scout": 2,
+   "insider": 0
+  },
+  "team_score": 66
+ },
+ {
+  "date": "2026-12-31",
+  "list": "core",
+  "symbol": "APP",
+  "entry": 493.24,
+  "score": 66,
+  "team": {
+   "chart": 1,
+   "scout": -2,
+   "insider": 0
+  },
+  "team_score": 60
+ },
+ {
+  "date": "2026-12-31",
+  "list": "core",
+  "symbol": "P",
+  "entry": 136.02,
+  "score": 65,
+  "team": {
+   "chart": 1,
+   "scout": 0,
+   "insider": -1
+  },
+  "team_score": 71
  }
 ]
