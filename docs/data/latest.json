@@ -1,11 +1,11 @@
 {
  "assistant": "Leia",
- "generated_at": "2027-01-01T13:54:47.396062-05:00",
+ "generated_at": "2027-01-01T20:37:07.173552-05:00",
  "date": "2027-01-01",
  "market_state": "CLOSED",
- "universe_size": 2777,
- "greeting": "Good afternoon. Leia here. Markets are closed, so this is your look ahead.",
- "summary": "I've been through 2,777 stocks. 20 short-term setups made the cut, led by TGB with a score of 50. For steadier holds, SN tops the list.",
+ "universe_size": 2781,
+ "greeting": "Good evening. Leia here. Markets are closed, so this is your look ahead.",
+ "summary": "I've been through 2,781 stocks. 20 short-term setups made the cut, led by TGB with a score of 50. For steadier holds, SN tops the list.",
  "market": {
   "S&P 500": {
    "price": 723.41,
@@ -201,14 +201,14 @@
    ],
    "news": [
     {
+     "title": "Why Rubrik Stock Surged 17.6% This Week",
+     "url": "https://www.fool.com/coverage/market-movers/2027/01/01/why-rubrik-stock-surged-17-6-this-week/",
+     "publisher": "Motley Fool"
+    },
+    {
      "title": "Why Is Salesforce (CRM) Down 16.6% Since Last Earnings Report?",
      "url": "https://finance.yahoo.com/markets/stocks/articles/why-salesforce-crm-down-16-153003892.html",
      "publisher": "Zacks"
-    },
-    {
-     "title": "Rubrik Stock Nearly Quadrupled From Its Low. Time to Take Profits?",
-     "url": "https://247wallst.com/investing/2027/01/01/rubrik-stock-nearly-quadrupled-from-its-low-time-to-take-profits/",
-     "publisher": "24/7 Wall St."
     }
    ],
    "streak": 6,
@@ -498,7 +498,7 @@
        "date": "2026-12-23"
       }
      ],
-     "headlines": 22,
+     "headlines": 23,
      "filings": 0
     },
     "insider": {
@@ -585,14 +585,14 @@
    ],
    "news": [
     {
+     "title": "Which ETFs Give You Hudbay After Copper Tariff News?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-hudbay-copper-tariff-news-210717513.html",
+     "publisher": "Simply Wall St."
+    },
+    {
      "title": "Is Hudbay Minerals Stock Now A Different Bet?",
      "url": "https://www.trefis.com/stock/hbm/articles/640638/is-hudbay-minerals-stock-now-a-different-bet/2026-12-31",
      "publisher": "Trefis"
-    },
-    {
-     "title": "Hudbay Minerals (TSX:HBM) Stock Still Looks Like A Bargain As Its 318% Run Continues",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/hudbay-minerals-tsx-hbm-stock-001111668.html",
-     "publisher": "Simply Wall St."
     }
    ],
    "streak": 1,
@@ -982,7 +982,7 @@
      "room_to_resistance_pct": null
     },
     "scout": {
-     "score": -1,
+     "score": -2,
      "catalysts": [
       {
        "kind": "Trouble",
@@ -991,17 +991,9 @@
        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWmQwSE0yVG5qaDFkdFdpdjdfd0dvaEYta213OFdhZHpuM0dZOVVYd0pPUXFINVZZbkd3NkJac0QtRzFNVWJuRDBLYU1raW03OTYwNmhNaDdUak54aXdtOUt3SXlKa2lwSUlBdzdWcVNFWkFhNGhMVERSZFlkLVhuVEdxMVNmbHZrdWo4TGxFU2o5VnVVd3k5WGd3SDNNaEp5a0txVHBCNUFEMDVXQ2FrNjA2WDdTNlo2c0xZSzJBSkYtNjFiMHJCYVUxeHRPenVyMWNkTnBBN3BvRmY5TGdhc3liVjU?oc=5",
        "publisher": "ACCESS Newswire",
        "date": "2026-12-31"
-      },
-      {
-       "kind": "Upgrade",
-       "weight": 1,
-       "title": "CommVault Systems (NASDAQ:CVLT) Stock Rating Upgraded by Weiss Ratings",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR2J2ZE5zckpSM05tLTByWUVjQ3FZRG1EZ3EwUUhsRjJoYXhZNUVnc2hvZVUxZy1DZlpNRTlTQ2JYemhMOXdpQjZ6QjNVWE5aSFdtZHlvbDNPQTlUMTR5cDBLeGZiNmVlWUE5dVl6dlhYNWR4dUpoTnJZN1MyZkFtQjkzYzJ3TjVudUIyUFFXSS1BQ1FjcnZIZGtxQzM4amswWF8yeHJ4OXNXb05VSHhKT29aNTJ2alA4NG9CUE9UcVZueXhLWVltVlJ3?oc=5",
-       "publisher": "MarketBeat",
-       "date": "2026-12-27"
       }
      ],
-     "headlines": 19,
+     "headlines": 16,
      "filings": 0
     },
     "insider": {
@@ -1014,8 +1006,8 @@
      "source": "SEC"
     }
    },
-   "team_score": 52,
-   "team_verdict": "Worth a look"
+   "team_score": 44,
+   "team_verdict": "Skip"
   },
   {
    "symbol": "SGHT",
@@ -1239,10 +1231,10 @@
       {
        "kind": "Deal / contract",
        "weight": 1,
-       "title": "Lifezone Metals says Lygend agreement on Tembo Nickel sale is legally binding",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObjFuZWFBTzBnejNzYml1cFRvM05ScGhHZFF1RU9qUHRoYUZaQTYxYVJRSEdBVGkyLVZ1Q0xMRlhDX3NQbkgtblBmcldTSkFIcnVLeDQtUVFyZGtLUGVzWHJHVC1yTVF4b2VxdkFnYVh0RlVMQjNpZklIQkJTTlFmZVRkNm9adURZT0czdDZ6dDN4NDdCOV9meWNmWG05VFVJN1c2NDJ4YndvcjZLSU1icHB5dUdoaVN2ZllMWk51Z1RfRGxfazhQNTR3?oc=5",
-       "publisher": "www.marketscreener.com",
-       "date": "2026-12-30"
+       "title": "Lifezone Metals Announces Exclusive Memorandum of Agreement with Lygend for US$831 Million Sale of its Stake in Kabanga Nickel Project",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYW5YR2pnR0RQNTFWYlU3VlN3UFBrWHc1d0dqM2FIMXhGbTZMelg5U2dEb2t0RzJ1TlExaE1GYnlPbFhsTGphYVNVR2dlVUVpY0pEY05uNG9aeUlZUmt6dEtteGVXSVdnMXpkcmg5S2ZlQy15YnMtZHdwZVdQVDdFOUF2U0ZIcjFzMkE5S1ZnMGxhbWYzSFZLcjItT2staVIybWo5bFZBN1FvR19hYVk2bmFTNWlLNWc?oc=5",
+       "publisher": "Yahoo Finance",
+       "date": "2026-12-29"
       },
       {
        "kind": "Deal / contract",
@@ -1251,22 +1243,6 @@
        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQ3p6ZnR1MUE3Nm9lWnZEaFoyck5RSG9TT2QzQ3BVTC11RXZCOTBnZ05acEZPc1c5d1hYY2ZmY2FoeG9OMldvdV9ITkZtQjRuTGJTRXpjb1lrVFlvcmhObUVjUDZiSTVLRmNINGNVZHZSMWpQblpnaVBnS1Q1TGhXeGZnZTk3RDB3LVhXc25PZEtSZUVXOFVUT2lqdXI4amMxYWtBM2lJZnlqRVNDODZyVThiWlRiN0Z0SkYtSzByS3ZTTnVCUms1b2N0cXFlb3k3MHZmc0xDa0Q5Uk9UcWZpcDQ4MU1VUFRZNVVNR0JscVk0YXpVclE?oc=5",
        "publisher": "Business Wire",
        "date": "2026-12-30"
-      },
-      {
-       "kind": "Deal / contract",
-       "weight": 1,
-       "title": "Lifezone Metals Announces Exclusive Memorandum of Agreement with Lygend for US$831 Million Sale of its Stake in Kabanga Nickel Project",
-       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNQ2VvR3Eydy1LaUFYWmd4SDlLQklmM0xXWEtkQTI2SHdIRE5WQUhfQUNPUDFMWS0waFNWd0ZwRkk2b2k3eGxPb09ITXozQjVqbnh5WDRzMkNVd241a3RFck41YVN6V1JRNEc3Uzlvc0dlNGw5ZnRrOFAyeDlySzZ5Z3c1WWJadEMtOE5NWUt6MzVDVTYyT2dfaEZQbUpsalhNOUozYVNnUEl0NDh2Ym9nc2sxb0xvVV81N05JVHhoREFZSnk5c25LbmNmMU45NkRZTm50Ulh4N3VaalV3czhVb3NRYXhXNnVSMWVxQ1NmRlZ1aElRbDhQQWpOUDd2SFJOeGFKMnE2Y2l2NWVXMGRyeEo0ZURFMVBVaE5ra3VR?oc=5",
-       "publisher": "Business Wire",
-       "date": "2026-12-29"
-      },
-      {
-       "kind": "Deal / contract",
-       "weight": 1,
-       "title": "Lifezone Metals, Lygend enter agreement for $831M sale of Tembo Nickel stake",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVk11TkNTMkhraGxTTkRtcGdZSzZDdl9vdHh4Tm5fdXZUMzdSR2FraV83c0NHM0FzaWFBQzU3b01IT3pRWDVkS0hEYmItYWxVNDUtTUJWOWUxN2p0czlNS1VaWnBJUDluQkNnT2kzVS1xckRGOVhEQlNWU0wxY25LcEVpcmRzZ1VJUERLMjhBT3VkVmQxaVZISElnZGZZZWNKR2lCcjhVRkZMOU1VTEgwU3FZMDdvX3d0ZE9PcHhld2x2QQ?oc=5",
-       "publisher": "TipRanks",
-       "date": "2026-12-29"
       }
      ],
      "headlines": 27,
@@ -1655,8 +1631,16 @@
      "room_to_resistance_pct": 0.8
     },
     "scout": {
-     "score": 0,
+     "score": 2,
      "catalysts": [
+      {
+       "kind": "FDA / approval",
+       "weight": 2,
+       "title": "The Bull Case for BlackBerry: Secure Communications, QNX, and Growth Beyond Cars",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdDB5dUdwQTUyU3BiUDNlTTktSjAyUC1jUkpDcHNGcWZzSkxGWG94OVhoY2NqdUUyZHA5ZHFYNTlhT0NKMlItSzZUcUdDbFRwVjlPNExjTzFZTXhfOWJLbDc4ek9oUktjVUJEVnlvXzJjTXNOMmxKc0syUFV1UE9nQVA1b2dybHlNMDQ0U0lHNnU4T0stSGhEckhSLVJVZllJMkkxSXpZb05TeXdZeE04N1JXNE5yZmpWLXB4Qg?oc=5",
+       "publisher": "Clearance Jobs",
+       "date": "2027-01-01"
+      },
       {
        "kind": "SEC filing",
        "weight": 0,
@@ -1679,7 +1663,7 @@
      "source": "SEC"
     }
    },
-   "team_score": 29,
+   "team_score": 44,
    "team_verdict": "Weak"
   },
   {
@@ -1902,16 +1886,8 @@
      "room_to_resistance_pct": 0.6
     },
     "scout": {
-     "score": 2,
+     "score": 1,
      "catalysts": [
-      {
-       "kind": "Upgrade",
-       "weight": 1,
-       "title": "Samsara (IOT) Could Be 17% Below Fair Value As Analyst Upgrades Lift Interest",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdFhSX2toNU9sZU1Rb2wxQ1FseG1nbmpXdjRNNGI4TmJ5TXUybTZCYjl6STJRWjV2aFpkT2JyczRBdnl5V2otSU9hQ2RmSEJsNWJsRUZXY01iTGxvQXBZOTdNODVvbkdvS0RzVWl6dWl3a3NvbE1lOU5GQzE0UEtzUkk4UTBfZ19pLWRlSHhFQk13bE5pbzF0UGM0NUY1VWM2d0FGR3cxYkZHX3RYNk04MkxQNnBINUhLUVEtTTNlbkrSAcYBQVVfeXFMTVJBMnVVVWJKZ3lmdHFwNEhVNWpNMi1aOUhrVktFM2F5bWc5N0tUQ1BKQkUxNkVpTzBDSkFvMEg0OEJnbTBTcE45UVZ5ak9PdTV3ZWV2eWg0M0lSSzJaaEpac0V6XzIxZW1saDA3ZHVWcjZGTllyYk9IWUhtanJ5NV8xTllZUEd5bTJqT2dvclMtZ2dOWGoyT0dDVExNTzA2d3cxOW04U3F2MlRQMFRJNkhiWjhGQ0kwRS1za0Y0cXFkOXo2TWlB?oc=5",
-       "publisher": "Simply Wall St",
-       "date": "2026-12-25"
-      },
       {
        "kind": "Upgrade",
        "weight": 1,
@@ -1934,7 +1910,7 @@
      "source": "SEC"
     }
    },
-   "team_score": 57,
+   "team_score": 50,
    "team_verdict": "Worth a look"
   },
   {
@@ -2161,7 +2137,7 @@
        "date": "2026-12-30"
       }
      ],
-     "headlines": 8,
+     "headlines": 9,
      "filings": 0
     },
     "insider": {
@@ -2186,7 +2162,7 @@
    "move_pct": 1.5,
    "move_label": "day + after-hours",
    "rel_volume": 0.53,
-   "market_cap": 873412992.0,
+   "market_cap": 872359872.0,
    "score": 33,
    "confidence": "Speculative",
    "risk": "Very high",
@@ -2197,7 +2173,7 @@
    ],
    "risks": [
     "Little or no analyst coverage, so there is no consensus to lean on",
-    "Small cap ($873M): moves fast both ways and can be thinly traded"
+    "Small cap ($872M): moves fast both ways and can be thinly traded"
    ],
    "projection": null,
    "daily_swing": 3.45,
@@ -2267,7 +2243,7 @@
     "scout": {
      "score": 0,
      "catalysts": [],
-     "headlines": 8,
+     "headlines": 6,
      "filings": 0
     },
     "insider": {
@@ -2622,14 +2598,6 @@
       {
        "kind": "FDA / approval",
        "weight": 2,
-       "title": "SharkNinja Sinks After FDA Reviews LED Masks for Burns, Blisters",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR0hhUGc2ZGNmbDJjbjZVTGlpTEI5aTZYc1FISmxaVlVvSHRuVWZla09CZ2dmeWhjY1Q2ZzVpQ1VfMnFRaFdDUjNOUEVYVnJnZ21tVHZWbXdzVGdZUzNDTldvQzhYTGRjQmZrSUdacE5SQnB2akpnTXBYR3JZVW9zdGhuQkVzRDJxd2YxM0dyR0R4a2VmRFdvYlRvdmg4M1JaU1RXLWRLcnFKaE5aLVdtTTV0Zms?oc=5",
-       "publisher": "Bloomberg",
-       "date": "2026-12-22"
-      },
-      {
-       "kind": "FDA / approval",
-       "weight": 2,
        "title": "SharkNinja's Beauty Business Is Booming. Now 2 Popular Face Masks Are Under FDA Investigation",
        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOFEtWkU1NnUtWVhfVk9GRll4QlkzV3VBTjFYaURkWG4xYkhTOVVKNzhmcHNsQ3VMU1hSU3NKVVJIdzI0Z21IS21KZFA3Y1hJY2hzZGFDSjdPblFxN2diVmtYdUVhR3F4T1ZOdi1TbjZkYmpTcGdtcl9rY1dxQ1QwQzdUdUZhd3hONWhYWW03R1RDeFNXYXZSRkpMM242dHljVkVTUDI1ZV9fbWxRX0puZVNmT0o0OWRkZ0E?oc=5",
        "publisher": "Inc.com",
@@ -2649,6 +2617,14 @@
        "title": "SharkNinja stays a buy despite FDA probe, says Stifel's Michael Montani",
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdVFqYkpqYzVKaUdSMEFRXzBqdXFOSlcyOFZ0WGhoczJvbC1OTVd6dURMZEVtYzc1bTN5RjdLV3g5Y3oxd1VfN0V6dkhPM1Fwc0V3MTNlalUwMUQ5d01wcGhNUnpobjB6NE1qeDRIRVJzazh3N0lqNkROUkt0VUxhSmoyLTRCdGhnSnFEMW4yaWI0aUFKMGFFajQ4dFBicmxsenpwMHUtbE1mQU5ZZG1NWkFR?oc=5",
        "publisher": "CNBC",
+       "date": "2026-12-23"
+      },
+      {
+       "kind": "FDA / approval",
+       "weight": 2,
+       "title": "SharkNinja Stock Just Had Its Worst Day Since September on FDA Notice",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY3pLR204eUlnMFdfbUh1Q2VSbzlnOG9UcG1iaTlwQTZlV2FaWmRMQ3BYRGo5X25QbG1TXzhfUFpUbERKZVFLRjhkQTVzbEEzVEtxSmZRWnVQRmpSTmJNZUVNRWpGZlVyWVhaSHRNeWg2Y2p2c0tnOW5EcUZnWnJMaGxlOEZpT29vZFZvVlhLamVta1VNUXdOaU5fRzFJSzFLeWZPd0E5Q1liZW5ycDROdjloSQ?oc=5",
+       "publisher": "24/7 Wall St.",
        "date": "2026-12-23"
       }
      ],
@@ -3385,16 +3361,8 @@
      "room_to_resistance_pct": 0.6
     },
     "scout": {
-     "score": 2,
+     "score": 1,
      "catalysts": [
-      {
-       "kind": "Upgrade",
-       "weight": 1,
-       "title": "Samsara (IOT) Could Be 17% Below Fair Value As Analyst Upgrades Lift Interest",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdFhSX2toNU9sZU1Rb2wxQ1FseG1nbmpXdjRNNGI4TmJ5TXUybTZCYjl6STJRWjV2aFpkT2JyczRBdnl5V2otSU9hQ2RmSEJsNWJsRUZXY01iTGxvQXBZOTdNODVvbkdvS0RzVWl6dWl3a3NvbE1lOU5GQzE0UEtzUkk4UTBfZ19pLWRlSHhFQk13bE5pbzF0UGM0NUY1VWM2d0FGR3cxYkZHX3RYNk04MkxQNnBINUhLUVEtTTNlbkrSAcYBQVVfeXFMTVJBMnVVVWJKZ3lmdHFwNEhVNWpNMi1aOUhrVktFM2F5bWc5N0tUQ1BKQkUxNkVpTzBDSkFvMEg0OEJnbTBTcE45UVZ5ak9PdTV3ZWV2eWg0M0lSSzJaaEpac0V6XzIxZW1saDA3ZHVWcjZGTllyYk9IWUhtanJ5NV8xTllZUEd5bTJqT2dvclMtZ2dOWGoyT0dDVExNTzA2d3cxOW04U3F2MlRQMFRJNkhiWjhGQ0kwRS1za0Y0cXFkOXo2TWlB?oc=5",
-       "publisher": "Simply Wall St",
-       "date": "2026-12-25"
-      },
       {
        "kind": "Upgrade",
        "weight": 1,
@@ -3417,7 +3385,7 @@
      "source": "SEC"
     }
    },
-   "team_score": 89,
+   "team_score": 82,
    "team_verdict": "Strong"
   },
   {
@@ -3438,7 +3406,7 @@
     "Revenue growing 16% year over year",
     "In a steady uptrend, above its 50-day and 200-day averages",
     "Up 35% over the past three months",
-    "Reasonably priced at 10x next year's earnings"
+    "Reasonably priced at 5x next year's earnings"
    ],
    "risks": [],
    "projection": {
@@ -3780,15 +3748,15 @@
      "room_to_resistance_pct": 3.3
     },
     "scout": {
-     "score": 2,
+     "score": 0,
      "catalysts": [
       {
        "kind": "Downgrade",
        "weight": -1,
-       "title": "Regeneron Pharmaceuticals Inc. stock underperforms Wednesday when compared to competitors despite daily gains",
-       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPMHlCazJ1U1FFSTFhOGt6NnNrd21pcUw5ZkxhWFRpUS1pWXBzVnF2V2VteVI1MFhBUGhsMG8yNDdnUjhsclpTVTRnaGxBLWs0bGxxeHZ6QmdnalZ3cl8yWlRaVFhNT04zT3JibEltYURFakFFbzNQY3JsYTlNYnFvTDU0V3Jpa21PUF9WQ3NrdG5iWkFlczdCeHM0ZGVGVXBNbkdiLUx6ZXlaeTBYeUVGTWhoVGlpdDlBR25yYlBGaEdYYkRjUHZUMnRkdjBSNGJSVHB3aEFDQXJxc1pfNFoyb2hTNWxuWkpZaUFnOGJnVDFmdmxOcUdNZWtNdHEzM2lNSjFfcU9UeHotRXdCMXF0Yms3Q0w?oc=5",
+       "title": "Regeneron Pharmaceuticals Inc. stock underperforms Thursday when compared to competitors",
+       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOd0FkU3RIT3ZBT2hNQjdVckNaUnRnQWtHT1E3dmFhNHlUbW9uaWh2V2toak1OR1pJOWRpdEY1NUNRLXVqX3JQdE1SWUdrdmVrXzJnaTVvSHpMdXR4aVJzMl81LVhXMlVta1Y2ZFJmMmJQRjZGNmx0LVk5SmRBTDBUd0FLblk5TGhRc1hMWGhYeFVBWEVENmpBdHFsTzFMTWUzMGNPd1NHNGhyTHFFUG1jbFQ3V0tYaVRKSE04TUxQV2hUVWpfaGEwbkxSVFI0bXlmclVwaXFxZmlWZGNOdXpaYlRRbjB2cHBuYnBRU0lMRVBFQkJHNDVTQg?oc=5",
        "publisher": "MarketWatch",
-       "date": "2026-12-23"
+       "date": "2026-12-31"
       },
       {
        "kind": "Upgrade",
@@ -3807,15 +3775,15 @@
        "date": "2026-12-28"
       },
       {
-       "kind": "Trial results",
-       "weight": 1,
-       "title": "Weekly Recap: Regeneron combo meets Phase 3 endpoints and price targets rise",
-       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcC1hM1BxcGFrQklkRXBHNlYyUm56endVNnBDUEVzblZhMzRUX2k0WEtYUDUxdWNrSDlXVkNxZUY2aEl3S0VkVXJyVFJEdDlWNXBQa21IYWFNMkVmT0FvTjA4NEtBRG9kMkRqNlFHYzBjOFZyaVZDZWp2b255ek1nakJTSXhlWnNacm5SM1o5eTNPdFJuUXpwaDJGTllJNWVPQWRPM3UyYnMwdURNbE5aQjlESTZVWDdVMUJRd2kwckxkMXlMSWc3V1dLYlFqWll4SnhF?oc=5",
-       "publisher": "TradingView",
-       "date": "2026-12-28"
+       "kind": "Downgrade",
+       "weight": -1,
+       "title": "Regeneron Pharmaceuticals Inc. stock underperforms Wednesday when compared to competitors despite daily gains",
+       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPMHlCazJ1U1FFSTFhOGt6NnNrd21pcUw5ZkxhWFRpUS1pWXBzVnF2V2VteVI1MFhBUGhsMG8yNDdnUjhsclpTVTRnaGxBLWs0bGxxeHZ6QmdnalZ3cl8yWlRaVFhNT04zT3JibEltYURFakFFbzNQY3JsYTlNYnFvTDU0V3Jpa21PUF9WQ3NrdG5iWkFlczdCeHM0ZGVGVXBNbkdiLUx6ZXlaeTBYeUVGTWhoVGlpdDlBR25yYlBGaEdYYkRjUHZUMnRkdjBSNGJSVHB3aEFDQXJxc1pfNFoyb2hTNWxuWkpZaUFnOGJnVDFmdmxOcUdNZWtNdHEzM2lNSjFfcU9UeHotRXdCMXF0Yms3Q0w?oc=5",
+       "publisher": "MarketWatch",
+       "date": "2026-12-23"
       }
      ],
-     "headlines": 19,
+     "headlines": 18,
      "filings": 0
     },
     "insider": {
@@ -3828,8 +3796,8 @@
      "source": "SEC"
     }
    },
-   "team_score": 81,
-   "team_verdict": "Strong"
+   "team_score": 66,
+   "team_verdict": "Worth a look"
   },
   {
    "symbol": "APP",
@@ -4240,7 +4208,7 @@
     "label": "Scout",
     "job": "Scans the news for upcoming launches, FDA decisions, deals and red flags",
     "ok": true,
-    "seconds": 5.5,
+    "seconds": 5.3,
     "error": null,
     "covered": 31
    },
@@ -4258,7 +4226,7 @@
     "label": "Insider Watch",
     "job": "Flags executives buying their own company's stock",
     "ok": true,
-    "seconds": 26.9,
+    "seconds": 26.5,
     "error": null,
     "covered": 31
    },
@@ -4366,10 +4334,10 @@
     }
    ],
    "skipped_for_diversity": [
-    "IOT (already 2 in Technology)",
     "U (already 2 in Technology)",
-    "REGN (already 2 in Healthcare)",
-    "P (already 2 in Technology)"
+    "IOT (already 2 in Technology)",
+    "P (already 2 in Technology)",
+    "REGN (already 2 in Healthcare)"
    ],
    "top": [
     {
@@ -4386,14 +4354,6 @@
      "team_score": 91,
      "verdict": "Strong",
      "leia_score": 67,
-     "from_list": "steady"
-    },
-    {
-     "symbol": "IOT",
-     "name": "Samsara Inc.",
-     "team_score": 89,
-     "verdict": "Strong",
-     "leia_score": 68,
      "from_list": "steady"
     },
     {
@@ -4421,11 +4381,11 @@
      "from_list": "steady"
     },
     {
-     "symbol": "REGN",
-     "name": "Regeneron Pharmaceuticals, Inc.",
-     "team_score": 81,
+     "symbol": "IOT",
+     "name": "Samsara Inc.",
+     "team_score": 82,
      "verdict": "Strong",
-     "leia_score": 66,
+     "leia_score": 68,
      "from_list": "steady"
     },
     {
@@ -4451,6 +4411,14 @@
      "verdict": "Strong",
      "leia_score": 65,
      "from_list": "steady"
+    },
+    {
+     "symbol": "REGN",
+     "name": "Regeneron Pharmaceuticals, Inc.",
+     "team_score": 66,
+     "verdict": "Worth a look",
+     "leia_score": 66,
+     "from_list": "steady"
     }
    ]
   },
@@ -4459,7 +4427,7 @@
    "SEC feed: on. Scout reads 8-K company filings and Insider Watch reads Form 4 trades directly from the SEC.",
    "Risk Manager: market is choppy, so the Trader may make up to 3 new buys today.",
    "Chartist: 18 picks look healthy on the chart, 3 look shaky.",
-   "Scout: possible catalysts at JLHL (upgrade), FCX (upgrade), LZM (deal / contract), WEN (takeover), IOT (upgrade).",
+   "Scout: possible catalysts at JLHL (upgrade), FCX (upgrade), LZM (deal / contract), WEN (takeover), BB (fda / approval).",
    "Scout red flags: FNKO (trouble), FCX (downgrade), CVLT (trouble), SAIL (downgrade).",
    "Insider Watch: executives bought stock at IE.",
    "Trader: the team's top pick is FOXA (team score 96).",
